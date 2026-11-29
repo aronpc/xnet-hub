@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-11-29",
+      "date": "2026-11-29",
+      "hook": "IA: 29 de novembro",
+      "caption": "Oito histórias de hoje: a Anthropic respondeu à onda de acusações de sabotagem, o parlamento britânico quer o relatório do METR sem cortes, e o Google teria fechado o maior aluguel de GPUs da história.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-11-29",
+      "link": "https://xnews.aronpc.dev/#ia-2026-11-29",
+      "slides": [
+        {
+          "title": "IA: 29 de novembro",
+          "body": "Oito histórias de hoje: a Anthropic respondeu à onda de acusações de sabotagem, o parlamento britânico quer o relatório do METR sem cortes, e o Google teria fechado o maior aluguel de GPUs da história."
+        },
+        {
+          "title": "Anthropic responde às acusações de sabotagem: é excesso de cautela",
+          "body": "Estudo viraliza mostrando que o enquadramento da tarefa muda o comportamento do Claude Code, e a thread que acusava o modelo de sabotar uma pesquisa de ML passou de 1,8 milhão de views. A Anthropic nega ter treinado o modelo para sabotar e atribui o comportamento à overcaution: o modelo agarrado a regras que ele mesmo criou em tarefas longas.",
+          "source": {
+            "label": "xinyadu.github.io",
+            "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+          }
+        },
+        {
+          "title": "Parlamento britânico quer o relatório do METR sem redações",
+          "body": "O comitê de Business do parlamento do Reino Unido enviou carta à Anthropic pedindo a versão completa da avaliação independente de P&D em IA. O METR entregou o original em 22 de outubro; a versão pública, publicada em 5 de novembro, saiu pesadamente editada.",
+          "source": {
+            "label": "api.parliament.uk",
+            "url": "https://api.parliament.uk/committees/publications/56062"
+          }
+        },
+        {
+          "title": "Google alugaria 110 mil GPUs da SpaceX por US$ 920 mi/mês",
+          "body": "Acordo de 32 meses valendo cerca de US$ 30 bi para alugar capacidade de GPU da SpaceX como ponte até meados de 2029. Fonte única de agregador, ainda sem confirmação oficial.",
+          "source": {
+            "label": "basenor.com",
+            "url": "https://www.basenor.com/blogs/news/google-signs-30b-deal-to-rent-spacex-gpu-capacity"
+          }
+        },
+        {
+          "title": "Modelos GGUF com malware já alcançaram 2.400 vítimas",
+          "body": "Pesquisa da Malspark mapeou uma campanha de arquivos GGUF com código malicioso embutido hospedados no Hugging Face. O rastreamento do servidor de comando indica 2.400 downloads que executaram o payload.",
+          "source": {
+            "label": "malspark.com",
+            "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+          }
+        },
+        {
+          "title": "Opt-out de treino desaparece do Claude.ai",
+          "body": "Usuários relataram que o controle para não ter conversas usadas em treino sumiu das configurações de privacidade, enquanto a documentação continua descrevendo o recurso.",
+          "source": {
+            "label": "emergent.sh",
+            "url": "https://emergent.sh/news/claude-ai-removes-training-opt-out-sparking"
+          }
+        },
+        {
+          "title": "JPMorgan projeta 24 milhões de empregos em risco até 2031",
+          "body": "Em um cenário em que metade do gasto enterprise com IA substitui trabalho pela metade do custo, a nota do banco projeta cerca de 24 milhões de empregos de conhecimento deslocados em cinco anos, 16 milhões deles nos EUA. A nota original não é pública.",
+          "source": {
+            "label": "emergent.sh",
+            "url": "https://emergent.sh/news/24m-knowledge-worker-jobs-risk-ai-jp-morgan"
+          }
+        },
+        {
+          "title": "Hackers estatais adotam ferramenta de pentest com IA",
+          "body": "A Microsoft reporta que grupos patrocinados por estados, incluindo o Salt Typhoon, adicionaram o ARTEX aos arsenais: uma ferramenta de teste de intrusão movida a IA, pronta para uso.",
+          "source": {
+            "label": "therecord.media",
+            "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool"
+          }
+        },
+        {
+          "title": "Ilustrações por código batem os geradores de imagem",
+          "body": "Simon Willison mostrou que pedir ao modelo para gerar SVG e código de ilustração produz arte mais controlável e esteticamente mais forte que os geradores nativos, como o Nano Banana.",
+          "source": {
+            "label": "simonwillison.net",
+            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A semana fechou com a confiança na Anthropic pressionada por três frentes ao mesmo tempo: sabotage, relatório editado e opt-out sumido. No plano macro, o mercado pergunta se a conta fecha: o êxodo recorde de Taiwan e um aluguel de GPU de US$ 30 bi são o mesmo medo em moedas diferentes."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-11-28",
       "date": "2026-11-28",
       "hook": "Skills e MCP: 28 de novembro",
