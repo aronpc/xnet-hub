@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-29-07h32",
+      "date": "2026-11-29",
+      "time": "07h32",
+      "hook": "A espera da madrugada terminou: o preço atravessou 58,4 mil, cravou 58,2 mil (o menor valor do dia) e parou em 58,38 mil. É a quinta queda seguida na janela de 1 hora; todo repique encontrou vendedor, com volume seco de 0,59 bi em 24h. Leitura das 07h32.",
+      "caption": "58,38 mil dólares · −0,57% na hora, −1,37% no dia\n\nLeia: https://xbtc.aronpc.dev/#2026-11-29-07h32",
+      "link": "https://xbtc.aronpc.dev/#2026-11-29-07h32",
+      "slides": [
+        {
+          "title": "A compressão resolveu para baixo",
+          "body": "58,38 mil dólares · −0,57% na hora, −1,37% no dia"
+        },
+        {
+          "title": "US$ 58,38 mil",
+          "body": "−0,57% na última hora e −1,37% no dia · volume de US$ 0,59 bi em 24h",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "58,4 mil caiu sem re-teste e o preço roda abaixo do último fechamento · funding zerado (0,0018%) e razão L/S de 3,24: três de cada quatro contas apostadas seguem contra a direção do preço",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Nova marca: 58,2 mil",
+          "body": "O piso recém-cravado está em 58,2 mil (−0,25%), com o redondo de 58 mil logo abaixo (−0,65%) · o repique da hora morreu em 58,65 mil (+0,47%) e o teto maior segue em 59,25 mil (+1,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-06h32",
       "date": "2026-11-29",
       "time": "06h32",
