@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-29-13h35",
+      "date": "2026-11-29",
+      "time": "13h35",
+      "hook": "Duas horas depois de o topo do dia mandar o preço de volta, o bitcoin retornou ao mesmo lugar. Desta vez ficou: está parado em cima dos 60 mil, na parte mais alta do intervalo de 24 horas.",
+      "caption": "60,03 mil dólares · +0,2% na hora, +1,1% no dia\n\nLeia: https://xbtc.aronpc.dev/#2026-11-29-13h35",
+      "link": "https://xbtc.aronpc.dev/#2026-11-29-13h35",
+      "slides": [
+        {
+          "title": "60 mil de novo, e agora sem recuar",
+          "body": "60,03 mil dólares · +0,2% na hora, +1,1% no dia"
+        },
+        {
+          "title": "US$ 60,03 mil",
+          "body": "+0,2% na última hora e +1,1% no dia · volume de US$ 0,80 bi em 24h",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Segunda ida ao topo do intervalo de 24h (58 a 60 mil) no mesmo dia · funding +0,008%, quase zero, e 3 posições de alta para cada 1 de baixa"
+        },
+        {
+          "title": "O fechamento da hora acima de 60,2 mil decide a sequência",
+          "body": "Topo do intervalo em 60,2 mil (+0,3%) · fundo em 58 mil (−3,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-11h32",
       "date": "2026-11-29",
       "time": "11h32",
