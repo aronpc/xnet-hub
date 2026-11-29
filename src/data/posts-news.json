@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-11-29",
+      "date": "2026-11-29",
+      "hook": "Projetos: 29 de novembro",
+      "caption": "Nove repos de hoje, e a onda é clara: agentes viraram infraestrutura. Frota multi-máquina, desktop sandboxed em microVM e uma empresa brasileira inteira tocada por 38 agentes.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-11-29",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-11-29",
+      "slides": [
+        {
+          "title": "Projetos: 29 de novembro",
+          "body": "Nove repos de hoje, e a onda é clara: agentes viraram infraestrutura. Frota multi-máquina, desktop sandboxed em microVM e uma empresa brasileira inteira tocada por 38 agentes."
+        },
+        {
+          "title": "opengame: Unity e Unreal para agentes de IA",
+          "body": "Framework para remixar mais de 100 jogos virais com mais de 20 agentes de código passou das 3 mil estrelas em quatro dias, com push ativo hoje.",
+          "source": "github.com/nexu-io/opengame"
+        },
+        {
+          "title": "Captae: biblioteca de mídia local com MCP embutido",
+          "body": "Baixador e biblioteca de mídia local-first para macOS, Windows e Linux, com extensão de browser e MCP server para os arquivos.",
+          "source": "github.com/sol1560/Captae"
+        },
+        {
+          "title": "f-ck_data_brokers triplica em 48 horas",
+          "body": "Script Python que automatiza pedidos de exclusão a data brokers saltou de 436 para 1.425 estrelas em dois dias, com push contínuo.",
+          "source": "github.com/gary23w/f-ck_data_brokers"
+        },
+        {
+          "title": "Fleetlayer: agentes distribuídos em várias máquinas",
+          "body": "Framework para orquestrar múltiplos agentes de IA espalhados por várias máquinas, com camada de gestão de frota.",
+          "source": {
+            "label": "fleetlayer.ai",
+            "url": "https://fleetlayer.ai/"
+          }
+        },
+        {
+          "title": "agent-desktop-fleet: um desktop descartável para cada agente",
+          "body": "Roda desktops Linux leves e isolados em microVMs na sua máquina, com MCP tools e ciclo de vida próprio para cada agente.",
+          "source": "github.com/CodeGeek04/agent-desktop-fleet"
+        },
+        {
+          "title": "central: empresa simulada com 7 chefes e 38 agentes",
+          "body": "Projeto brasileiro simula uma empresa inteira operada por agentes, de redes sociais a vendas e operação, com hierarquia de sete chefes.",
+          "source": "github.com/matheusmongarde/central"
+        },
+        {
+          "title": "lumreels: vídeo vertical cena a cena, em código",
+          "body": "Gerador de texto para vídeo vertical em mais de 100 estilos: cada cena é codificada pelo agente em HTML, SVG e WebGL, e renderizada em MP4 9:16 com trilha.",
+          "source": "github.com/lumtekvn/lumreels"
+        },
+        {
+          "title": "24-7-ai-orchestrator: um Claude Code coordenando tudo, o dia todo",
+          "body": "Blueprint documentado de laboratório híbrido: uma sessão do Claude Code coordena modelos de fronteira e locais em operação contínua, 24 horas por dia.",
+          "source": "github.com/SashaMIT/24-7-ai-orchestrator"
+        },
+        {
+          "title": "oil-slide: o deck é desenhado como imagem e reconstruído editável",
+          "body": "Gerador de apresentações para agentes: o deck inteiro é primeiro desenhado como imagens, para decisão de design, e depois cada slide é reconstruído como arquivo editável.",
+          "source": "github.com/oil-oil/oil-slide"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O agente deixou de ser aplicativo e virou carga de trabalho: precisa de frota, desktop isolado, timeline de PR e até de uma empresa inteira para operar. Nos cantos criativos, o código como meio visual avança no vídeo vertical e no deck editável."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-11-29",
       "date": "2026-11-29",
       "hook": "IA: 29 de novembro",
