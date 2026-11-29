@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-28-21h33",
+      "date": "2026-11-28",
+      "time": "21h33",
+      "hook": "A tarde parada virou descida em degraus: de 60,2 para 59,2 mil ao longo do sábado, e o preço terminou no trecho de baixo do canal, onde permanece há oito horas. O detalhe da noite está no posicionamento: para cada conta apostando na queda, três apostam na alta. Leitura das 21h33.",
+      "caption": "59,2 mil dólares · queda de 1,3% no dia\n\nLeia: https://xbtc.aronpc.dev/#2026-11-28-21h33",
+      "link": "https://xbtc.aronpc.dev/#2026-11-28-21h33",
+      "slides": [
+        {
+          "title": "Sábado de degraus para baixo deixa o Bitcoin em 59,2 mil",
+          "body": "59,2 mil dólares · queda de 1,3% no dia"
+        },
+        {
+          "title": "US$ 59,17 mil",
+          "body": "0,3% abaixo na última hora, 1,3% no dia · volume de US$ 0,56 bi em 24h",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Dia inteiro de perda de terreno, de 60,2 a 59,2 mil · Custo de posição quase zero (0,005%) e três contas na alta para cada uma na baixa, aposta desconfortável depois de um dia de queda",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Onde a noite se decide",
+          "body": "A faixa entre 59,0 e 59,5 mil aguenta há oito horas · Abaixo de 58,9 mil, o próximo piso é 58,5 mil (1,1% abaixo); acima de 59,5 mil com volume, a volta fica entre 60,2 e 60,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-14h31",
       "date": "2026-11-28",
       "time": "14h31",
