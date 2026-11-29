@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-29-00h32",
+      "date": "2026-11-29",
+      "time": "00h32",
+      "hook": "Sábado virou domingo e o Bitcoin nem percebeu: são dezoito horas sem uma vela de uma hora fechar fora da janela de 59,1 a 59,5 mil dólares. A madrugada tem volume fraco e um detalhe curioso nas posições: quase 100 mil BTC abertos, com três de cada quatro apostadores torcendo para o preço subir. Leitura das 00h32.",
+      "caption": "59,3 mil dólares · 0,9% abaixo nas 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-11-29-00h32",
+      "link": "https://xbtc.aronpc.dev/#2026-11-29-00h32",
+      "slides": [
+        {
+          "title": "Dezoito horas no mesmo trecho: Bitcoin abre o domingo em 59,3 mil",
+          "body": "59,3 mil dólares · 0,9% abaixo nas 24 horas"
+        },
+        {
+          "title": "US$ 59,31 mil",
+          "body": "Quase imóvel na última hora (+0,04%) e 0,9% abaixo no dia · volume de US$ 0,52 bi em 24h",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Dezoito horas fechando dentro de 59,1 a 59,5 mil · manter posição alugada ficou mais barato (0,006%) e o interesse aberto encosta nos 100 mil BTC, três de cada quatro na direção da alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O que tira o preço daqui",
+          "body": "Um fechamento abaixo de 59,1 mil (0,4% abaixo) deixa o próximo patamar em 58,5 mil · passar de 59,5 mil com volume aponta a volta para 60,0 mil (1,2% acima)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-21h33",
       "date": "2026-11-28",
       "time": "21h33",
