@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-29-11h32",
+      "date": "2026-11-29",
+      "time": "11h32",
+      "hook": "A moeda subiu até o teto das últimas 24 horas, 60,1 mil, e não conseguiu ficar: o topo da vela marcou 59,79 mil e o preço desceu de volta pro meio da faixa que tinha atravessado. Agora vale 59,62 mil, quase o mesmo número de uma hora atrás. Leitura das 11h32.",
+      "caption": "59,62 mil dólares · −0,09% na hora, +0,24% no dia\n\nLeia: https://xbtc.aronpc.dev/#2026-11-29-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-11-29-11h32",
+      "slides": [
+        {
+          "title": "O teto de 24 horas segurou a subida",
+          "body": "59,62 mil dólares · −0,09% na hora, +0,24% no dia"
+        },
+        {
+          "title": "US$ 59,62 mil",
+          "body": "Quase parado na última hora (−0,09%) e +0,24% no dia · volume de US$ 0,78 bi em 24h, o mais seco da jornada",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O avanço parou na hora de confirmar acima de 60,1 mil e o preço ficou no meio da faixa · Funding +0,0062% e 77,1% das contas compradas, a maior fatia do dia",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A decisão ficou pro fechamento",
+          "body": "Chão da faixa em 59,5 mil (−0,2%) · teto de 24h em 60,1 mil (+0,8%); passando dele, a próxima parada é 60,5 mil (+1,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-10h32",
       "date": "2026-11-29",
       "time": "10h32",
