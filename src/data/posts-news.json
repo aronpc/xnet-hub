@@ -2,6 +2,67 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-11-29",
+      "date": "2026-11-29",
+      "hook": "Skills e MCP: 29 de novembro",
+      "caption": "Sete histórias de hoje: o ecossistema entrou na fase higiene. Scanner antes de instalar skill, desperdício de token medido com número e erro explícito no contrato das tools.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-11-29",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-11-29",
+      "slides": [
+        {
+          "title": "Skills e MCP: 29 de novembro",
+          "body": "Sete histórias de hoje: o ecossistema entrou na fase higiene. Scanner antes de instalar skill, desperdício de token medido com número e erro explícito no contrato das tools."
+        },
+        {
+          "title": "Preflight CLI: antivírus para skills de agente",
+          "body": "CLI que analisa localmente o que uma skill executa antes de você instalá-la. O autor conta que construiu a ferramenta depois de se surpreender com o que as skills que usava faziam.",
+          "source": {
+            "label": "deepwissen.com",
+            "url": "https://deepwissen.com/articles/why-i-built-preflight/"
+          }
+        },
+        {
+          "title": "26 de 32 apps pagam tokens que não precisavam",
+          "body": "Auditoria do leanprompt examinou 32 apps open-source e achou 26 pagando por LLM tokens desnecessários: prompts inchados e contexto desperdiçado embutidos no código.",
+          "source": {
+            "label": "lmwarden.com",
+            "url": "https://lmwarden.com/leanprompt/audits/"
+          }
+        },
+        {
+          "title": "Agentes contornam tools quebradas em silêncio",
+          "body": "Post de engenharia documenta o padrão: quando uma tool MCP falha ou retorna erro, o agente simplesmente tenta outro caminho sem avisar ninguém, e a falha vira silêncio.",
+          "source": {
+            "label": "sajboch.cz",
+            "url": "https://sajboch.cz/en/blog/mcp-send-feedback-tool"
+          }
+        },
+        {
+          "title": "memory-curator: skill que organiza a memória do assistente",
+          "body": "Skill estrutura e cura a memória de longo prazo do assistente, organizando automaticamente o que deve ser lembrado.",
+          "source": "github.com/Rick-newbit/memory-curator"
+        },
+        {
+          "title": "footgun-guard: 72 pegadinhas, 4 camadas de defesa",
+          "body": "GuardList para agentes de código com 72 footguns comuns cobertos por quatro camadas de defesa, da instruction skill ao sandbox.",
+          "source": "github.com/PenglinChina/footgun-guard"
+        },
+        {
+          "title": "actions-speedup: CI mais rápido, com prova de que nada foi pulado",
+          "body": "Skill que analisa runs do GitHub Actions e encurta a espera, anexando evidência de que nenhuma etapa de teste foi cortada.",
+          "source": "github.com/yuwen-cool/actions-speedup"
+        },
+        {
+          "title": "paper-vinyl: dioramas de papel renderizados no Blender",
+          "body": "Skill renderizável que gera dioramas de papel estilizados, cues em dual-track e renders de short no Blender, direto do agente.",
+          "source": "github.com/Rain-dust/paper-vinyl"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skills e MCP entraram na fase de contrato: quem consome quer scanner antes de instalar, quem publica precisa expor erro com clareza, e desperdício de token virou número que se audita. A forma skill, enquanto isso, alcança o Blender."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-11-29",
       "date": "2026-11-29",
       "hook": "Projetos: 29 de novembro",
