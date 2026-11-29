@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-29-16h30",
+      "date": "2026-11-29",
+      "time": "16h30",
+      "hook": "Faltava pouco para os 61 mil: o preço chegou a 0,2% de distância na alta da tarde e, na hora seguinte, devolveu 0,8%, de volta aos 60,4 mil. O dia ainda acumula alta de 1,8%.",
+      "caption": "60,37 mil dólares · queda de 0,8% na hora, alta de 1,8% no dia\n\nLeia: https://xbtc.aronpc.dev/#2026-11-29-16h30",
+      "link": "https://xbtc.aronpc.dev/#2026-11-29-16h30",
+      "slides": [
+        {
+          "title": "61 mil ficou para depois",
+          "body": "60,37 mil dólares · queda de 0,8% na hora, alta de 1,8% no dia"
+        },
+        {
+          "title": "US$ 60,37 mil",
+          "body": "Queda de 0,8% na última hora e alta de 1,8% no dia · volume de US$ 0,88 bi em 24h",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Ainda na metade de cima do canal de 58 a 61 mil, com menos gás · funding +0,008% e 3,13 posições de alta para cada posição contrária, o lado comprado lotado",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O dia mora entre 58 e 61 mil",
+          "body": "61,0 mil fica 1,0% acima do preço · 58,0 mil, 3,9% abaixo",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-15h30",
       "date": "2026-11-29",
       "time": "15h30",
