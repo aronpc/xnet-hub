@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-29-03h32",
+      "date": "2026-11-29",
+      "time": "03h32",
+      "hook": "Vinte e uma horas preso entre 59,1 e 59,5 mil, e a madrugada enfim reagiu: a vela das 02h fechou em 59,58 mil dólares, o primeiro fechamento de uma hora acima dessa janela desde ontem à tarde. Ainda é ensaio, com volume congelado em 0,55 bi e quase nenhum dinheiro novo por perto. A prova fica no topo do dia, 59,9 mil. Leitura das 03h32.",
+      "caption": "59,48 mil dólares · 0,5% abaixo nas 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-11-29-03h32",
+      "link": "https://xbtc.aronpc.dev/#2026-11-29-03h32",
+      "slides": [
+        {
+          "title": "Faixa de 21 horas cede na madrugada; topo do dia é a prova",
+          "body": "59,48 mil dólares · 0,5% abaixo nas 24 horas"
+        },
+        {
+          "title": "US$ 59,48 mil",
+          "body": "+0,1% na última hora e −0,5% no dia · volume de US$ 0,55 bi em 24h",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Primeiro fechamento acima de 59,5 mil em ~21h, ainda sem volume para confirmar · segurar posição ficou mais barato (0,0045%) e 3 de cada 4 posições abertas seguem na direção da alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Tudo agora depende do topo do dia",
+          "body": "Piso imediato 59,25 mil (−0,4%) · topo 24h 59,87 mil (+0,7%), com o número redondo 60 mil logo acima",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-00h32",
       "date": "2026-11-29",
       "time": "00h32",
