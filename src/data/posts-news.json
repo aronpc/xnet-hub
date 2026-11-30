@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-11-30",
+      "date": "2026-11-30",
+      "hook": "Projetos: 30 de novembro",
+      "caption": "Sete ferramentas de hoje: um WhatsApp para conversar com seus agentes, agente de browser 100% local, política de agente como SDK, edição de vídeo apagando palavras, e ainda um benchmark de lago de carpas.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-11-30",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-11-30",
+      "slides": [
+        {
+          "title": "Projetos: 30 de novembro",
+          "body": "Sete ferramentas de hoje: um WhatsApp para conversar com seus agentes, agente de browser 100% local, política de agente como SDK, edição de vídeo apagando palavras, e ainda um benchmark de lago de carpas."
+        },
+        {
+          "title": "Pippin: converse com seus agentes de qualquer dispositivo",
+          "body": "App para mandar e receber mensagens dos seus agentes de código, como Claude Code, de qualquer aparelho, no estilo WhatsApp da sua frota.",
+          "source": {
+            "label": "pippin.chat",
+            "url": "https://pippin.chat"
+          }
+        },
+        {
+          "title": "WebBrain: agente de browser rodando em LLM local",
+          "body": "Agente de navegador open-source que roda com Ollama e llama.cpp, sem enviar nada para API externa.",
+          "source": {
+            "label": "github.com/webbrain-one",
+            "url": "https://github.com/webbrain-one/webbrain"
+          }
+        },
+        {
+          "title": "White Circle: sua política de agente como SDK",
+          "body": "SDK Python que checa mensagens, chamadas de ferramenta, passos de agente e imagens contra a política que o seu time define, aplicada no runtime.",
+          "source": {
+            "label": "github.com/whitecircle",
+            "url": "https://github.com/whitecircle/whitecircle-python"
+          }
+        },
+        {
+          "title": "pass@k para agentes: \"funcionou uma vez\" vira taxa mensurável",
+          "body": "CLI e serviço HTTP que roda a mesma task de agente N vezes e reporta pass@k, pass^k e um gate de CI, neutro de framework.",
+          "source": {
+            "label": "github.com/GenAIFigure",
+            "url": "https://github.com/GenAIFigure/agent-reliability-runner"
+          }
+        },
+        {
+          "title": "Wideband: inferência com preço fixo, limite por velocidade",
+          "body": "Serviço de inferência com plano flat: você paga fixo e o limite é a velocidade da sua slot, não a contagem de tokens.",
+          "source": {
+            "label": "wideband.dev",
+            "url": "https://wideband.dev"
+          }
+        },
+        {
+          "title": "cutword: edite o vídeo apagando palavras",
+          "body": "Alternativa local e open-source ao Descript: delete uma palavra da transcrição e o vídeo corta junto, com legendas animadas.",
+          "source": {
+            "label": "github.com/ast3rix-ai",
+            "url": "https://github.com/ast3rix-ai/cutword"
+          }
+        },
+        {
+          "title": "Fish Pond: o benchmark do lago de carpas 3D",
+          "body": "Benchmark de prompt para agentes de código: entrega a task a qualquer agente e mede se ele constrói um lago de carpas 3D, passou ou falhou.",
+          "source": {
+            "label": "github.com/sudoingX",
+            "url": "https://github.com/sudoingX/fish-pond"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O dia entregou ferramenta pequena atacando dor pontual: conversar com a frota, política no runtime, estatística de confiabilidade, edição de vídeo local. Não apareceu plataforma nova para adotar. E a primeira vítima visível da consolidação do vibe-coding fecha o quadro: a Rocket, rival indiana de Lovable e Replit, encerrou as operações. O mercado premia escala global, não cópia regional."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-11-30",
       "date": "2026-11-30",
       "hook": "IA: 30 de novembro",
