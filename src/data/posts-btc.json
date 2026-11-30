@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-30-18h32",
+      "date": "2026-11-30",
+      "time": "18h32",
+      "hook": "Depois de um dia inteiro no vermelho, o Bitcoin saltou da mínima e voltou ao meio do range. O sentimento segue em medo extremo, mas 4 de cada 5 contas continuam compradas.",
+      "caption": "US$ 58,7 mil, +1,1% na última hora. O dia ainda está em queda de 1,7%.\n\nLeia: https://xbtc.aronpc.dev/#2026-11-30-18h32",
+      "link": "https://xbtc.aronpc.dev/#2026-11-30-18h32",
+      "slides": [
+        {
+          "title": "O repique que devolveu o BTC ao meio do range",
+          "body": "US$ 58,7 mil, +1,1% na última hora. O dia ainda está em queda de 1,7%."
+        },
+        {
+          "title": "US$ 58,7 mil",
+          "body": "Δ1h +1,1% · Δ24h -1,7% · volume US$ 1,37 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preso entre 58,0 e 59,2 mil depois do repique · funding +0,006% e 79% das contas compradas",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "59,2 mil é o teto imediato",
+          "body": "Mínima do dia em 57,9 mil (-1,3%) · próximo teto: 59,2 mil (+0,9%)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-17h31",
       "date": "2026-11-30",
       "time": "17h31",
