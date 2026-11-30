@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-30-00h33",
+      "date": "2026-11-30",
+      "time": "00h33",
+      "hook": "O domingo inteiro de vai e volta entre 58 e 60,5 mil terminou sem decisão. A primeira leitura de segunda chega diferente: depois de horas marcando neutro, o painel aponta alta, com a cotação rondando 60,3 mil e um teto novo desenhado em 61,0.",
+      "caption": "Primeira leitura de segunda-feira com viés de alta e preço na borda de cima do intervalo de 24h.\n\nLeia: https://xbtc.aronpc.dev/#2026-11-30-00h33",
+      "link": "https://xbtc.aronpc.dev/#2026-11-30-00h33",
+      "slides": [
+        {
+          "title": "Depois de horas no neutro, alta",
+          "body": "Primeira leitura de segunda-feira com viés de alta e preço na borda de cima do intervalo de 24h."
+        },
+        {
+          "title": "US$ 60,29 mil",
+          "body": "Δ1h +0,5% · Δ24h +1,7% · volume US$ 1,22B",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Zona alta do intervalo de 24h, de 58,0 a 61,0 mil · Smart money: funding neutro (+0,009%); posições compradas seguem 2,96x as vendidas",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Faltam 1,2% para o teto novo",
+          "body": "Teto em 61,0 mil (+1,2%), base em 58,0 mil (-3,8%). Passado o teto, o próximo número do mapa é 62,0; perdida a base, 57,0."
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-21h31",
       "date": "2026-11-29",
       "time": "21h31",
