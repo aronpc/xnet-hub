@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-30-05h35",
+      "date": "2026-11-30",
+      "time": "05h35",
+      "hook": "O Bitcoin das 60,3 mil da virada já ficou para trás: cedeu mais de 1% na madrugada e parou a 59,5 mil, no meio exato da faixa de 24 horas. Nenhum dos lados mostra convicção por aqui.",
+      "caption": "Viés neutro, preço no centro da faixa após ceder mais de 1% desde a virada.\n\nLeia: https://xbtc.aronpc.dev/#2026-11-30-05h35",
+      "link": "https://xbtc.aronpc.dev/#2026-11-30-05h35",
+      "slides": [
+        {
+          "title": "Segunda desliza para o centro da faixa",
+          "body": "Viés neutro, preço no centro da faixa após ceder mais de 1% desde a virada."
+        },
+        {
+          "title": "US$ 59,5 mil",
+          "body": "Δ1h -0,56% · Δ24h +1,08% · volume US$ 1,2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Centro da faixa de 58,2 a 61,0 mil · posição dos grandes neutra: funding +0,003%, razão comprados/vendidos 2,9x",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "61,0 mil segue o limite de cima",
+          "body": "Limite superior a +2,6%, inferior em 58,0 mil (-2,5%). O dia continua entre essas duas marcas.",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-03h32",
       "date": "2026-11-30",
       "time": "03h32",
