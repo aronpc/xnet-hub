@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-30-17h31",
+      "date": "2026-11-30",
+      "time": "17h31",
+      "hook": "O Bitcoin passou a segunda inteira caindo: saiu dos 60,4 mil no começo do dia e desceu degrau a degrau até encostar na mínima de 24h, com medo extremo no ar.",
+      "caption": "US$ 58,0 mil, a 0,2% da mínima do dia. Nenhum repique de fôlego até aqui.\n\nLeia: https://xbtc.aronpc.dev/#2026-11-30-17h31",
+      "link": "https://xbtc.aronpc.dev/#2026-11-30-17h31",
+      "slides": [
+        {
+          "title": "O dia apontou pra baixo o tempo inteiro",
+          "body": "US$ 58,0 mil, a 0,2% da mínima do dia. Nenhum repique de fôlego até aqui."
+        },
+        {
+          "title": "US$ 58,0 mil",
+          "body": "Δ1h -0,17% · Δ24h -3,95% · volume US$ 1,4 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "18 velas de queda desde 60,4 mil, repiques fracos · 78% das contas ainda na ponta comprada, funding +0,007%",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "57,9 mil é a linha do dia",
+          "body": "Mínima de 24h em 57,9 mil (-0,2%) · teto seguinte: 59,0 mil (+2,6%)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-05h35",
       "date": "2026-11-30",
       "time": "05h35",
