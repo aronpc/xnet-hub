@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-11-30",
+      "date": "2026-11-30",
+      "hook": "IA: 30 de novembro",
+      "caption": "Oito histórias de hoje: um rumor de criptografia quebrada fez a comunidade criar um grupo de revisão, o caso Trump×Nvidia chegou ao Congresso, e a OpenAI desligou hoje mesmo três ferramentas de agente.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-11-30",
+      "link": "https://xnews.aronpc.dev/#ia-2026-11-30",
+      "slides": [
+        {
+          "title": "IA: 30 de novembro",
+          "body": "Oito histórias de hoje: um rumor de criptografia quebrada fez a comunidade criar um grupo de revisão, o caso Trump×Nvidia chegou ao Congresso, e a OpenAI desligou hoje mesmo três ferramentas de agente."
+        },
+        {
+          "title": "Rumor de IA quebrando criptografia cria grupo de revisão",
+          "body": "Um claim de \"grande avanço da Anthropic em criptanálise\" viralizou junto com rumores, amplificados por Elon Musk, de que um laboratório teria quebrado o RSA-2048. Criptógrafos criaram o Cryptography Incident Review Group para investigar descobertas em meio ao ruído. Até agora, nenhuma prova.",
+          "source": {
+            "label": "CyberScoop — 29 nov",
+            "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+          }
+        },
+        {
+          "title": "Caso Trump×Nvidia chega ao Congresso",
+          "body": "The Guardian estima que a intervenção de Trump para reinstatar Jensen Huang somou cerca de US$ 15 milhões ao patrimônio dele. Contas ligadas a Trump compraram até US$ 380 mil em ações Nvidia dois meses antes da saída de Huang, que foi convocado ao Congresso. No primeiro all-hands sem Huang, a CFO anunciou aumentos e equity adiantado.",
+          "source": {
+            "label": "The Guardian — 29 nov",
+            "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang"
+          }
+        },
+        {
+          "title": "Quênia publica 6 deveres para agentes de IA",
+          "body": "O regulador de dados do Quênia publicou diretrizes com seis deveres para agentes: mandato por escrito, responsável nomeado e sign-off humano documentado antes de um agente pagar, transferir fundos, suspender contas ou compartilhar dados pessoais.",
+          "source": {
+            "label": "ODPC — Quênia",
+            "url": "https://kya.fi/news-2026-11-28-kenya-odpc-agentic-ai"
+          }
+        },
+        {
+          "title": "Hoje a OpenAI desliga Agent Builder, Evals e prompts reutilizáveis",
+          "body": "Prazo final do desligamento anunciado em junho: Agent Builder do ChatGPT, dashboard e API de Evals e a API de prompt objects param hoje. A migração aponta para AgentKit e Responses API; Evals já estavam read-only desde 31 de outubro.",
+          "source": {
+            "label": "Fórum OpenAI",
+            "url": "https://community.openai.com/t/deprecation-notice-prompt-objects-in-the-api-will-be-shut-down-on-november-30th-2026/1382593/8"
+          }
+        },
+        {
+          "title": "TrojanMaxxing: backdoor implantado direto nos pesos",
+          "body": "Paper no arXiv demonstra inserir backdoor em modelos de visão-linguagem manipulando pesos uma única vez, sem retreino. A técnica chama isso de programação one-shot no espaço de pesos.",
+          "source": {
+            "label": "arXiv — 29 nov",
+            "url": "https://arxiv.org/abs/2611.27425"
+          }
+        },
+        {
+          "title": "Geração de texto até 7,5× mais rápida, sem mudar a saída",
+          "body": "Novo paper no arXiv afirma até 7,5× de aceleração na geração de texto preservando o output exato. Sai dias depois do DeepCrossAttention do Google, que entregou 3× com a mesma qualidade.",
+          "source": {
+            "label": "arXiv — 30 nov",
+            "url": "https://arxiv.org/abs/2611.33896"
+          }
+        },
+        {
+          "title": "\"Claude e eu encontramos um candidato a planeta anão\"",
+          "body": "Astrônomo amador relata em primeira pessoa como processou dados públicos com o Claude e identificou um candidato a planeta anão no Sistema Solar.",
+          "source": {
+            "label": "Joshua Wolk — 29 nov",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+          }
+        },
+        {
+          "title": "Dezembro começa sem nenhum modelo novo confirmado",
+          "body": "Levantamento de hoje: nenhum laboratório confirmou lançamento para dezembro. Rumores de Opus 5.6 e Sonnet 5.6 circulam, mas a Anthropic não anunciou nada: o claim rastreia um post sobre rota de modelo removida, evidência de atividade, não de data.",
+          "source": {
+            "label": "AI Tools Recap — 30 nov",
+            "url": "https://aitoolsrecap.com/Blog/ai-news-november-30-2026"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O dia foi de rumor e ruído macro: cripto em pânico organizando revisão, Nvidia no Congresso, gigantes no tribunal. Os sinais que ficam são técnicos: inferência 7,5× mais rápida com saída idêntica, backdoor one-shot nos pesos, e a OpenAI desligando produtos que gente demais tinha construído em cima. Dezembro começa sem lançamento confirmado, mas com rumor de 5.6 circulando."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-11-29",
       "date": "2026-11-29",
       "hook": "Skills e MCP: 29 de novembro",
