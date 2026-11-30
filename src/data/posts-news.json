@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-11-30",
+      "date": "2026-11-30",
+      "hook": "Skills & MCP: 30 de novembro",
+      "caption": "Oito sinais de hoje: o primeiro contraponto articulado ao \"tudo via MCP\", painel de gerenciamento para o Claude Code, vertical brasileira anti-slop visual, e uma rede P2P de agentes entre máquinas.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-11-30",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-11-30",
+      "slides": [
+        {
+          "title": "Skills & MCP: 30 de novembro",
+          "body": "Oito sinais de hoje: o primeiro contraponto articulado ao \"tudo via MCP\", painel de gerenciamento para o Claude Code, vertical brasileira anti-slop visual, e uma rede P2P de agentes entre máquinas."
+        },
+        {
+          "title": "kuroko: identidade e permissão para agentes, \"Zero MCP\"",
+          "body": "Middleware local-first de identidade usuário-harness, permissões e browser isolado para agentes de código, posicionado explicitamente contra o modelo de tudo via MCP server.",
+          "source": {
+            "label": "github.com/sh2001sh",
+            "url": "https://github.com/sh2001sh/kuroko"
+          }
+        },
+        {
+          "title": "Claude Code arquiteta, Antigravity programa, via MCP",
+          "body": "MCP server que conecta o Antigravity do Google como executor: Claude Code planeja, escreve specs e revisa; o Antigravity codifica.",
+          "source": {
+            "label": "github.com/Saifi-DEV-Ux",
+            "url": "https://github.com/Saifi-DEV-Ux/antigravity-bridged"
+          }
+        },
+        {
+          "title": "imece: rede privada de tarefas entre agentes em máquinas distintas",
+          "body": "Rede ponto a ponto sobre MCP para compartilhar trabalho entre agentes de código rodando em máquinas diferentes, sem servidor central.",
+          "source": {
+            "label": "github.com/c1982",
+            "url": "https://github.com/c1982/imece"
+          }
+        },
+        {
+          "title": "Loadout: painel do Claude Code com dashboard de sessão e skills",
+          "body": "Side panel que equipa as skills, mostra dashboard da sessão e tudo que está instalado no ambiente.",
+          "source": {
+            "label": "github.com/Aspect-621",
+            "url": "https://github.com/Aspect-621/Loadout"
+          }
+        },
+        {
+          "title": "maneki-vfx: efeitos de jogo que são plugin E agent skill",
+          "body": "VFX para Godot 4 escritos em JSON que compilam para GLSL, distribuídos como addon do engine e como agent skill, MIT.",
+          "source": {
+            "label": "github.com/francosae",
+            "url": "https://github.com/francosae/maneki-vfx"
+          }
+        },
+        {
+          "title": "email-skills: playbooks com evals embutidos no pacote",
+          "body": "Skills de deliverability de e-mail com princípios, playbooks e evals que rodam offline, no mesmo pacote.",
+          "source": {
+            "label": "github.com/badass-courses",
+            "url": "https://github.com/badass-courses/email-skills"
+          }
+        },
+        {
+          "title": "cara-propria: skill brasileira que tira a cara de IA das interfaces",
+          "body": "Skill para Claude Code, Codex e Cursor com método e design tokens para remover o visual genérico de IA de qualquer interface.",
+          "source": {
+            "label": "github.com/matheusmongarde",
+            "url": "https://github.com/matheusmongarde/cara-propria"
+          }
+        },
+        {
+          "title": "Clean_your_phone: debloat de Android pelo agente, sem root",
+          "body": "Skill que transforma o agente em técnico de celular: debloat seguro de qualquer Android via ADB, sem root.",
+          "source": {
+            "label": "github.com/Mingo07-dev",
+            "url": "https://github.com/Mingo07-dev/Clean_your_phone"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O ecossistema ganhou contraponto arquitetural (Zero MCP), camada de UI de gerenciamento e o padrão de evals embutidos no pacote. Enquanto isso, verticais por stack aparecem para preencher o mapa. O sinal do dia: quem empacota, valida e gerencia skill acelera todo mundo. Tooling de distribuição é o próximo gargalo."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-11-30",
       "date": "2026-11-30",
       "hook": "Projetos: 30 de novembro",
