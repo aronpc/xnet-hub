@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-29-20h30",
+      "date": "2026-11-29",
+      "time": "20h30",
+      "hook": "Às 15h30 o dia rendia 1,8% e esbarrava nos 61 mil. Passadas cinco horas, o placar de 24h virou negativo: -0,3%, preço em 59,2 mil. O humor segue no fundo da escala, em 11, e mesmo assim o dinheiro posicionado aponta para cima, na razão de 3 para 1.",
+      "caption": "Leitura das 20h30 de domingo, 29/11\n\nLeia: https://xbtc.aronpc.dev/#2026-11-29-20h30",
+      "link": "https://xbtc.aronpc.dev/#2026-11-29-20h30",
+      "slides": [
+        {
+          "title": "O ganho da tarde evaporou",
+          "body": "Leitura das 20h30 de domingo, 29/11"
+        },
+        {
+          "title": "US$ 59,20 mil",
+          "body": "Δ1h -0,4% · Δ24h -0,3% · volume US$ 1,05B",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Faixa média do trecho de 58 a 61 mil · Smart money: funding +0,007%, posicionamento 3 para 1 em alta",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Duas portas no fim do trecho",
+          "body": "Piso de 58 mil (-2,0%) · Teto de 61 mil (+3,0%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-18h30",
       "date": "2026-11-29",
       "time": "18h30",
