@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-06h38",
+      "date": "2026-12-01",
+      "time": "06h38",
+      "hook": "A madrugada inteira o Bitcoin esbarrou nos 61 mil sem conseguir passar. Às 06h38 passou: negocia a 61,1 mil, ponto mais alto do dia, na posição 96% da faixa de 24 horas.",
+      "caption": "A marca que segurou três leituras seguidas ficou para trás; a seguinte é 61,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-06h38",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-06h38",
+      "slides": [
+        {
+          "title": "61,1 mil: o preço mais alto do dia",
+          "body": "A marca que segurou três leituras seguidas ficou para trás; a seguinte é 61,5 mil."
+        },
+        {
+          "title": "US$ 61.146",
+          "body": "Δ1h +0,8% · Δ24h +3,2% · volume US$ 35,5 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço encostado no limite superior da faixa de 24h (57,9 a 61,3 mil) · Smart money: funding +0,010%, neutro; L/S 2,64, menos comprador que na madrugada",
+          "source": "https://www.binance.com"
+        },
+        {
+          "title": "61,5 mil é a marca agora",
+          "body": "Acima de 61,5 mil (+0,6%), a referência seguinte é 62,0 mil; abaixo de 58,0 mil (−5,2%), 57,5 mil"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-04h36",
       "date": "2026-12-01",
       "time": "04h36",
