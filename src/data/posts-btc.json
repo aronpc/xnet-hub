@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-01h30",
+      "date": "2026-12-01",
+      "time": "01h30",
+      "hook": "Três velas de alta em sequência levaram o Bitcoin a 60,5 mil, rente ao teto da faixa de 24 horas. Sem euforia por perto: o índice de sentimento segue em 12, medo extremo. A leitura de 01h30 aponta continuação enquanto os 60 mil segurarem.",
+      "caption": "US$ 60,5 mil, com o dia em +0,5% e a última hora em +0,4%. Sentimento: medo extremo (F&G 12).\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-01h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-01h30",
+      "slides": [
+        {
+          "title": "O preço sobe e o medo continua",
+          "body": "US$ 60,5 mil, com o dia em +0,5% e a última hora em +0,4%. Sentimento: medo extremo (F&G 12)."
+        },
+        {
+          "title": "US$ 60,5 mil",
+          "body": "Δ1h +0,4% · Δ24h +0,5% · volume US$ 1,49 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Três velas de recuperação até o topo da faixa de 24h · funding +0,01%, neutro · L/S 3,10 · OI 104,2k BTC",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "Teto em 60,6 mil",
+          "body": "Acima de 60.650, a referência seguinte é 61.500. Perdeu 60.200, reteste de 60.000. Suporte 60.000 (−0,9%) · resistência 61.000 (+0,8%)",
+          "source": "https://www.binance.com"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-23h31",
       "date": "2026-11-30",
       "time": "23h31",
