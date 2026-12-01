@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-03h32",
+      "date": "2026-12-01",
+      "time": "03h32",
+      "hook": "O repique da madrugada amorteceu antes dos 61 mil: o preço tocou 60,5 mil, deu meia-volta e agora negocia a 60,3 mil, com a leitura de volta à lateralidade. O dia segue quase estável, em +0,3%, sem convicção em nenhum lado.",
+      "caption": "US$ 60,3 mil · Δ1h -0,3% · Δ24h +0,3%. Preço na zona alta do corredor de 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-03h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-03h32",
+      "slides": [
+        {
+          "title": "A subida perdeu o embalo",
+          "body": "US$ 60,3 mil · Δ1h -0,3% · Δ24h +0,3%. Preço na zona alta do corredor de 24 horas."
+        },
+        {
+          "title": "US$ 60,3 mil",
+          "body": "Δ1h -0,3% · Δ24h +0,3% · volume US$ 1,54 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Zona alta do corredor de 24h (57,5 a 61,0 mil), sem tração para atravessar · Smart money: funding +0,009%, neutro · L/S 2,81, maioria compradora esticada é o ponto de atenção para uma correção rápida",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "61 mil continua sendo a marca",
+          "body": "Acima de 61,0 mil (+1,2%) a referência seguinte é 62,0 mil; abaixo de 57,5 mil (-4,6%), 56,5 mil. Fora disso, o corredor se redesenha",
+          "source": "https://www.binance.com"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-01h30",
       "date": "2026-12-01",
       "time": "01h30",
