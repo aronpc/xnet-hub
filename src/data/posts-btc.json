@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-11-30-20h32",
+      "date": "2026-11-30",
+      "time": "20h32",
+      "hook": "Três altas seguidas, e a marca de 59,2 mil que apertava o preço por cima ficou para trás. Do dia inteiro no vermelho, sobrou só um empate técnico.",
+      "caption": "US$ 59,5 mil, +1,1% na última hora. A queda do dia encolheu para 0,3%.\n\nLeia: https://xbtc.aronpc.dev/#2026-11-30-20h32",
+      "link": "https://xbtc.aronpc.dev/#2026-11-30-20h32",
+      "slides": [
+        {
+          "title": "A marca que segurava o preço cedeu",
+          "body": "US$ 59,5 mil, +1,1% na última hora. A queda do dia encolheu para 0,3%."
+        },
+        {
+          "title": "US$ 59,5 mil",
+          "body": "Δ1h +1,1% · Δ24h -0,3% · volume US$ 1,32 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Recuperação devolve o preço ao meio da faixa do dia · funding +0,009% e 78% das contas posicionadas na compra",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Depois de 59,2, vem 60 mil",
+          "body": "Referência de baixo: 59,2 mil (-0,5%) · referência de cima: 60,0 mil (+0,8%)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-18h32",
       "date": "2026-11-30",
       "time": "18h32",
