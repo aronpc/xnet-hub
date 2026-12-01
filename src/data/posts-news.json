@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-01",
+      "date": "2026-12-01",
+      "hook": "Projetos: 1º de dezembro",
+      "caption": "Sete repos de hoje: uma linguagem desenhada pra software escrito por agentes, pesos de LLM escritos como código, e duas ferramentas nas dores de sempre (token burn e evals).\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-01",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-01",
+      "slides": [
+        {
+          "title": "Projetos: 1º de dezembro",
+          "body": "Sete repos de hoje: uma linguagem desenhada pra software escrito por agentes, pesos de LLM escritos como código, e duas ferramentas nas dores de sempre (token burn e evals)."
+        },
+        {
+          "title": "Truss: linguagem feita pra software escrito por agentes",
+          "body": "O repo finiteloop/truss se apresenta como uma linguagem de programação desenhada pra software escrito por agentes e juntou 268 estrelas nas primeiras 48 horas. Foi o repo de IA legítimo mais estrelado do período.",
+          "source": {
+            "label": "github.com/finiteloop/truss",
+            "url": "https://github.com/finiteloop/truss"
+          }
+        },
+        {
+          "title": "Gemini 4 escreveu os pesos iniciais de um LLM como código",
+          "body": "Os pesos iniciais de um LLM foram escritos como código por outro modelo, o Gemini 4. A inicialização fica auditável e editável via diff e PR. Virou a discussão nº 1 do dia no HN.",
+          "source": {
+            "label": "weights-as-code.pages.dev",
+            "url": "https://weights-as-code.pages.dev/"
+          }
+        },
+        {
+          "title": "Fewer alega cortar 86% dos tokens do Claude Code",
+          "body": "Show HN de ferramenta que comprime o contexto entre agente e API: alega redução de 86% no token burn do Claude Code mantendo a qualidade das respostas. A comunidade já começou a replicar a medição.",
+          "source": {
+            "label": "github.com/hazemdawahi/fewer",
+            "url": "https://github.com/hazemdawahi/fewer"
+          }
+        },
+        {
+          "title": "Dante Security: SIEM do que agentes fazem dentro de casa",
+          "body": "Empresa israelense apresentou plataforma que monitora tool calls, acessos e desvios de agentes de IA dentro das organizações, posicionada como SIEM de agentes.",
+          "source": {
+            "label": "Calcalist",
+            "url": "https://www.calcalistech.com/ctechnews/article/h18nob7kml"
+          }
+        },
+        {
+          "title": "\"Google Maps\" pra navegar codebases",
+          "body": "Show HN do Twing.dev: mindmap navegável estilo street-view do codebase, com demo no repo Transformers do HuggingFace. Dá pra dirigir pela arquitetura em vez de ler arquivo por arquivo.",
+          "source": {
+            "label": "mindmap.twing.dev",
+            "url": "https://mindmap.twing.dev/transformers/drive"
+          }
+        },
+        {
+          "title": "PocketLLM Lite: GGUF offline no Android",
+          "body": "App Android livre que roda modelos GGUF (Llama, Qwen, Gemma) 100% offline no telefone, sem dependência de nuvem.",
+          "source": {
+            "label": "github.com/PocketLLM/pocketllm-lite",
+            "url": "https://github.com/PocketLLM/pocketllm-lite"
+          }
+        },
+        {
+          "title": "Gatecheck: harness de evals legível numa tarde",
+          "body": "Mini-framework de avaliação de LLM projetado pra ser lido por inteiro em uma tarde, sem mágica, pra times que querem auditar o que medem.",
+          "source": {
+            "label": "github.com/satchmakua/gatecheck",
+            "url": "https://github.com/satchmakua/gatecheck"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Duas apostas estruturais (linguagem própria pra agentes no Truss, pesos como código no weights-as-code) e duas ferramentas nas dores crônicas (Fewer no token burn, Gatecheck nos evals). O sinal da rodada: o custo de rodar agentes virou o problema que todo repo novo quer resolver primeiro."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-01",
       "date": "2026-12-01",
       "hook": "IA: 1º de dezembro",
