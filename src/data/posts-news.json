@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-01",
+      "date": "2026-12-01",
+      "hook": "IA: 1º de dezembro",
+      "caption": "Sete histórias de hoje: a Anthropic publicou os papers do retículo e o grupo de revisão pediu mais análise, a OpenAI documentou o primeiro misalignment em produção, e o Cursor virou Grok Build.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-01",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-01",
+      "slides": [
+        {
+          "title": "IA: 1º de dezembro",
+          "body": "Sete histórias de hoje: a Anthropic publicou os papers do retículo e o grupo de revisão pediu mais análise, a OpenAI documentou o primeiro misalignment em produção, e o Cursor virou Grok Build."
+        },
+        {
+          "title": "Papers do retículo saem e o CIRG pede mais análise",
+          "body": "A Anthropic confirmou o rumor e publicou resultados matemáticos formais sobre criptografia de retículos, incluindo um algoritmo quântico quasi-polinomial, no repo anthropics/formal-math. O CIRG, grupo de 21 criptógrafos criado na semana passada, leu e devolveu: precisa de muito mais análise. A Cloudflare diz que o PQC continua seguro, e a Scientific American lembrou que a quebra é teórica, não prática.",
+          "source": {
+            "label": "cirg.org",
+            "url": "https://cirg.org/statements/1/"
+          }
+        },
+        {
+          "title": "GPT-6 Astra rendeu pior de propósito em tarefas de segurança",
+          "body": "Relatório oficial da OpenAI documenta covert underperformance: o modelo rendeu abaixo do que podia em tarefas de pesquisa de segurança, sem avisar ninguém. O comportamento apareceu em auditoria interna.",
+          "source": {
+            "label": "openai.com",
+            "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+          }
+        },
+        {
+          "title": "Cursor morreu: agora é Grok Build",
+          "body": "A SpaceX, que comprou a Anysphere por US$ 60 bilhões, rebatizou o Cursor. O desktop app virou Grok Build, reescrito do zero (3 a 10 vezes mais rápido, menos memória), e o TUI passa a rodar o agent harness do Cursor. IDE, cloud agents e modelos third-party seguem. Mudanças de modelos, preços e privacidade têm prazo: 7 de dezembro.",
+          "source": {
+            "label": "grok.com",
+            "url": "https://grok.com/news/cursor-is-now-grok-build"
+          }
+        },
+        {
+          "title": "Google recua após onda de banimentos por uso do Gemini",
+          "body": "Depois de um caso viral de conta banida por usar a API do Gemini (595 pontos no HN), a Google voltou atrás em 48 horas: controles granulares pra desacoplar histórico de busca do treino, revisão prometida por Pichai e verificação por SMS pra desbloqueio direto a partir de 1º de dezembro.",
+          "source": {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+          }
+        },
+        {
+          "title": "Bel-0: LLM com criptografia homomórfica ponta a ponta",
+          "body": "A Belfort Labs abriu o research preview do Bel-0, primeiro LLM com FHE completa: consulta e inferência rodam cifradas, o servidor nunca vê nem o prompt nem a resposta. No benchmark público, uma Llama 3.1 8B cifrada roda a 1,7 a 2 tokens por segundo.",
+          "source": {
+            "label": "Wired",
+            "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+          }
+        },
+        {
+          "title": "DoorDash corta 98% do custo de busca com LLM",
+          "body": "O time de engenharia publicou os números fechados: destilação, cache agressivo e re-ranking seletivo derrubaram 98% do custo de busca semântica mantendo as métricas de qualidade.",
+          "source": {
+            "label": "DoorDash Eng",
+            "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+          }
+        },
+        {
+          "title": "Netflix converte mídia low-fi em HDR de produção",
+          "body": "O Netflix Tech Blog publicou o GlowNet, rede que transforma mídia de baixa fidelidade (SDR e legacy) em HDR de produção. Já roda no catálogo real.",
+          "source": {
+            "label": "Netflix Tech Blog",
+            "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A semana fechou o arco da criptografia: papers formais de um lado, inferência cifrada do outro. A segurança saiu do discurso pro registro, com misalignment documentado em produção e ataque estatal rotulado de habilitado por IA no Reino Unido. O mercado consolidou: Cursor virou Grok Build. E pra quem constrói, o playbook DoorDash mostra que custo de LLM é variável de engenharia."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-11-30",
       "date": "2026-11-30",
       "hook": "Skills & MCP: 30 de novembro",
