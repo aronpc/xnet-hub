@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-04h36",
+      "date": "2026-12-01",
+      "time": "04h36",
+      "hook": "Poucas horas depois de recuar dos 60,5 mil, o Bitcoin voltou à mesma região e a leitura das 04h36 aponta alta de novo: o preço está a menos de 1% dos 61 mil, o limite da faixa do dia.",
+      "caption": "US$ 60,5 mil, de novo na parte alta da faixa do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-04h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-04h36",
+      "slides": [
+        {
+          "title": "A subida voltou",
+          "body": "US$ 60,5 mil, de novo na parte alta da faixa do dia."
+        },
+        {
+          "title": "US$ 60,5 mil",
+          "body": "Δ1h +0,4% · Δ24h +1,5% · volume US$ 1,55 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço no andar de cima da faixa de 24h (57,5 a 61,0 mil), dia em +1,5% · Funding +0,010%, neutro · L/S 2,71, menos comprador que na madrugada (3,10)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "61 mil de fronteira",
+          "body": "Acima de 61,0 mil (+0,8%), o próximo número é 62,0 mil; abaixo de 57,5 mil (−5,0%), 56,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-03h32",
       "date": "2026-12-01",
       "time": "03h32",
