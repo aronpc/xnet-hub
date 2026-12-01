@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-11h32",
+      "date": "2026-12-01",
+      "time": "11h32",
+      "hook": "O dia segue positivo (+1,8% em 24h), mas o índice de sentimento caiu a 12, o fundo da escala: leitura de medo extremo. O preço está a 60,3 mil dólares, no meio da faixa do dia. A manhã que passou dos 61 mil não se sustentou.",
+      "caption": "O sentimento tocou 12; o preço segue 1,8% acima de ontem à mesma hora.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-11h32",
+      "slides": [
+        {
+          "title": "Medo extremo com o dia em alta",
+          "body": "O sentimento tocou 12; o preço segue 1,8% acima de ontem à mesma hora."
+        },
+        {
+          "title": "US$ 60,3 mil",
+          "body": "Δ1h -0,8% · Δ24h +1,8% · volume US$ 1,6 bi",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no meio da faixa de 24h (57,5 a 61,5 mil) · funding +0,010% e L/S 2,18: dinheiro alavancado comprado, sem exagero",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "61,5 mil acima · 57,5 mil abaixo",
+          "body": "A passagem pelos 61 mil não durou; as pontas do dia ficam a +1,9% e a -4,7% do preço atual"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-06h38",
       "date": "2026-12-01",
       "time": "06h38",
