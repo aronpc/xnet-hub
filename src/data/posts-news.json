@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-01",
+      "date": "2026-12-01",
+      "hook": "Skills e MCP: 1º de dezembro",
+      "caption": "Sete histórias de hoje: o Claude Code versiona o padrão de review no repo, o Stripe MCP proíbe chaves full-access, e o MCP faz 2 anos com spec semestral.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-01",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-01",
+      "slides": [
+        {
+          "title": "Skills e MCP: 1º de dezembro",
+          "body": "Sete histórias de hoje: o Claude Code versiona o padrão de review no repo, o Stripe MCP proíbe chaves full-access, e o MCP faz 2 anos com spec semestral."
+        },
+        {
+          "title": "REVIEW.md versiona o padrão de review",
+          "body": "Release 2.1.333, de 30/11: o /code-review passa a seguir um REVIEW.md na branch default, o padrão de review vira configuração do repositório. Workflows podem parar um agente mantendo os outros rodando, e o gateway expõe spend_limit_reached no 429.",
+          "source": {
+            "label": "GitHub Releases",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+          }
+        },
+        {
+          "title": "Stripe MCP fecha a porta a chaves full-access",
+          "body": "O prazo de migração venceu em 30/11: a partir de dezembro o server MCP do Stripe não aceita mais chaves de acesso total. Só agent keys, com approvals e escopo por usuário.",
+          "source": {
+            "label": "Scalekit",
+            "url": "https://www.scalekit.com/blog/stripe-mcp-server"
+          }
+        },
+        {
+          "title": "MCP faz 2 anos e fixa spec semestral",
+          "body": "O blog oficial publicou o balanço dos dois anos, do lançamento em novembro de 2024 ao MCP 2.0, e fixou calendário: release de spec a cada 6 meses, próxima em 30 de março de 2027.",
+          "source": {
+            "label": "blog.modelcontextprotocol.io",
+            "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two"
+          }
+        },
+        {
+          "title": "Glass MCP 2.0: browser headless em todo OS",
+          "body": "Show HN da versão 2.0 com suporte headless pra todas as plataformas: o server de browser automation que agentes usam pra navegar e testar.",
+          "source": {
+            "label": "github.com/fixed-width/glass",
+            "url": "https://github.com/fixed-width/glass"
+          }
+        },
+        {
+          "title": "MCP Dev Studio: teste seu server ao vivo",
+          "body": "Projeto aberto que roda o server ou skill em Claude Code e Codex reais, mostra cada execução ao vivo e deixa o Claude depurar o próprio server.",
+          "source": {
+            "label": "github.com/chapter-dev-pty-ltd/mcp-dev-studio",
+            "url": "https://github.com/chapter-dev-pty-ltd/mcp-dev-studio"
+          }
+        },
+        {
+          "title": "No MCP, autorização importa mais que autenticação",
+          "body": "Análise técnica publicada no aniversário de 2 anos argumenta que o gargalo de segurança não é autenticar o server, é a fronteira de autorização: o que cada credencial pode fazer. Documenta casos de credential leakage em servidores públicos.",
+          "source": {
+            "label": "manveerc.substack.com",
+            "url": "https://manveerc.substack.com/p/mcp-authentication-credential-security"
+          }
+        },
+        {
+          "title": "De uma sessão do Claude Code a um time de agentes",
+          "body": "Post de praticante documenta o padrão de transformar uma sessão do Claude Code num time de agentes com papéis e handoffs, com o custo em token de cada camada.",
+          "source": {
+            "label": "rjcorwin.github.io",
+            "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O MCP completou 2 anos e o aniversário trouxe as duas viradas que faltavam: spec com cadência semestral e o debate de segurança deslocado da autenticação pra fronteira de autorização. No Claude Code, review e orquestração viram configuração de repo. E pra quem mantém server MCP, o loop de dev ganhou ferramenta própria."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-01",
       "date": "2026-12-01",
       "hook": "Projetos: 1º de dezembro",
