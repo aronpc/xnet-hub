@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-12h31",
+      "date": "2026-12-01",
+      "time": "12h31",
+      "hook": "O Bitcoin voltou à porta dos 61 mil. São 60,9 mil agora, com 4% somados no dia. O teto segue em 61,5 mil; da primeira vez, a passagem não durou.",
+      "caption": "Preço de novo no topo da faixa de 24 horas, o mesmo lugar onde a manhã começou a perder força.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-12h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-12h31",
+      "slides": [
+        {
+          "title": "60,9 mil: o dia já vale +4%",
+          "body": "Preço de novo no topo da faixa de 24 horas, o mesmo lugar onde a manhã começou a perder força."
+        },
+        {
+          "title": "US$ 60,9 mil",
+          "body": "Δ1h +0,9% · Δ24h +4,0% · volume US$ 1,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Topo da faixa de 24h (57,9 a 61,5 mil) · funding +0,010% e L/S 2,37: compradores à frente, sem exagero",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Teto 61,5 · piso 57,5",
+          "body": "O teto fica a +1,1% do preço e o piso a -5,5%. O dia se moveu inteiro entre 57,9 e 61,5 mil."
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-11h32",
       "date": "2026-12-01",
       "time": "11h32",
