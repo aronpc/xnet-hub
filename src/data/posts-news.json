@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-02",
+      "date": "2026-12-02",
+      "hook": "IA: 2 de dezembro",
+      "caption": "Oito histórias da semana de re:Invent: a Amazon lançou o primeiro frontier open-weight de um hiperscaler (a US$ 1 por milhão de tokens), o GPT-6.2 Astra resolveu 12 de 12 no cyber range mais difícil do AISI, e a Valve cancelou o Steam Next Fest por excesso de demos feitas com IA.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-02",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-02",
+      "slides": [
+        {
+          "title": "IA: 2 de dezembro",
+          "body": "Oito histórias da semana de re:Invent: a Amazon lançou o primeiro frontier open-weight de um hiperscaler (a US$ 1 por milhão de tokens), o GPT-6.2 Astra resolveu 12 de 12 no cyber range mais difícil do AISI, e a Valve cancelou o Steam Next Fest por excesso de demos feitas com IA."
+        },
+        {
+          "title": "Amazon Ergo: frontier aberto a US$ 1 por milhão de tokens",
+          "body": "MoE de 1,1 trilhão de parâmetros (55B ativos por token, contexto de 1M) voltado a coding agêntico. Pesos abertos no Hugging Face, mais de 400 tokens/s servido no Trainium3SR, e US$ 1/M de entrada e US$ 3/M de saída no Bedrock. Apresentou 74,2% no DeepSWE contra 71,3 do Claude Opus 5.5, e ficou atrás no que não destacou: 21,3 contra 67,9 no Terminal-Bench Science.",
+          "source": {
+            "label": "aboutamazon.com",
+            "url": "https://www.aboutamazon.com/amazon-ergo"
+          }
+        },
+        {
+          "title": "GPT-6.2 Astra resolve o cyber range mais difícil do AISI em 12 de 12",
+          "body": "O range Zero Energy não tem attack path plantado: especialistas o construíram ao longo de uns 5 meses. O GPT-6.2 Astra resolveu as 12 runs, a mais rápida em 5h18, com custo mediano de ~US$ 168. O GPT-6 Astra fez 11 de 12 (uma run caiu por problema de infra) e o GPT-5.6 Sol falhou todas.",
+          "source": {
+            "label": "aisi.gov.uk",
+            "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+          }
+        },
+        {
+          "title": "Anthropic adota espera de 14 dias antes de usar fronteira para treinar sucessor",
+          "body": "Detalhe novo do pacote de segurança: além do atraso do pré-treino para janeiro, a empresa vai esperar 14 dias antes de usar qualquer novo modelo de fronteira para ajudar a construir seus sucessores. É o speed limit sobre melhoria recursiva que Amodei quer ver virar lei, junto com mais 4 princípios.",
+          "source": {
+            "label": "reuters.com",
+            "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30"
+          }
+        },
+        {
+          "title": "ChatGPT e Codex passam a dividir o mesmo pool de tokens",
+          "body": "Em vigor desde dezembro para Plus, Pro e Business: conversas do ChatGPT e runs agênticas do Codex consomem uma única cota de tokens. Como um run de coding come muito mais que uma conversa, uso pesado do Codex agora reduz o que sobra para o chat.",
+          "source": {
+            "label": "help.openai.com",
+            "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+          }
+        },
+        {
+          "title": "Meta Muse Charm chega por US$ 299 com review pronto a rivalizar com o smartphone",
+          "body": "O gadget palm-size de 5G para o agente Muse chegou ao mercado em dezembro, com dados Verizon inclusos. A Bloomberg avalia o Charm como \"poised to rival smartphone\"; as críticas também vêm, pelo preço de ~US$ 300 num companion estilo Tamagotchi.",
+          "source": {
+            "label": "theverge.com",
+            "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+          }
+        },
+        {
+          "title": "Valve cancela o Steam Next Fest por excesso de demos feitas com IA",
+          "body": "A Valve cancelou a próxima edição do evento vitrine de jogos indie citando o dilúvio de demos auxiliadas por IA. O Next Fest perdeu a função de filtro de qualidade.",
+          "source": {
+            "label": "arstechnica.com",
+            "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+          }
+        },
+        {
+          "title": "Claude Managed Agents entra em beta no Amazon Bedrock",
+          "body": "Release notes oficiais de 1º/12: Claude Managed Agents em beta no Bedrock, operado e cobrado pela AWS, com controle de acesso via IAM. É o agente gerenciado da Anthropic dentro da nuvem da Amazon.",
+          "source": {
+            "label": "platform.claude.com",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+          }
+        },
+        {
+          "title": "AWS vai implantar 2 milhões de GPUs NVIDIA em dois anos",
+          "body": "Anúncio do re:Invent: 2 milhões de GPUs NVIDIA adicionais nos próximos dois anos, incluindo as instâncias Vera Rubin, agora GA no EC2. No mesmo dia, a empresa emitia convertible bond de US$ 13 bilhões porque o gasto de IA ultrapassa o caixa.",
+          "source": {
+            "label": "datacenterdynamics.com",
+            "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/"
+          }
+        },
+        {
+          "title": "A fronteira virou briga de preço por token",
+          "body": "Entre o Ergo a US$ 1/M, o pool único de tokens entre ChatGPT e Codex e o agente gerenciado no Bedrock, a competição migrou para custo por token e onde o agente roda. E a conta apareceu junto: projeção de US$ 45 bilhões de queima anual na OpenAI e bond de US$ 13 bilhões na AWS pagando a corrida."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-01",
       "date": "2026-12-01",
       "hook": "Skills e MCP: 1º de dezembro",
