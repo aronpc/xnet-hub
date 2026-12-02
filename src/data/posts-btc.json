@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-02-09h35",
+      "date": "2026-12-02",
+      "time": "09h35",
+      "hook": "Três visitas à região de 59,5 mil em poucas horas, nenhuma passou por ela: o bitcoin voltou a subir e chega à parte de cima da faixa, em 60,2 mil. O intervalo do dia apertou, e o medo e ganância marca 12. Leitura das 9h35.",
+      "caption": "Faixa do dia comprimida entre 59,5 e 60,2 mil, com o preço no topo depois do repique.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-02-09h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-02-09h35",
+      "slides": [
+        {
+          "title": "O piso aguentou a terceira visita",
+          "body": "Faixa do dia comprimida entre 59,5 e 60,2 mil, com o preço no topo depois do repique."
+        },
+        {
+          "title": "US$ 60,1 mil",
+          "body": "Δ1h +0,42% · Δ24h -0,93% · vol US$ 1,2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Piso do dia testado três vezes, repique até o topo da faixa · Smart Money: funding +0,010% + L/S 3,0",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Sobra menos de 1% de faixa",
+          "body": "Suporte 59,5 mil (-1,0%) · Resistência 60,2 mil (+0,2%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-06h31",
       "date": "2026-12-02",
       "time": "06h31",
