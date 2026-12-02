@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-02-01h31",
+      "date": "2026-12-02",
+      "time": "01h31",
+      "hook": "A primeira hora de dezembro devolveu o que a noite levou: de 59,7 para 60,0 mil, com o candle de 1h em +0,7%. Ainda é cedo para falar em virada, mas o preço voltou a se afastar da borda mais baixa do canal do dia.",
+      "caption": "Uma hora de alta depois de uma noite inteira no vermelho.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-02-01h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-02-01h31",
+      "slides": [
+        {
+          "title": "Dezembro abre com reação",
+          "body": "Uma hora de alta depois de uma noite inteira no vermelho."
+        },
+        {
+          "title": "US$ 60,0 mil",
+          "body": "Δ1h +0,7% · Δ24h -0,8% · volume US$ 1,3 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Saiu da borda de baixo, segue no terço inferior do canal de 24h (59,5 a 61,5 mil) · Smart Money: funding +0,003% + L/S 2,73",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "60,5 mil é o teto imediato",
+          "body": "Suporte 59,5 mil (-0,9%) · Resistência 60,5 mil (+0,8%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-23h37",
       "date": "2026-12-01",
       "time": "23h37",
