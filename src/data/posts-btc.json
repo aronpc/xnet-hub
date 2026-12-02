@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-02-11h32",
+      "date": "2026-12-02",
+      "time": "11h32",
+      "hook": "De manhã foram três visitas à linha dos 59,5 mil, e ela segurou todas. A quarta foi diferente: o bitcoin passou por baixo e cavou mínima nova de 24 horas, em 59,2 mil. Terceira rodada de queda em dois dias, agora a 59,4 mil. Leitura das 11h32.",
+      "caption": "A linha de 59,5 mil, testada a manhã toda, cedeu; preço em 59,4 mil, mínima em 59,2 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-02-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-02-11h32",
+      "slides": [
+        {
+          "title": "A quarta visita passou por baixo",
+          "body": "A linha de 59,5 mil, testada a manhã toda, cedeu; preço em 59,4 mil, mínima em 59,2 mil."
+        },
+        {
+          "title": "US$ 59,4 mil",
+          "body": "Δ1h -0,87% · Δ24h -2,27% · vol US$ 1,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O apoio caiu com 74% das contas ainda compradas · Smart Money: funding +0,010% + L/S 2,8",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "59,2 mil é a linha da hora",
+          "body": "Suporte 59,2 mil (-0,3%) · Resistência 60,0 mil (+1,1%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-09h35",
       "date": "2026-12-02",
       "time": "09h35",
