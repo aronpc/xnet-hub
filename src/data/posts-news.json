@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-02",
+      "date": "2026-12-02",
+      "hook": "Projetos: 2 de dezembro",
+      "caption": "Seis histórias: rodadas em navegador de IA e segurança, e três repos pequenos de 48h atacando dor concreta, um dashboard de parede que roda qualquer agente, text-to-SQL que só enxerga tabela permitida e shadow-mode para preset de agente.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-02",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-02",
+      "slides": [
+        {
+          "title": "Projetos: 2 de dezembro",
+          "body": "Seis histórias: rodadas em navegador de IA e segurança, e três repos pequenos de 48h atacando dor concreta, um dashboard de parede que roda qualquer agente, text-to-SQL que só enxerga tabela permitida e shadow-mode para preset de agente."
+        },
+        {
+          "title": "Kernel, navegador de IA, levanta US$ 60 milhões",
+          "body": "A startup do navegador com IA embutida captou US$ 60 milhões, reporta a Semafor. Mais uma aposta grande na tese de que o browser é o novo ponto de entrada dos agentes.",
+          "source": {
+            "label": "semafor.com",
+            "url": "https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m"
+          }
+        },
+        {
+          "title": "Cyber Eon atinge valuation de US$ 7 bilhões",
+          "body": "A empresa do fundador Ofir Ehrlich chegou à avaliação de US$ 7 bilhões. Mais um caso de empresa de segurança com IA no centro do produto escalando valuation rápido.",
+          "source": {
+            "label": "fortune.com",
+            "url": "https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/"
+          }
+        },
+        {
+          "title": "the-burrow: portal familiar local-first que roda qualquer agente",
+          "body": "Projeto do NetworkChuck: portal familiar local-first com dashboard de parede 1920×1080 para a cozinha, feito para rodar qualquer agente de IA que a família escolher.",
+          "source": {
+            "label": "github.com/theNetworkChuck/the-burrow",
+            "url": "https://github.com/theNetworkChuck/the-burrow"
+          }
+        },
+        {
+          "title": "Schemagate: no text-to-SQL, o modelo só enxerga as tabelas permitidas",
+          "body": "Controle de acesso via seleção de schema: em vez de confiar no prompt, monta para o modelo um schema que só contém as tabelas que aquele usuário pode ler.",
+          "source": {
+            "label": "github.com/Spemakqy10k/Schemagate",
+            "url": "https://github.com/Spemakqy10k/Schemagate"
+          }
+        },
+        {
+          "title": "shadow-agent: preset candidato ao lado do de produção antes de promover",
+          "body": "Comparação em shadow-mode para agentes de IA: roda um preset candidato em paralelo ao de produção para medir diferença de comportamento antes de trocar.",
+          "source": {
+            "label": "github.com/vladduucckk/shadow-agent",
+            "url": "https://github.com/vladduucckk/shadow-agent"
+          }
+        },
+        {
+          "title": "boss-ai: contabilidade de times que usam Codex e Claude Code",
+          "body": "Monta um registro de trabalho (work ledger) e OKRs por time: agrega uso de Codex e Claude Code, tarefas e entregas, com relatório diário e avaliação de valor gerado.",
+          "source": {
+            "label": "github.com/yaojingang/boss-ai",
+            "url": "https://github.com/yaojingang/boss-ai"
+          }
+        },
+        {
+          "title": "O valor do dia está nos repos pequenos",
+          "body": "As rodadas grandes vieram de vertical e segurança (Kernel, Cyber Eon, mais Reonic e Petual nas pautas de hoje), mas quem ataca dor concreta são os repos de 48h: agente na parede da cozinha, schema filtrado por usuário e rollout de preset medido antes de promover. Governança de agentes aparecendo como ferramenta instalável."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-02",
       "date": "2026-12-02",
       "hook": "IA: 2 de dezembro",
