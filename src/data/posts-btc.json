@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-02-19h36",
+      "date": "2026-12-02",
+      "time": "19h36",
+      "hook": "O dia virou. O preço deixou a zona de 59,7 mil e agora roda na metade de baixo do canal de 24 horas, e o posicionamento das contas chegou ao maior nível do dia: três em cada quatro do lado da alta, num mercado que só desce. Leitura das 19h36.",
+      "caption": "L/S em 3,11, o maior do dia, com o preço no terço inferior do range de 24h.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-02-19h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-02-19h36",
+      "slides": [
+        {
+          "title": "Maioria do lado da alta, preço para baixo",
+          "body": "L/S em 3,11, o maior do dia, com o preço no terço inferior do range de 24h."
+        },
+        {
+          "title": "US$ 59,3 mil",
+          "body": "Δ1h −0,7% · Δ24h −1,5% · vol US$ 1,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Terço inferior do range 24h (59,0k a 60,8k) · Smart Money: funding +0,009% + L/S 3,11 (75,7% comprados)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Entre 59 e 60 mil, o resto da noite",
+          "body": "Base do canal 59,0 mil (−0,6%) · Teto das últimas 4 velas 60,0 mil (+1,1%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-16h31",
       "date": "2026-12-02",
       "time": "16h31",
