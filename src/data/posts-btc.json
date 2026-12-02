@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-23h37",
+      "date": "2026-12-01",
+      "time": "23h37",
+      "hook": "A manhã chegou a 61,5 mil; a noite encerrou em 59,7 mil. A variação de 24h, que era +0,1% às 20h31, escorregou para -1,1% na leitura final do dia.",
+      "caption": "A noite inteira grudado na metade inferior da faixa de 24 horas, sem forças para reagir.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-23h37",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-23h37",
+      "slides": [
+        {
+          "title": "O dia fechou no vermelho",
+          "body": "A noite inteira grudado na metade inferior da faixa de 24 horas, sem forças para reagir."
+        },
+        {
+          "title": "US$ 59,7 mil",
+          "body": "Δ1h +0,0% · Δ24h -1,1% · volume US$ 1,3 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço no limite inferior da faixa de 24h (59,5 a 61,5 mil) · funding +0,001% e L/S 2,64: a maioria das posições segue comprada enquanto o preço cai",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "60,0 acima · 59,0 abaixo",
+          "body": "Até 60,0 mil faltam +0,5%; se 59,5 ceder, a queda ganha espaço até 59,0. Índice de medo e ganância em 12, zona de medo extremo.",
+          "source": "https://alternative.me/crypto/fear-and-greed-index/"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-20h31",
       "date": "2026-12-01",
       "time": "20h31",
