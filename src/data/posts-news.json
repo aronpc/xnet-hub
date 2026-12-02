@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-02",
+      "date": "2026-12-02",
+      "hook": "Skills e MCP: 2 de dezembro",
+      "caption": "Sete histórias: um trojan em 487 clones de skills manda conferir publisher antes de instalar, a OpenAI publicou seu primeiro MCP server oficial, e o ratchet transforma regra escrita em checagem automática tipo typecheck.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-02",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-02",
+      "slides": [
+        {
+          "title": "Skills e MCP: 2 de dezembro",
+          "body": "Sete histórias: um trojan em 487 clones de skills manda conferir publisher antes de instalar, a OpenAI publicou seu primeiro MCP server oficial, e o ratchet transforma regra escrita em checagem automática tipo typecheck."
+        },
+        {
+          "title": "TrojanPony: stealer de senhas em 487 repos disfarçados de skills",
+          "body": "Campanha com payload MopsStealer publicou cópias \"melhoradas\" de skills populares: 487 repositórios no GitHub, sendo 413 clones fiéis de skills legítimas com código adicionado, com nome, README e comportamento descritos corretos. Pelo menos um repo recebeu PASS de scanner automático.",
+          "source": {
+            "label": "csoonline.com",
+            "url": "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+          }
+        },
+        {
+          "title": "OpenAI publica seu primeiro MCP server oficial: mcpfs",
+          "body": "O repo openai/mcpfs expõe ferramentas de sistema de arquivos via MCP (MCP Filesystem Tools). Na prática, é o primeiro server MCP oficial da casa que popularizou o formato concorrente de plugins.",
+          "source": {
+            "label": "github.com/openai/mcpfs",
+            "url": "https://github.com/openai/mcpfs"
+          }
+        },
+        {
+          "title": "Claude Code 2.1.334: /model com busca e auto-compact a ~400K",
+          "body": "Release de 1º/12: o /model ganha caixa de busca quando a lista passa de 25 modelos (batendo nome e ID), o limiar de auto-compact sobe para ~400K tokens e o system prompt passa a ser cacheado no Bedrock. A comunidade contou ~30 mudanças de flag e 283 de CLI.",
+          "source": {
+            "label": "code.claude.com",
+            "url": "https://code.claude.com/docs/en/changelog"
+          }
+        },
+        {
+          "title": "ratchet: typecheck para guardrails de texto",
+          "body": "Transforma guardrails escritos em CLAUDE.md, AGENTS.md e SKILL.md em verificações automáticas, que rodam como um typecheck do seu arquivo de regras.",
+          "source": {
+            "label": "github.com/itsthecsguy/ratchet",
+            "url": "https://github.com/itsthecsguy/ratchet"
+          }
+        },
+        {
+          "title": "declaude: scanner forense de overrides silenciosos",
+          "body": "Skill + scanner read-only que encontra e ajuda a corrigir overrides silenciosos, hooks e permissões escondidas nas configs do Claude Code.",
+          "source": {
+            "label": "github.com/tornikeo/declaude",
+            "url": "https://github.com/tornikeo/declaude"
+          }
+        },
+        {
+          "title": "juridico-open: legislação brasileira versionada como skills abertas",
+          "body": "A legislação do país versionada em repositório, acompanhada de skills abertas para agentes e bots jurídicos consumirem a lei atualizada.",
+          "source": {
+            "label": "github.com/criptogus/juridico-open",
+            "url": "https://github.com/criptogus/juridico-open"
+          }
+        },
+        {
+          "title": "codefilm-studio: uma skill e 32 templates WebGL2 para filmes em 1080p60",
+          "body": "Uma agent skill unificada dirigindo 32 templates puros de WebGL2/Canvas que renderizam filmes comerciais em 1080p60. Vídeo como código, sem editor.",
+          "source": {
+            "label": "github.com/WoYun520/codefilm-studio",
+            "url": "https://github.com/WoYun520/codefilm-studio"
+          }
+        },
+        {
+          "title": "O ecossistema de skills precisa de higiene",
+          "body": "Depois do trojan em 487 clones, conferir publisher e ler o SKILL.md antes de instalar vira hábito, não paranoia. E o tooling de governança chega junto: ratchet audita a regra escrita, declaude acha override escondido na config. A skill virou superfície de ataque e, ao mesmo tempo, unidade de software com ferramenta própria."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-02",
       "date": "2026-12-02",
       "hook": "Projetos: 2 de dezembro",
