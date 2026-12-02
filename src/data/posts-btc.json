@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-02-14h33",
+      "date": "2026-12-02",
+      "time": "14h33",
+      "hook": "A trégua durou uma hora. O repique parou antes da faixa de 59,7 mil e o preço desceu em escada até encostar no fundo do dia, em 59,2 mil. Com o funding em quase zero, o mercado segue sem convicção, só deriva. Leitura das 14h33.",
+      "caption": "A consolidação de uma hora virou escada de baixa; preço colado no fundo de 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-02-14h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-02-14h33",
+      "slides": [
+        {
+          "title": "A deriva venceu a trégua",
+          "body": "A consolidação de uma hora virou escada de baixa; preço colado no fundo de 24 horas."
+        },
+        {
+          "title": "US$ 59,4 mil",
+          "body": "Δ1h −0,2% · Δ24h −2,0% · vol US$ 1,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Perdeu a faixa de 59,7 mil e desceu em escada até o fundo do dia · Smart Money: funding +0,0013% + L/S 2,95",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O fundo de 24 horas em teste",
+          "body": "Suporte 59,2 mil (−0,3%) · Resistência 59,7 mil (+0,5%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-13h33",
       "date": "2026-12-02",
       "time": "13h33",
