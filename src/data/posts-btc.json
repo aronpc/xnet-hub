@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-01-20h31",
+      "date": "2026-12-01",
+      "time": "20h31",
+      "hook": "O dia do Bitcoin voltou ao zero. Depois de tocar 61,5 mil pela manhã, o preço caiu para 59,6 mil: o ganho de 4% encolheu para 0,1%.",
+      "caption": "O preço saiu do topo do intervalo de 24 horas e, oito horas depois, terminou na parte de baixo dele.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-01-20h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-01-20h31",
+      "slides": [
+        {
+          "title": "59,6 mil: o dia empatou",
+          "body": "O preço saiu do topo do intervalo de 24 horas e, oito horas depois, terminou na parte de baixo dele."
+        },
+        {
+          "title": "US$ 59,6 mil",
+          "body": "Δ1h -0,3% · Δ24h +0,1% · volume US$ 1,4 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço na parte de baixo da faixa de 24h (59,3 a 61,5 mil) · funding +0,003% e L/S 2,42: compradores à frente, com menos convicção que de manhã",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "59,0 abaixo · 61,0 acima",
+          "body": "A linha de baixo fica a -1,1% e a de cima a +2,3%. O dia inteiro coube entre 59,3 e 61,5 mil."
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-12h31",
       "date": "2026-12-01",
       "time": "12h31",
