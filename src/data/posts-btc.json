@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-07h31",
+      "date": "2026-12-03",
+      "time": "07h31",
+      "hook": "Leitura das 07h31: a hora das 6 foi a pior do dia. O preço caiu 3,2% em sessenta minutos, passou por 52,2 mil e voltou a 53,5 mil. O dia acumula 10% de queda e o índice de medo marcou 13, a ponta da régua. Com o mercado todo posicionado para o mesmo lado, não surpreende se aparecer sobressalto na direção contrária. Leitura técnica, não é recomendação.",
+      "caption": "Tombo de 3,2% na hora, mínimo novo de 24h em 52,2 mil e rebote para 53,5 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-07h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-07h31",
+      "slides": [
+        {
+          "title": "A pior hora do dia",
+          "body": "Tombo de 3,2% na hora, mínimo novo de 24h em 52,2 mil e rebote para 53,5 mil"
+        },
+        {
+          "title": "US$ 53,5 mil",
+          "body": "Δ1h −3,2% · Δ24h −10,2% · vol US$ 52,3 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Vendedores no comando desde a madrugada · Smart Money: funding −0,0065%, mais negativo que na leitura das 06h35, com L/S de contas em 3,9",
+          "source": "https://www.binance.com/en/futures/BTCUSDT"
+        },
+        {
+          "title": "Tudo entre 52,2 e 55 mil",
+          "body": "Chão do momento: 52,2 mil (−2,4%) · teto imediato: 55,0 mil (+2,9%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-06h37",
       "date": "2026-12-03",
       "time": "06h37",
