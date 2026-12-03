@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-18h39",
+      "date": "2026-12-03",
+      "time": "18h39",
+      "hook": "De manhã e no meio da tarde, toda alta era devolvida em seguida. Desta vez não: o bitcoin emendou duas horas de ganhos e voltou aos 53,9 mil, com a queda do dia encolhendo de 12,6% para 8,9%. A linha de 52,5 mil, que o preço não passava desde o meio-dia, ficou para trás. Os contratos em aberto mal se moveram, em 119,9 mil BTC. Ainda é dia vermelho, mas o movimento dessa vez teve sequência. Leitura técnica, não é recomendação.",
+      "caption": "Duas horas de ganhos seguidas e o dia encolhe para −8,9%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-18h39",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-18h39",
+      "slides": [
+        {
+          "title": "Desta vez, a alta ficou",
+          "body": "Duas horas de ganhos seguidas e o dia encolhe para −8,9%"
+        },
+        {
+          "title": "US$ 53,9 mil",
+          "body": "Δ1h +2,84% · Δ24h −8,92% · vol US$ 6,60 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no terço de baixo da faixa do dia, entre 50,9 e 59,6 mil · contratos em aberto estáveis em 119,9 mil BTC · funding +0,008%",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A casa dos 60 mil fica a 11,4%",
+          "body": "Referência de baixo: 50,5 mil (−6,2%) · de cima: 60 mil (+11,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-17h16",
       "date": "2026-12-03",
       "time": "17h16",
