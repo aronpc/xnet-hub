@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-11h33",
+      "date": "2026-12-03",
+      "time": "11h33",
+      "hook": "Depois de uma manhã de queda sem trégua, apareceu a primeira resposta: alta de 2,3% na última hora devolveu o preço à região dos 53 mil. O mínimo do dia tinha sido 50,9 mil, pela manhã. O volume negociado em 24 horas subiu para 79 bilhões de dólares, e a queda no período ainda passa de 10%. Leitura técnica, não é recomendação.",
+      "caption": "Alta de 2,3% na hora recupera os 53 mil, com volume em 79 bilhões\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-11h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-11h33",
+      "slides": [
+        {
+          "title": "De volta aos 53 mil",
+          "body": "Alta de 2,3% na hora recupera os 53 mil, com volume em 79 bilhões"
+        },
+        {
+          "title": "US$ 53,0 mil",
+          "body": "Δ1h +2,3% · Δ24h −10,9% · vol US$ 79,3 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique recupera os 52,5 mil, mas a queda de 24h segue em 10,9% · Smart Money: funding −0,0019%, com L/S de contas em 4,22",
+          "source": "https://www.binance.com/en/futures/BTCUSDT"
+        },
+        {
+          "title": "O degrau de 53,5 mil",
+          "body": "Zona recuperada: 52,5 mil (−1,0%) · próximo degrau: 53,5 mil (+0,9%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-09h32",
       "date": "2026-12-03",
       "time": "09h32",
