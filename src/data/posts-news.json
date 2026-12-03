@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-03",
+      "date": "2026-12-03",
+      "hook": "Skills e MCP · 03 dez 2026",
+      "caption": "O formato skill ganha disciplina, censo e canal corporativo: 141 mil skills rastreadas e uma big corp de e-commerce publicando skills oficiais de migração. Oito pautas.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-03",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-03",
+      "slides": [
+        {
+          "title": "Skills e MCP · 03 dez 2026",
+          "body": "O formato skill ganha disciplina, censo e canal corporativo: 141 mil skills rastreadas e uma big corp de e-commerce publicando skills oficiais de migração. Oito pautas."
+        },
+        {
+          "title": "cos-topconf: a skill que estuda um domínio inteiro",
+          "body": "Skill que extrai e estrutura o estado da arte de qualquer área a partir dos papers dos principais venues, num formato anti-defensive, pronto para interrogatório.",
+          "source": {
+            "label": "github.com/OrrrGE/cos-topconf-skill",
+            "url": "https://github.com/OrrrGE/cos-topconf-skill"
+          }
+        },
+        {
+          "title": "Tipografia de livro via MCP: Knuth-Plass para agentes",
+          "body": "MCP server que expõe o algoritmo de quebra de linha de Knuth-Plass e auditoria visual de tipografia, para agentes ajustarem a composição de textos.",
+          "source": {
+            "label": "github.com/VoidtrackHunter/mcp-typography-server-resocket",
+            "url": "https://github.com/VoidtrackHunter/mcp-typography-server-resocket"
+          }
+        },
+        {
+          "title": "seo-turbo: ciclo de SEO dentro do Claude Code",
+          "body": "Skills de SEO que fecham o ciclo de auditoria, correção e publicação dentro do agente, alimentadas por dados reais do Google, com deploy em um passo.",
+          "source": {
+            "label": "github.com/BoxiBoxi/seo-turbo",
+            "url": "https://github.com/BoxiBoxi/seo-turbo"
+          }
+        },
+        {
+          "title": "Inglês técnico simplificado como guardrail de LLM",
+          "body": "Skill que aplica as regras ASD-STE100, o Simplified Technical English do mundo aeroespacial, para deixar documentação gerada por IA inequívoca.",
+          "source": {
+            "label": "github.com/harry-sandhu/ASD-STE100",
+            "url": "https://github.com/harry-sandhu/ASD-STE100"
+          }
+        },
+        {
+          "title": "hallwaytest: o agente manda perguntar a humanos",
+          "body": "MCP server que contrata testes de usabilidade com pessoas reais a pedido do assistente de IA e devolve os resultados no contexto da sessão.",
+          "source": {
+            "label": "github.com/keen-mcp/hallwaytest",
+            "url": "https://github.com/keen-mcp/hallwaytest"
+          }
+        },
+        {
+          "title": "Daemon Rust dá lugar fixo para o canvas do agente",
+          "body": "Daemon local em Rust que recebe os canvases infinitos publicados por agentes via MCP, com validação e versionamento. Do danielhe4rt.",
+          "source": {
+            "label": "github.com/danielhe4rt/overthinking-canvas-rs",
+            "url": "https://github.com/danielhe4rt/overthinking-canvas-rs"
+          }
+        },
+        {
+          "title": "141.783 skills de agente rastreadas",
+          "body": "Ferramenta para navegar as skills listadas para Codex, Claude Code, Cursor e outros no Atlas. O número é o recado: eram 32 mil no censo de novembro.",
+          "source": {
+            "label": "github.com/cporter202/agent-skills-atlas",
+            "url": "https://github.com/cporter202/agent-skills-atlas"
+          }
+        },
+        {
+          "title": "PrestaShop publica skills oficiais de migração",
+          "body": "A PrestaShop lançou o Upgrade-Toolbox: skills de agente que auditam e migram lojas legadas 1.6 e 1.7 para a 9, cobrindo módulos, dados e temas.",
+          "source": {
+            "label": "github.com/PrestaShopCorp/PrestaShop-Upgrade-Toolbox",
+            "url": "https://github.com/PrestaShopCorp/PrestaShop-Upgrade-Toolbox"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skill deixou de ser dica de prompt: virou disciplina de autoria, já tem censo de 141 mil unidades e conta com skills oficiais de big corp. Para quem escreve skills, o sinal do dia é absorver padrão, não volume."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-03",
       "date": "2026-12-03",
       "hook": "Projetos e repos · 03 dez 2026",
