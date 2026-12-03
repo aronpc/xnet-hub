@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-17h16",
+      "date": "2026-12-03",
+      "time": "17h16",
+      "hook": "Segunda visita do dia à zona dos 51 mil e o preço segurou de novo, sem nem encostar no ponto mais baixo da manhã. O rebote rendeu a melhor hora do dia, +2%, e o bitcoin roda nos 52,4 mil, ainda com −11,4% no balanço de 24 horas. Quem entrou nessa recuperação foi o pequeno investidor: 8 em cada 10 contas posicionadas para alta, uma concentração incomum. Leitura técnica, não é recomendação.",
+      "caption": "Depois disso, o rebote encosta na linha dos 52,5 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-17h16",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-17h16",
+      "slides": [
+        {
+          "title": "51 mil aguentou mais um teste",
+          "body": "Depois disso, o rebote encosta na linha dos 52,5 mil"
+        },
+        {
+          "title": "US$ 52,4 mil",
+          "body": "Δ1h +2,0% · Δ24h −11,4% · vol US$ 6,10 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda retestou 51 mil e não passou; o rebote encosta na faixa perdida de 52,5 mil · funding +0,0063% · L/S 4,33 (81% das contas em alta)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A linha de 52,5 mil decide a sequência",
+          "body": "Marca de baixo: 51,4 mil (−2,0%) · marca de cima: 52,5 mil (+0,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-15h35",
       "date": "2026-12-03",
       "time": "15h35",
