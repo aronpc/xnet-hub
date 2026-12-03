@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-02-23h33",
+      "date": "2026-12-02",
+      "time": "23h33",
+      "hook": "Leitura das 23h33: o preço passou a noite na região de 59 mil sem conseguir subir e fechou o dia no andar mais baixo da faixa de 24 horas. A leitura do relatório desceu para o campo negativo. O posicionamento comprador, que tinha chegado ao topo do dia, começou a se desfazer. Leitura técnica, não é recomendação.",
+      "caption": "Sem força para subir, o dia fecha no campo negativo.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-02-23h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-02-23h33",
+      "slides": [
+        {
+          "title": "A espera pelo repique terminou",
+          "body": "Sem força para subir, o dia fecha no campo negativo."
+        },
+        {
+          "title": "US$ 59,3 mil",
+          "body": "Δ1h −0,1% · Δ24h −0,7% · vol US$ 1,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Terço inferior do canal de 24h (58,8k a 60,8k) · Smart Money: funding +0,005% + L/S 3,27 (76,6% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A noite se decide em 59 mil",
+          "body": "Suporte 59,0 mil (−0,5%) · Resistência 59,5 mil (+0,3%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-21h31",
       "date": "2026-12-02",
       "time": "21h31",
