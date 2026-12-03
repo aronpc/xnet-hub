@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-12h36",
+      "date": "2026-12-03",
+      "time": "12h36",
+      "hook": "Leitura das 12h36: o repique da manhã ganhou tração. O preço já passou dos 53,5 mil e roda em 53,9 mil, a pouco mais de 1% do teto dos 54,5 mil. Oito em cada dez contas seguem posicionadas para alta, num dia que ainda acumula queda de 9,4%. Leitura técnica, não é recomendação.",
+      "caption": "Repique segue firme a 1,2% do topo da faixa dos 54,5 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-12h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-12h36",
+      "slides": [
+        {
+          "title": "Repique encosta no teto do dia",
+          "body": "Repique segue firme a 1,2% do topo da faixa dos 54,5 mil"
+        },
+        {
+          "title": "US$ 53,9 mil",
+          "body": "Δ1h +1,6% · Δ24h −9,4% · vol US$ 5,27 bi",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique segura a faixa de 52,5 a 54,5 mil depois do tombo de 9,4% · Smart Money: funding +0,0004%, L/S de contas em 4,49",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O teto de 54,5 mil",
+          "body": "Por baixo: 52,5 mil (−2,5%) · por cima: 54,5 mil (+1,2%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-11h33",
       "date": "2026-12-03",
       "time": "11h33",
