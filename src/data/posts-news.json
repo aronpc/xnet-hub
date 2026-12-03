@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-03",
+      "date": "2026-12-03",
+      "hook": "Panorama IA · 03 dez 2026",
+      "caption": "O dia em que agente always-on virou item básico de plano pago, o custo do contexto longo voltou ao centro da conta e o rumor de IA quebrando cripto ganhou endereço público. Oito pautas escolhidas a dedo.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-03",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-03",
+      "slides": [
+        {
+          "title": "Panorama IA · 03 dez 2026",
+          "body": "O dia em que agente always-on virou item básico de plano pago, o custo do contexto longo voltou ao centro da conta e o rumor de IA quebrando cripto ganhou endereço público. Oito pautas escolhidas a dedo."
+        },
+        {
+          "title": "Dots ligam sozinhos no ChatGPT pago",
+          "body": "Em 02/12 a OpenAI colocou os Dots, agentes pessoais que trabalham em segundo plano, em Plus, Pro, Business e Enterprise no mundo todo. Sem custo extra e ligados por padrão; Enterprise só passa a cobrar depois de 13/01/2027.",
+          "source": {
+            "label": "TechCrunch — 02 dez",
+            "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
+          }
+        },
+        {
+          "title": "Gemini 4 Live roda 3x mais rápido",
+          "body": "O Google anunciou em 02/12 o novo modo Live, mais de 3x mais rápido que o Gemini 3.8 Live, e o Live Translate, que corta a latência inicial da tradução em tempo real.",
+          "source": {
+            "label": "Google — 02 dez",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+          }
+        },
+        {
+          "title": "Claude dentro do data center do cliente",
+          "body": "AWS e Anthropic anunciaram em 02/12 a oferta conjunta que deixa empresas rodarem Claude on-premises, nos próprios data centers. É a primeira vez.",
+          "source": {
+            "label": "TechCrunch — 02 dez",
+            "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+          }
+        },
+        {
+          "title": "4M tokens de contexto a US$ 0,10 por milhão",
+          "body": "A Subquadratic lançou o Savant 1.4, LLM com janela de 4M de tokens para trabalho data-intensive como repo inteiro e histórico longo de agente, cerca de 20x mais barato que o Sonnet. Fez 92,6 no RULER 4M e a API é compatível com a da OpenAI.",
+          "source": {
+            "label": "subq.ai",
+            "url": "https://subq.ai/"
+          }
+        },
+        {
+          "title": "WireGuard v2 pós-quântico cita 'descobertas de IA'",
+          "body": "Jason Donenfeld anunciou o WireGuard v2 listando as ongoing AI discoveries como motivação. No mesmo dia, NSA, CISA e ONCD confirmaram que labs de IA dos EUA reportaram descobertas que afetam a criptografia em uso.",
+          "source": {
+            "label": "lista WireGuard — 02 dez",
+            "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+          }
+        },
+        {
+          "title": "Clay debatedo se prova de Riemann por IA leva o prêmio",
+          "body": "O Clay Mathematics Institute, que paga US$ 1 milhão pela Hipótese de Riemann, afirmou estar discutindo se a prova gerada por IA, atestada como quase certamente verdadeira por matemáticos independentes, é elegível.",
+          "source": {
+            "label": "BBC — 02 dez",
+            "url": "https://www.bbc.com/news/articles/c6wy0pe2g1jdo"
+          }
+        },
+        {
+          "title": "Muse fez 48% dos pedidos por agentes na Black Friday",
+          "body": "Dados da Forter para novembro: agentes Meta Muse responderam por 48% dos pedidos de IA nos varejistas medidos, contra 22% de Grok e 20% de ChatGPT.",
+          "source": {
+            "label": "NYT — 01 dez",
+            "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html"
+          }
+        },
+        {
+          "title": "Cache de 5 min vs 30 min: o preço do almoço",
+          "body": "Estudo da Requesty mostra que o prompt cache de 5 minutos da Anthropic, contra 30 minutos da OpenAI, penaliza workflow com pausa humana: review, almoço e reunião multiplicam o custo de pipelines longos.",
+          "source": {
+            "label": "Requesty — 01 dez",
+            "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Agente em segundo plano virou padrão de plano pago, não recurso premium. O custo do contexto longo e das pausas humanas entrou na conta. E cripto pós-quântica saiu do paper para o roadmap, com IA como motivo declarado."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-02",
       "date": "2026-12-02",
       "hook": "Skills e MCP: 2 de dezembro",
