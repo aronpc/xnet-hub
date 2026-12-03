@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-04h31",
+      "date": "2026-12-03",
+      "time": "04h31",
+      "hook": "Leitura das 04h31: a queda ganhou força na última hora (−2,2%) e levou o preço ao limite de baixo da faixa do dia, o 56 mil. É a primeira vez em 24 horas que o mercado chega lá. Leitura técnica, não é recomendação.",
+      "caption": "56,1 mil pela primeira vez nesta madrugada; a última hora fechou com queda de 2,2%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-04h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-04h31",
+      "slides": [
+        {
+          "title": "A queda encostou no 56 mil",
+          "body": "56,1 mil pela primeira vez nesta madrugada; a última hora fechou com queda de 2,2%."
+        },
+        {
+          "title": "US$ 56,1 mil",
+          "body": "Δ1h −2,21% · Δ24h −6,24% · vol US$ 1,87 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço colado na linha de baixo da faixa de 24h (56,0k a 60,8k) · Smart Money: funding +0,000% + L/S 4,18 (80,7% compradas)",
+          "source": "https://www.binance.com/en/futures/BTCUSDT"
+        },
+        {
+          "title": "56 mil: segura ou abre espaço?",
+          "body": "Suporte 56,0 mil (−0,1%) · Resistência 59,5 mil (+6,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-03h32",
       "date": "2026-12-03",
       "time": "03h32",
