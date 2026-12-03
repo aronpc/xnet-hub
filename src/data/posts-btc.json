@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-09h32",
+      "date": "2026-12-03",
+      "time": "09h32",
+      "hook": "Leitura das 09h32: o dia ainda não tinha mostrado a casa dos 51 mil; agora mostrou. O preço passou por 50,99 mil e está em 51,9 mil, com a queda de 24h passando de 13% e o volume em 63,8 bilhões de dólares. Leitura técnica, não é recomendação.",
+      "caption": "51,9 mil, depois de um pavio até 50,99 mil · queda de 24h em 13,5%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-09h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-09h32",
+      "slides": [
+        {
+          "title": "Primeira visita aos 51 mil",
+          "body": "51,9 mil, depois de um pavio até 50,99 mil · queda de 24h em 13,5%"
+        },
+        {
+          "title": "US$ 51,9 mil",
+          "body": "Δ1h −1,7% · Δ24h −13,5% · vol US$ 63,8 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Queda de 13,5% em 24h e preço no menor valor do dia · Smart Money: funding −0,0062%, com L/S de contas em 4,19",
+          "source": "https://www.binance.com/en/futures/BTCUSDT"
+        },
+        {
+          "title": "O teste dos 51 mil",
+          "body": "51,0 mil (−1,7%) é a linha do momento · primeiro teto em 52,5 mil (+1,2%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-08h36",
       "date": "2026-12-03",
       "time": "08h36",
