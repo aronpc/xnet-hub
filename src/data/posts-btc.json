@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-14h35",
+      "date": "2026-12-03",
+      "time": "14h35",
+      "hook": "Leitura das 14h35: a recuperação do meio-dia parou no teto de 55 mil e foi devolvida em duas quedas seguidas. O bitcoin volta a 53,4 mil, com o dia acumulando −10,2%. O contrato aberto caiu durante a alta, sinal de que era saída de posição, não entrada nova. Leitura técnica, não é recomendação.",
+      "caption": "Do repique de 54,7 mil de volta a 53,4 mil em duas horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-14h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-14h35",
+      "slides": [
+        {
+          "title": "A alta parou no teto de 55 mil",
+          "body": "Do repique de 54,7 mil de volta a 53,4 mil em duas horas"
+        },
+        {
+          "title": "US$ 53,4 mil",
+          "body": "Δ1h −1,8% · Δ24h −10,2% · vol US$ 5,59 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço de volta ao meio-baixo da faixa de 52,5 a 55 mil, com contrato aberto em queda (119,0k → 118,8k BTC) · Smart money: funding +0,0033%, neutro, e 80% das contas compradas",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "O chão de 52,5 mil decide",
+          "body": "Baixo da faixa: 52,5 mil (−1,7%) · topo: 55,0 mil (+3,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-13h36",
       "date": "2026-12-03",
       "time": "13h36",
