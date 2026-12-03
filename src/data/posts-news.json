@@ -2,6 +2,95 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-03",
+      "date": "2026-12-03",
+      "hook": "Projetos e repos · 03 dez 2026",
+      "caption": "O dia do binário único: Blender headless reescrito em Rust do zero, gateway de IA em Go e um CRM brasileiro em cima do WhatsApp. Nove pautas com tração real.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-03",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-03",
+      "slides": [
+        {
+          "title": "Projetos e repos · 03 dez 2026",
+          "body": "O dia do binário único: Blender headless reescrito em Rust do zero, gateway de IA em Go e um CRM brasileiro em cima do WhatsApp. Nove pautas com tração real."
+        },
+        {
+          "title": "forma: Blender headless reescrito em Rust",
+          "body": "Reescrita do Blender headless em Rust puro, binário de 1,2 MB, com engine de modelagem 3D B-rep, CLI e MCP. Feita para agentes manipularem 3D sem tocar no runtime Python do Blender.",
+          "source": {
+            "label": "github.com/wrong-nebula/forma",
+            "url": "https://github.com/wrong-nebula/forma"
+          }
+        },
+        {
+          "title": "zapflow: o WhatsApp vira CRM open-source",
+          "body": "CRM gratuito e open-source em cima do WhatsApp: atendimento, funil Kanban, Pix, agenda e agentes de IA. Do dev brasileiro Matheus Mongarde.",
+          "source": {
+            "label": "github.com/matheusmongarde/zapflow",
+            "url": "https://github.com/matheusmongarde/zapflow"
+          }
+        },
+        {
+          "title": "Ora levanta US$ 75M para deixar a web pronta pra agentes",
+          "body": "Sequoia, Index e Bessemer lideraram seed e Série A da Ora, que otimiza infraestrutura de sites para agentes de IA: velocidade, estrutura e acessibilidade de máquina.",
+          "source": {
+            "label": "TechCrunch — 02 dez",
+            "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+          }
+        },
+        {
+          "title": "GoModel: gateway de LLM em Go, alternativa ao LiteLLM",
+          "body": "Show HN de gateway open-source para rotear e moderar chamadas de LLM, posicionado como substituto direto do LiteLLM.",
+          "source": {
+            "label": "gomodel.enterpilot.io",
+            "url": "https://gomodel.enterpilot.io/"
+          }
+        },
+        {
+          "title": "archeture: documento de arquitetura escrito por agente",
+          "body": "Ferramenta que gera Software Architecture Documents completos a partir do codebase, com agente de IA fazendo o trabalho pesado.",
+          "source": {
+            "label": "github.com/splitscale/archeture",
+            "url": "https://github.com/splitscale/archeture"
+          }
+        },
+        {
+          "title": "Riverse: agente pessoal com memória nos seus dispositivos",
+          "body": "Agente open-source que roda nos próprios dispositivos do usuário, com memória persistente e cognição offline. O slogan resume: grows with you.",
+          "source": {
+            "label": "github.com/DrakOutsideProton/rpocket-team-JKRiver",
+            "url": "https://github.com/DrakOutsideProton/rpocket-team-JKRiver"
+          }
+        },
+        {
+          "title": "aigit: todos os agentes numa sala só",
+          "body": "Chat de grupo local que reúne Claude Code, Codex, Muse, ChatGPT e outros no mesmo canal de conversa. All your agents, one room.",
+          "source": {
+            "label": "github.com/beyondworks/aigit",
+            "url": "https://github.com/beyondworks/aigit"
+          }
+        },
+        {
+          "title": "Agência demite agente após três falhas",
+          "body": "Agência de software autônoma onde 749 agentes especialistas são demitidos depois de três erros: mecanismo de accountability automático para times de agentes.",
+          "source": {
+            "label": "github.com/ArjunKheni/autonomous-software-agency",
+            "url": "https://github.com/ArjunKheni/autonomous-software-agency"
+          }
+        },
+        {
+          "title": "Agentes otimizam além do -O3, com prova em Lean 4",
+          "body": "Projeto da comunidade Claude Code mostra agentes otimizando código de máquina além do -O3 do GCC e do Clang, com equivalência formal provada em Lean 4.",
+          "source": {
+            "label": "r/ClaudeCode — 01 dez",
+            "url": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_wit"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A infra do mundo agêntico se consolida em Rust binário único com CLI e MCP, o Brasil aparece com CRM no WhatsApp, e nascem as categorias agent-readiness e gateway em Go. O padrão do dia é um só: ferramenta leve e determinística, falando MCP."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-03",
       "date": "2026-12-03",
       "hook": "Panorama IA · 03 dez 2026",
