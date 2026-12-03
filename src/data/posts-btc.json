@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-02h32",
+      "date": "2026-12-03",
+      "time": "02h32",
+      "hook": "Leitura das 02h32: a região de 59 mil virou assunto de ontem. Em cerca de duas horas o preço caiu mais de 2% e foi parar nos 57,8 mil, o ponto mais baixo do dia. Quem estava do lado da compra foi saindo no caminho, e o clima segue de cautela. Leitura técnica, não é recomendação.",
+      "caption": "Queda de mais de 2% em duas horas leva o preço ao ponto mais baixo do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-02h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-02h32",
+      "slides": [
+        {
+          "title": "59 mil ficou para trás",
+          "body": "Queda de mais de 2% em duas horas leva o preço ao ponto mais baixo do dia."
+        },
+        {
+          "title": "US$ 57,8 mil",
+          "body": "Δ1h −2,0% · Δ24h −4,5% · vol US$ 1,31 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Colado na borda de baixo do canal de 24h (57,4k a 60,8k) · Smart Money: funding +0,003% + L/S 3,42 (77,4% compradas)",
+          "source": "https://www.binance.com/en/futures/BTCUSDT"
+        },
+        {
+          "title": "A régua agora é 57,5 mil",
+          "body": "Suporte 57,5 mil (−0,6%) · Resistência 59,5 mil (+2,9%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-23h33",
       "date": "2026-12-02",
       "time": "23h33",
