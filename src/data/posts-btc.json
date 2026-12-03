@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-02-21h31",
+      "date": "2026-12-02",
+      "time": "21h31",
+      "hook": "O campo encolheu. Depois de encostar na região de 59 mil sem atravessá-la, o Bitcoin passou a última hora oscilando entre 59,0 e 59,5 mil, uma janela de menos de 1%, com o termômetro de sentimento em 13 de 100, o fundo da escala. Leitura das 21h31.",
+      "caption": "O teste à região de 59 mil não vingou e a noite ficou presa entre 59,0 e 59,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-02-21h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-02-21h31",
+      "slides": [
+        {
+          "title": "O dia termina espremido na faixa de 59 mil",
+          "body": "O teste à região de 59 mil não vingou e a noite ficou presa entre 59,0 e 59,5 mil."
+        },
+        {
+          "title": "US$ 59,2 mil",
+          "body": "Δ1h +0,4% · Δ24h −0,9% · vol US$ 1,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "No andar de baixo do canal de 24h (58,8k a 60,8k), preso entre 59,0k e 59,5k · Smart Money: funding +0,006% + L/S 3,26 (76,5% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Entre 59 e 59,5 mil, sem direção",
+          "body": "Suporte 59,0 mil (−0,4%) · Resistência 59,5 mil (+0,5%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-19h36",
       "date": "2026-12-02",
       "time": "19h36",
