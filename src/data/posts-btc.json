@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-15h35",
+      "date": "2026-12-03",
+      "time": "15h35",
+      "hook": "De ida e volta: de manhã o bitcoin parou a queda nos 50,9 mil, subiu até 54,7 mil e a tarde devolveu quase tudo. Roda nos 51,9 mil, com o dia já marcando queda de 12,6%. O medo voltou ao extremo, índice em 13 de 100. Leitura técnica, não é recomendação.",
+      "caption": "A alta da tarde durou pouco e o preço voltou à zona que segurou a queda de manhã\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-15h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-15h35",
+      "slides": [
+        {
+          "title": "Ida e volta aos 51,9 mil",
+          "body": "A alta da tarde durou pouco e o preço voltou à zona que segurou a queda de manhã"
+        },
+        {
+          "title": "US$ 51,9 mil",
+          "body": "Δ1h −2,9% · Δ24h −12,6% · vol US$ 5,80 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "52,5 mil trocou de lado: era escora de baixo, virou barreira de cima · contratos abertos: 118,8k → 120,4k BTC · funding +0,0043% · L/S 3,75",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O teste agora é a zona de 51 mil",
+          "body": "Referência de baixo: 50,9 mil (−1,9%) · de cima: 52,5 mil (+1,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-14h35",
       "date": "2026-12-03",
       "time": "14h35",
