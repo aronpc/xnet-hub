@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-08h36",
+      "date": "2026-12-03",
+      "time": "08h36",
+      "hook": "Leitura das 08h36: o preço seguiu desgastando e agora roda em 52,8 mil, a pouco mais de 1% do menor valor do dia. O acumulado de 24 horas chegou a 11,7% de queda, com o volume negociado subindo para 58 bilhões de dólares. Leitura técnica, não é recomendação.",
+      "caption": "52,8 mil, a 1,1% do menor preço do dia · queda de 24h em 11,7%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-08h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-08h36",
+      "slides": [
+        {
+          "title": "Encostado no 52 mil",
+          "body": "52,8 mil, a 1,1% do menor preço do dia · queda de 24h em 11,7%"
+        },
+        {
+          "title": "US$ 52,8 mil",
+          "body": "Δ1h −1,3% · Δ24h −11,7% · vol US$ 58,2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Sem recuperação que passe de uma hora desde ontem · Smart Money: funding −0,0074%, o mais negativo do dia, com L/S de contas em 4,05",
+          "source": "https://www.binance.com/en/futures/BTCUSDT"
+        },
+        {
+          "title": "Olho no 52,2 mil",
+          "body": "É o menor preço do dia (−1,1%); acima, o primeiro teto fica em 54,0 mil (+2,3%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-07h31",
       "date": "2026-12-03",
       "time": "07h31",
