@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-13h36",
+      "date": "2026-12-03",
+      "time": "13h36",
+      "hook": "Leitura das 13h36: o mínimo do dia foi de manhã, em 50,9 mil. No início da tarde o bitcoin já roda nos 54,4 mil, a pouco mais de 1% da linha dos 55 mil. A vela do meio-dia subiu 3,1%, a mais forte do dia. Oito de cada dez contas seguem compradas, num dia que ainda acumula queda de 8,6%. Leitura técnica, não é recomendação.",
+      "caption": "Do piso de 50,9 mil de manhã aos 54,4 mil no início da tarde\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-13h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-13h36",
+      "slides": [
+        {
+          "title": "Encostado na linha dos 55 mil",
+          "body": "Do piso de 50,9 mil de manhã aos 54,4 mil no início da tarde"
+        },
+        {
+          "title": "US$ 54,4 mil",
+          "body": "Δ1h −0,6% · Δ24h −8,6% · vol US$ 5,50 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Faixa de 52,5 a 55 mil, com a alta perdendo o fôlego na última hora (−0,6%) · Smart money: funding +0,0010%, neutro, e 81% das contas compradas",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "A linha dos 55 mil",
+          "body": "Zona de baixo: 52,5 mil (−3,5%) · parede de cima: 55,0 mil (+1,1%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-12h36",
       "date": "2026-12-03",
       "time": "12h36",
