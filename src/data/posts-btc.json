@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-15h30",
+      "date": "2026-12-04",
+      "time": "15h30",
+      "hook": "Depois de um dia inteiro caindo, o BTC deixou a faixa dos 50 mil para trás e chegou a roçar 49,4 mil, mínima do dia. O medo no mercado marcou 6 em 100.",
+      "caption": "Queda de 4% em 24h, com US$ 4,8 bi negociados\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-15h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-15h30",
+      "slides": [
+        {
+          "title": "Um dia de recuo levou o BTC aos 49,7 mil",
+          "body": "Queda de 4% em 24h, com US$ 4,8 bi negociados"
+        },
+        {
+          "title": "US$ 49,7 mil",
+          "body": "Δ1h −1,7% · Δ24h −4,0% · vol US$ 4,8 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Queda de 4% no dia, com 81% das contas ainda na ponta compradora · funding +0,009% · L/S 4,25",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O espaço agora é entre 49 mil e 50,3 mil",
+          "body": "Abaixo da mínima de 49,4 mil, a referência seguinte é 49,0 mil (−1,4%); devolver os 50,3 mil (+1,2%) muda o clima",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-12h34",
       "date": "2026-12-04",
       "time": "12h34",
