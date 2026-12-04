@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-05h30",
+      "date": "2026-12-04",
+      "time": "05h30",
+      "hook": "A queda do dia chegou a dois dígitos: −10,6%. O preço encostou nos 50,1 mil, a 0,3% do número redondo, e a última hora caiu 2,6%. Leitura técnica, não é recomendação.",
+      "caption": "Depois de uma hora de queda de 2,6%, o preço parou a 0,3% dos 50.000\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-05h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-05h30",
+      "slides": [
+        {
+          "title": "Queda de dois dígitos, preço a um passo dos 50 mil",
+          "body": "Depois de uma hora de queda de 2,6%, o preço parou a 0,3% dos 50.000"
+        },
+        {
+          "title": "US$ 50,1 mil",
+          "body": "Δ1h −2,6% · Δ24h −10,6% · vol US$ 7,02 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço no ponto mais baixo da faixa de 6 horas · funding 0,000% · 81% das contas posicionadas para cima · contratos abertos: 122 mil BTC",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "50 mil a 0,3%",
+          "body": "Abaixo: 50.000 (−0,3%) · Acima: 53.000 (+5,7%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-04h33",
       "date": "2026-12-04",
       "time": "04h33",
