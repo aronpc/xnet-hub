@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-08h32",
+      "date": "2026-12-04",
+      "time": "08h32",
+      "hook": "A alta da madrugada tardia não foi adiante: última hora em queda de 1,1% e o preço de volta aos 51 mil, na base do range do dia. O recuo nas 24h já soma 3,4%. Leitura técnica, não é recomendação.",
+      "caption": "O repique que encostou em 51,5 mil perdeu força · volume da última vela bem abaixo da média\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-08h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-08h32",
+      "slides": [
+        {
+          "title": "Recuperação interrompida antes dos 52 mil",
+          "body": "O repique que encostou em 51,5 mil perdeu força · volume da última vela bem abaixo da média"
+        },
+        {
+          "title": "US$ 51,0 mil",
+          "body": "Δ1h −1,1% · Δ24h −3,4% · vol US$ 5,9 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Sem compra consistente acima de 51 mil, o peso ficou com os vendedores · funding +0,006%, neutro · 80% das contas seguem apostando em alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Fundo do dia em 50,1 mil",
+          "body": "Abaixo dele, a referência seguinte é 48,5 mil · para cima, 51,7 mil antes dos 52,0 mil (a 2% do preço atual)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-07h33",
       "date": "2026-12-04",
       "time": "07h33",
