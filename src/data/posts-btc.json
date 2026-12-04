@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-09h31",
+      "date": "2026-12-04",
+      "time": "09h31",
+      "hook": "+2,4% em uma hora devolveu o preço aos 52 mil dólares, no meio da faixa das últimas 24h. O empurrão veio de quem apostava na queda fechando posição, e não de dinheiro novo entrando. Leitura técnica, não é recomendação.",
+      "caption": "Sobe com apostas na queda sendo encerradas · volume da hora bem abaixo da média\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-09h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-09h31",
+      "slides": [
+        {
+          "title": "O preço voltou ao meio da faixa do dia",
+          "body": "Sobe com apostas na queda sendo encerradas · volume da hora bem abaixo da média"
+        },
+        {
+          "title": "US$ 52,2 mil",
+          "body": "Δ1h +2,4% · Δ24h +0,6% · vol US$ 5,4 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Correção da queda, não virada confirmada · funding +0,008% e L/S 4,16, com 80,6% das contas em alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "52 mil ficou para trás",
+          "body": "Acima, 53,7 mil (+2,8%) · abaixo, 51,2 mil (−2,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-08h32",
       "date": "2026-12-04",
       "time": "08h32",
