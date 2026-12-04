@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-21h31",
+      "date": "2026-12-03",
+      "time": "21h31",
+      "hook": "A queda do dia parou de engordar. O que a hora anterior tirou, esta trouxe de volta: alta de 0,8% e preço nos 53,2 mil, preso no corredor de 51 a 55 mil onde o mercado passou a tarde inteira. A conta das 24 horas segue pesada, em −10%, com US$ 6,87 bi negociados. Leitura técnica, não é recomendação.",
+      "caption": "Hora em +0,8% coloca o preço nos 53,2 mil; o dia segue em −10%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-21h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-21h31",
+      "slides": [
+        {
+          "title": "Bitcoin preso entre 51 e 55 mil",
+          "body": "Hora em +0,8% coloca o preço nos 53,2 mil; o dia segue em −10%"
+        },
+        {
+          "title": "US$ 53,2 mil",
+          "body": "Δ1h +0,8% · Δ24h −10,0% · vol US$ 6,87 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço na metade superior do espaço de 6h, de 51,2 a 54,6 mil · smart money: funding +0,009% · L/S 4,21 (81% das contas do lado comprador)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O próximo movimento sai deste espaço estreito",
+          "body": "51,0 mil fica a −4,2%; 55,0 mil, a +3,3%"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-20h31",
       "date": "2026-12-03",
       "time": "20h31",
