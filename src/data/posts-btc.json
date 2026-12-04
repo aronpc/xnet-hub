@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-23h30",
+      "date": "2026-12-03",
+      "time": "23h30",
+      "hook": "A queda ganhou força e levou o preço até a borda de baixo do espaço onde ele passou o dia. Bitcoin a US$ 52,2 mil, com recuo de 1,5% na última hora e 12,1% no dia. A atenção agora está em 51 mil. Leitura técnica, não é recomendação.",
+      "caption": "Recuo de 1,5% na hora deixa o preço a 2,3% de 51 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-23h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-23h30",
+      "slides": [
+        {
+          "title": "Bitcoin encostou na marca de baixo do dia",
+          "body": "Recuo de 1,5% na hora deixa o preço a 2,3% de 51 mil"
+        },
+        {
+          "title": "US$ 52,2 mil",
+          "body": "Δ1h −1,5% · Δ24h −12,1% · vol US$ 7,08 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço no trecho de baixo do espaço das últimas 24h (50,9 a 59,5 mil), com venda forte na última hora · smart money: funding +0,010% · L/S 4,23 (81% das contas no lado comprador)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Dois números mandam no preço agora",
+          "body": "51,0 mil a −2,3%; 55,0 mil a +5,4%"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-22h33",
       "date": "2026-12-03",
       "time": "22h33",
