@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-19h32",
+      "date": "2026-12-04",
+      "time": "19h32",
+      "hook": "Há duas horas o dia ia a -11%. Agora o recuo é de 8,5% e o preço voltou aos 48 mil, depois de encostar duas vezes em 47,5 mil sem furar. Ainda é um dia ruim, só não está mais piorando. Leitura técnica, não é recomendação.",
+      "caption": "Dia em -8,5%, contra -11% há duas horas · US$ 5,0 bi negociados\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-19h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-19h32",
+      "slides": [
+        {
+          "title": "O mercado parou de piorar",
+          "body": "Dia em -8,5%, contra -11% há duas horas · US$ 5,0 bi negociados"
+        },
+        {
+          "title": "US$ 48,1 mil",
+          "body": "Δ1h +0,23% · Δ24h -8,5% · vol US$ 5,0 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda do dia perdeu força, sem sinal de reversão no gráfico de 1h · funding +0,010% · L/S 4,3"
+        },
+        {
+          "title": "Entre 47,5 e 50 mil",
+          "body": "Embaixo: 47,5 mil (-1,2%), testado duas vezes hoje · Acima: 49,7 mil e depois os 50 mil (+4,0%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-17h32",
       "date": "2026-12-04",
       "time": "17h32",
