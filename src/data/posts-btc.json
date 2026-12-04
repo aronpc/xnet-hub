@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-07h33",
+      "date": "2026-12-04",
+      "time": "07h33",
+      "hook": "Terceira leitura seguida em alta: 50,1, 50,8 e agora 51,5 mil dólares. A recuperação soma 2,8% desde o menor preço do dia e chegou ao teto da faixa das últimas velas. Leitura técnica, não é recomendação.",
+      "caption": "Já são 2,8% desde o mínimo de 50,1 mil · o topo das velas recentes fica a 0,9%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-07h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-07h33",
+      "slides": [
+        {
+          "title": "Três horas subindo, preço na porta dos 52 mil",
+          "body": "Já são 2,8% desde o mínimo de 50,1 mil · o topo das velas recentes fica a 0,9%"
+        },
+        {
+          "title": "US$ 51,5 mil",
+          "body": "Δ1h +1,4% · Δ24h −1,9% · vol US$ 6,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Hora em alta, dia em queda: −1,9% nas 24h · funding +0,005%, neutro · para cada vendedor há 4,2 compradores",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Se 52 mil ceder, a próxima referência é 52,7",
+          "body": "Em baixo, a faixa de 51,0 a 51,3 mil segura o recuo · mínimo do dia: 50,1 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-06h38",
       "date": "2026-12-04",
       "time": "06h38",
