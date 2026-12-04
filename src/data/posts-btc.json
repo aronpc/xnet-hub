@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-17h32",
+      "date": "2026-12-04",
+      "time": "17h32",
+      "hook": "Só a última hora cortou 3% do preço. O BTC opera a US$ 47,9 mil, o nível mais fraco das últimas 24h, e a perda no dia já passa de 11%.",
+      "caption": "Queda de 11,5% em 24h, com US$ 5,0 bi negociados\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-17h32",
+      "slides": [
+        {
+          "title": "Uma hora de −3% deixou o BTC em 47,9 mil",
+          "body": "Queda de 11,5% em 24h, com US$ 5,0 bi negociados"
+        },
+        {
+          "title": "US$ 47,9 mil",
+          "body": "Δ1h −3,0% · Δ24h −11,5% · vol US$ 5,0 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Sem sinal de reversão no gráfico de 1h · funding +0,010% · L/S 4,3",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A faixa agora é 47,5 a 51 mil",
+          "body": "Referência abaixo: 47,5 mil (−0,8%) · Acima: 49,0 mil (+2,3%) e depois 51,0 mil (+6,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-15h30",
       "date": "2026-12-04",
       "time": "15h30",
