@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-01h31",
+      "date": "2026-12-04",
+      "time": "01h31",
+      "hook": "O alívio da virada durou pouco: hora fechada no vermelho, Bitcoin a US$ 52,1 mil e o preço girando nos 12% mais baixos da faixa das últimas 6 horas. No dia, recuo de 11,9%. Leitura técnica, não é recomendação.",
+      "caption": "Hora de volta ao vermelho e preço colado na parte de baixo da faixa de 6 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-01h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-01h31",
+      "slides": [
+        {
+          "title": "O alívio durou menos de uma hora",
+          "body": "Hora de volta ao vermelho e preço colado na parte de baixo da faixa de 6 horas"
+        },
+        {
+          "title": "US$ 52,1 mil",
+          "body": "Δ1h −0,7% · Δ24h −11,9% · vol US$ 7,20 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço nos 12% mais baixos da faixa de 6 horas · smart money: funding +0,009% · L/S 4,29 (81% das contas no lado comprador)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "51,5 e 54,5 mil delimitam o dia",
+          "body": "51,5 mil a −1,1% · 54,5 mil a +4,7%"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-00h31",
       "date": "2026-12-04",
       "time": "00h31",
