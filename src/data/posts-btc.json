@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-04h33",
+      "date": "2026-12-04",
+      "time": "04h33",
+      "hook": "A alta durou uma hora e o Bitcoin voltou a cair: US$ 51,5 mil, com o dia ainda em queda de 8%. Do outro lado do balcão, 82% das contas do mercado apontam para cima, a maior fatia do dia. Leitura técnica, não é recomendação.",
+      "caption": "Única hora de alta não segurou; fatia de contas apostando em alta é a maior do dia\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-04h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-04h33",
+      "slides": [
+        {
+          "title": "Preço caiu, a aposta em alta cresceu",
+          "body": "Única hora de alta não segurou; fatia de contas apostando em alta é a maior do dia"
+        },
+        {
+          "title": "US$ 51,5 mil",
+          "body": "Δ1h −0,7% · Δ24h −8,1% · vol US$ 6,82 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço de volta aos 7% mais baixos da faixa de 6 horas · smart money: funding +0,005% · L/S 4,63 (82% das contas no lado comprador)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "51 mil a menos de 1%",
+          "body": "Abaixo: 51.000 (−0,9%) · Acima: 54.000 (+4,9%) · contratos abertos: 121 mil BTC"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-03h31",
       "date": "2026-12-04",
       "time": "03h31",
