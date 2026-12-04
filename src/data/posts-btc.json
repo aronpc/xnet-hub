@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-03h31",
+      "date": "2026-12-04",
+      "time": "03h31",
+      "hook": "A madrugada foi de queda hora após hora, e agora veio a primeira pausa: fechamento em alta de 0,3%, Bitcoin a US$ 51,9 mil, ainda com recuo de 9,4% no dia. O repique é pequeno, mas o ritmo de queda parou. Leitura técnica, não é recomendação.",
+      "caption": "Primeira hora em alta da madrugada, com o preço encostado na base da faixa de 6 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-03h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-03h31",
+      "slides": [
+        {
+          "title": "A queda fez sua primeira pausa",
+          "body": "Primeira hora em alta da madrugada, com o preço encostado na base da faixa de 6 horas"
+        },
+        {
+          "title": "US$ 51,9 mil",
+          "body": "Δ1h +0,3% · Δ24h −9,4% · vol US$ 6,84 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Saiu de BAIXA: a hora no verde tirou o preço do fundo da faixa de 6 horas · smart money: funding +0,008% · L/S 4,46 (82% das contas no lado comprador)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "51 mil decide a madrugada",
+          "body": "Abaixo: 51.000 (−1,7%) · Acima: 54.000 (+4,1%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-02h33",
       "date": "2026-12-04",
       "time": "02h33",
