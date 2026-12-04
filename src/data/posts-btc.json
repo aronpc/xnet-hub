@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-03-20h31",
+      "date": "2026-12-03",
+      "time": "20h31",
+      "hook": "Eram duas horas de ganhos seguidas, e a terceira devolveu boa parte: −2,3% na hora e bitcoin de volta aos 52,8 mil. O prejuízo do dia, que tinha encolhido para −8,9% lá pelas 18h39, abriu de novo para −10,4%. O volume seguiu cheio, com US$ 6,79 bi negociados em 24 horas. Leitura técnica, não é recomendação.",
+      "caption": "Hora em −2,3% leva o preço de volta aos 52,8 mil; dia aberto em −10,4%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-03-20h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-03-20h31",
+      "slides": [
+        {
+          "title": "A sequência boa durou duas horas",
+          "body": "Hora em −2,3% leva o preço de volta aos 52,8 mil; dia aberto em −10,4%"
+        },
+        {
+          "title": "US$ 52,8 mil",
+          "body": "Δ1h −2,3% · Δ24h −10,4% · vol US$ 6,79 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço no meio da faixa de 6h, entre 51,2 e 54,6 mil · smart money: funding +0,008% · L/S 4,23 (81% das contas em alta)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Entre 51 e 55 mil sai o próximo trecho",
+          "body": "Base da faixa: 51,0 mil (−3,5%) · topo: 55,0 mil (+4,1%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-18h39",
       "date": "2026-12-03",
       "time": "18h39",
