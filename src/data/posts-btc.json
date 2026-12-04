@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-06h38",
+      "date": "2026-12-04",
+      "time": "06h38",
+      "hook": "O dia ainda é de recuo, mas a pior hora ficou para trás: depois de encostar em 50,1 mil, o Bitcoin respondeu com alta de 1,3% na última hora e negocia a 50,8 mil. Leitura técnica, não é recomendação.",
+      "caption": "O menor preço do dia parou a 0,2% dos 50 mil; a última hora fechou em alta\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-06h38",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-06h38",
+      "slides": [
+        {
+          "title": "Encostou na linha dos 50 mil e voltou",
+          "body": "O menor preço do dia parou a 0,2% dos 50 mil; a última hora fechou em alta"
+        },
+        {
+          "title": "US$ 50,8 mil",
+          "body": "Δ1h +1,3% · Δ24h −3,8% · vol US$ 6,4 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A alta da última hora não apaga a queda do dia · funding +0,003% · 4,3 contas compradas para cada vendida",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O próximo teto fica em 53 mil",
+          "body": "Em baixo: 50.000 (−1,6%) · Em cima: 53.000 (+4,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-05h30",
       "date": "2026-12-04",
       "time": "05h30",
