@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-00h31",
+      "date": "2026-12-04",
+      "time": "00h31",
+      "hook": "O preço testou 51,8 mil, o andar de baixo do canal das últimas 6 horas, e reagiu: a hora fechou com alta de meio por cento e Bitcoin a US$ 52,4 mil. O dia ainda acumula −11,5% e o índice de medo segue em 6 de 100. Leitura técnica, não é recomendação.",
+      "caption": "Hora no positivo depois do teste em 51,8 mil; no dia, queda de dois dígitos\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-00h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-00h31",
+      "slides": [
+        {
+          "title": "A queda deu uma trégua na virada do dia",
+          "body": "Hora no positivo depois do teste em 51,8 mil; no dia, queda de dois dígitos"
+        },
+        {
+          "title": "US$ 52,4 mil",
+          "body": "Δ1h +0,5% · Δ24h −11,5% · vol US$ 7,18 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no quarto inferior da faixa de 6 horas, com a hora fechando no positivo · smart money: funding +0,010% · L/S 4,22 (81% das contas no lado comprador)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "51,5 e 55 mil no radar",
+          "body": "51,5 mil a −1,8% · 55,0 mil a +4,9%"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-23h30",
       "date": "2026-12-03",
       "time": "23h30",
