@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-12h34",
+      "date": "2026-12-04",
+      "time": "12h34",
+      "hook": "Mais uma hora e o dia virou: queda de 2% levou os 51 mil dólares e, com eles, a sequência de mínimas crescentes da manhã. Os contratos em aberto subiram no meio do recuo: dinheiro novo entrou na queda, não saiu dela. Leitura técnica, não é recomendação.",
+      "caption": "Queda de 2% na hora · contratos em aberto subindo durante o recuo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-12h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-12h34",
+      "slides": [
+        {
+          "title": "A sequência de mínimas crescentes acabou",
+          "body": "Queda de 2% na hora · contratos em aberto subindo durante o recuo"
+        },
+        {
+          "title": "US$ 50,8 mil",
+          "body": "Δ1h −2,0% · Δ24h −6,0% · vol US$ 4,8 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Mínimas crescentes quebradas e 51 mil perdido · funding +0,006% · L/S 3,87: quatro em cada cinco contas apostam em alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Os 50 mil entram em prova",
+          "body": "Piso do dia: 50,1 mil (−1,4%), com 49,5 mil abaixo · Zona perdida: 51,0 mil (+0,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-09h31",
       "date": "2026-12-04",
       "time": "09h31",
