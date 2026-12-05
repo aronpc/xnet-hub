@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-11h32",
+      "date": "2026-12-05",
+      "time": "11h32",
+      "hook": "BTC 43,5 mil · uma hora atrás o preço estava abaixo de 42 mil. Subiu 4,2%, encostou em 44 mil e ainda carrega queda de 15% no dia.",
+      "caption": "Depois de cair abaixo de 42 mil na manhã de hoje, o BTC subiu 4,2% em uma hora e voltou aos 43 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-11h32",
+      "slides": [
+        {
+          "title": "A volta por cima",
+          "body": "Depois de cair abaixo de 42 mil na manhã de hoje, o BTC subiu 4,2% em uma hora e voltou aos 43 mil."
+        },
+        {
+          "title": "US$ 43,5 mil",
+          "body": "Δ1h +4,2% · Δ24h −15,0% · vol 7,8 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O repique reconquistou 42 mil e encostou em 44 mil, mas ainda não saiu da faixa de queda das últimas 24h · Smart money: funding +0,0100% e L/S 3,1",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O teste agora é em 44 mil",
+          "body": "Fechamento por hora acima de 44 mil (+1,2%) aponta para 44,8 mil (+3,0%). Perder o chão de 42 mil (−3,4%) devolve o preço a 40,8 mil (−6,1%), o fundo do dia.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-10h32",
       "date": "2026-12-05",
       "time": "10h32",
