@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-16h32",
+      "date": "2026-12-05",
+      "time": "16h32",
+      "hook": "A visita acima dos 44 mil durou pouco: o BTC devolveu o nível no fechamento das 15h e encostou nos 43 mil, onde segue marcando mínimas. Recuo de 1,9% na última hora e de 12,6% no dia. A próxima hora mostra se 43 mil segura.",
+      "caption": "O movimento de alta da hora 14 não sobreviveu ao fechamento, e o preço voltou ao patamar que tinha deixado.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-16h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-16h32",
+      "slides": [
+        {
+          "title": "44 mil não passou de visita",
+          "body": "O movimento de alta da hora 14 não sobreviveu ao fechamento, e o preço voltou ao patamar que tinha deixado."
+        },
+        {
+          "title": "US$ 43,2 mil",
+          "body": "Δ1h −1,9% · Δ24h −12,6% · vol 7,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O retorno a 44 mil falhou no fechamento e a última hora faz mínimas decrescentes · Smart money: funding +0,0084% e L/S 2,9",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "43 mil sob observação",
+          "body": "Suporte 43,0 mil (−0,5%) · Resistência 44,0 mil (+1,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-15h32",
       "date": "2026-12-05",
       "time": "15h32",
