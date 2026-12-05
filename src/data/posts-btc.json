@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-10h32",
+      "date": "2026-12-05",
+      "time": "10h32",
+      "hook": "BTC 41,7 mil · o fechamento abaixo de 42 mil abriu terreno sem referência por perto, e a venda que empurra o preço é de quem é obrigado a sair.",
+      "caption": "Quem comprou na alta segue sendo forçado a sair, e é isso que alimenta cada nova baixa.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-10h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-10h32",
+      "slides": [
+        {
+          "title": "42 mil cedeu de vez",
+          "body": "Quem comprou na alta segue sendo forçado a sair, e é isso que alimenta cada nova baixa."
+        },
+        {
+          "title": "US$ 41,7 mil",
+          "body": "Δ1h −1,25% · Δ24h −18,7% · vol 7,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Saída forçada de compradores empurra o preço para baixo, mais do que qualquer venda nova · Smart money: funding +0,0068% e L/S 3,1",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "42 mil agora é teto",
+          "body": "Abaixo: 40,8 mil (−2,2%) e depois 40 mil (−4,2%) · Acima: 42 mil (+0,6%), o piso que virou teto",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-09h36",
       "date": "2026-12-05",
       "time": "09h36",
