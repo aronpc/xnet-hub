@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-09h36",
+      "date": "2026-12-05",
+      "time": "09h36",
+      "hook": "BTC 42,3 mil · o preço escorregou de volta para perto do mínimo do dia, a mesma região que tinha rendido saltos rápidos nas visitas anteriores; a faixa de 44 a 45 mil ficou para trás.",
+      "caption": "A alta de madrugada, que encostou em 45 mil, se desfez; o preço opera colado no mínimo do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-09h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-09h36",
+      "slides": [
+        {
+          "title": "A manhã devolveu tudo",
+          "body": "A alta de madrugada, que encostou em 45 mil, se desfez; o preço opera colado no mínimo do dia."
+        },
+        {
+          "title": "US$ 42,3 mil",
+          "body": "Δ1h −3,8% · Δ24h −18,8% · vol 109 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Ficou para trás a faixa de 44 a 45 mil; o preço opera na metade de baixo do range de 24h · Smart money: funding +0,005% e L/S 3,17",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "41,8 mil é a linha do dia",
+          "body": "Abaixo: 41,8 mil (−1,1%) e depois 41,4 · Acima: 45,4 mil (+7,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-09h35",
       "date": "2026-12-05",
       "time": "09h35",
