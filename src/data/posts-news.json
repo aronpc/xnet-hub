@@ -2,6 +2,83 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-05",
+      "date": "2026-12-05",
+      "hook": "IA em 5 de dezembro",
+      "caption": "Três dias depois do IPO da Anthropic, o dia foi de mercado: corrida de dois cavalos, bitcoin abaixo dos 50 mil e a China colocando peso aberto na mesa. Nove histórias que explicam o dia.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-05",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-05",
+      "slides": [
+        {
+          "title": "IA em 5 de dezembro",
+          "body": "Três dias depois do IPO da Anthropic, o dia foi de mercado: corrida de dois cavalos, bitcoin abaixo dos 50 mil e a China colocando peso aberto na mesa. Nove histórias que explicam o dia."
+        },
+        {
+          "title": "A corrida de LLMs fechou em dois",
+          "body": "A Fortune leu o IPO da Anthropic (US$ 107,3 bilhões em 19/11, abertura a US$ 111,50, alta de 34% sobre o preço de US$ 83, queda de 8,5% no segundo dia) e cravou: os modelos de fronteira são briga de Anthropic e Google. A diferença estrutural: Anthropic aluga compute de hyperscalers, a OpenAI compra chips e servidores direto.",
+          "source": {
+            "label": "Fortune, 04 dez",
+            "url": "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race"
+          }
+        },
+        {
+          "title": "Qwen4-35B-A3B explode no HN",
+          "body": "A Qwen liberou o Qwen4-35B-A3B no Hugging Face: MoE multimodal (imagem e texto para texto), 57 bilhões de parâmetros totais no card. Foi a história mais votada do Hacker News do dia.",
+          "source": "huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "title": "MiniMax M4 entra na faixa dos líderes",
+          "body": "O novo modelo do MiniMax aparece no Artificial Analysis com 47 no Intelligence Index, comparado lado a lado com os fronteira ocidentais.",
+          "source": "artificialanalysis.ai/models/minimax-m4"
+        },
+        {
+          "title": "F5 compra a Zenity por US$ 700 milhões",
+          "body": "A F5 anunciou a compra da Zenity para juntar análise comportamental da intenção de agentes de IA com enforcement em tempo real nas aplicações.",
+          "source": {
+            "label": "BankInfoSecurity, 03 dez",
+            "url": "https://www.bankinfosecurity.com/f5-targets-ai-agent-governance-700m-zenity-acquisition-a-33614"
+          }
+        },
+        {
+          "title": "Bitcoin quebra US$ 50 mil",
+          "body": "Queda de 20% no mês. A Trump Media moveu US$ 25 milhões para cobrir a margin call da Blockchain.com. O medo que move o mercado continua o mesmo: IA quebrar a criptografia atual.",
+          "source": {
+            "label": "Reuters, 04 dez",
+            "url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/"
+          }
+        },
+        {
+          "title": "O ataque de IA à criptografia seria novidade velha",
+          "body": "Análise técnica em alta argumenta que a quebra de ECC apresentada como feita por IA reencontra um ataque que a NSA conhecia e documentava desde 2015. O pânico dos mercados pode estar correndo atrás de resultado antigo.",
+          "source": "an.dywa.ng/ecc.html"
+        },
+        {
+          "title": "Claude ainda cai em jailbreaks antigos",
+          "body": "O IEEE Spectrum mostra que as defesas do Claude seguem vulneráveis a jailbreaks públicos de gerações anteriores. A matéria foi encomendada pelo contexto de mercado do IPO.",
+          "source": {
+            "label": "IEEE Spectrum, 04 dez",
+            "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+          }
+        },
+        {
+          "title": "Dívida intelectual, o legado da IA generativa",
+          "body": "Ensaio da Noema desenvolve o conceito: código e decisões que funcionam sem que ninguém entenda mais por quê. É o passivo deixado pela adoção em massa de IA generativa.",
+          "source": {
+            "label": "Noema, 04 dez",
+            "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+          }
+        },
+        {
+          "title": "O Dot fez uma descoberta sem ninguém pedir",
+          "body": "Relato em primeira pessoa de um usuário do Dot, o agente pessoal da OpenAI: ele identificou sozinho um padrão inesperado nos dados que monitorava, sem prompt direto.",
+          "source": "echo.ls/dots-cwc/"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O eixo da corrida fechou em dois nomes, Anthropic e Google, com a OpenAI apertada no caixa e a China apertando por baixo com pesos abertos. A primeira crise de mercado causada por uma descoberta de IA ganhou capítulo de balanço e também começou a ser contestada por análise técnica."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-03",
       "date": "2026-12-03",
       "hook": "Skills e MCP · 03 dez 2026",
