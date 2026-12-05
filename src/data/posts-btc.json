@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-17h32",
+      "date": "2026-12-05",
+      "time": "17h32",
+      "hook": "Teste nos 43 mil: a hora 16 levou o preço a 42,7 mil e o fechamento trouxe a redonda de volta. O BTC anda desde então num espaço curto, perto de 43,3 mil, com volume pela metade. O dia segue em queda de 9,5%, mas os vendedores perderam o gás.",
+      "caption": "A mínima da hora 16 foi devolvida no fechamento, e o preço seguiu na faixa dos 43 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-17h32",
+      "slides": [
+        {
+          "title": "A queda parou nos 43 mil",
+          "body": "A mínima da hora 16 foi devolvida no fechamento, e o preço seguiu na faixa dos 43 mil."
+        },
+        {
+          "title": "US$ 43,3 mil",
+          "body": "Δ1h +0,3% · Δ24h −9,5% · vol 7,2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Furou 43 mil e recuperou na mesma hora; espaço curto e volume menor · Smart money: funding +0,0064% e L/S 3,0",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "43 mil no fechamento",
+          "body": "Suporte 43,0 mil (−0,7%) · Resistência 44,0 mil (+1,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-16h32",
       "date": "2026-12-05",
       "time": "16h32",
