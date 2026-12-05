@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-02h33",
+      "date": "2026-12-05",
+      "time": "02h33",
+      "hook": "BTC 45,1 mil · primeiro teste acima do degrau de 45 mil que cedeu ontem à noite. A madrugada negociou 106 mi na última hora, contra 959 mi no pico do pânico.",
+      "caption": "O dia segue em queda de 12,7% nas 24h. Pela primeira vez desde a varredura, o preço opera acima do degrau perdido.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-02h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-02h33",
+      "slides": [
+        {
+          "title": "45 mil trocou de lado",
+          "body": "O dia segue em queda de 12,7% nas 24h. Pela primeira vez desde a varredura, o preço opera acima do degrau perdido."
+        },
+        {
+          "title": "US$ 45,1 mil",
+          "body": "Δ1h +0,8% · Δ24h −12,7% · vol 7,0 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Recuperação de 7,5% desde a mínima de 42 mil, ainda no ritmo de alívio. Smart money: funding +0,002% e L/S 3,2, posições compradas cada vez mais cheias.",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "46 mil é o próximo obstáculo",
+          "body": "Acima: manter 45.000 (−0,3%) e passar de 45.267 (+0,3%) caminha pra faixa de 46.000 a 46.148 (+1,9%), de onde o preço caiu · Abaixo: perder 45.000 devolve o movimento à casa dos 44 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-01h33",
       "date": "2026-12-05",
       "time": "01h33",
