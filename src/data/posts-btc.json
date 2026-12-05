@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-18h33",
+      "date": "2026-12-05",
+      "time": "18h33",
+      "hook": "O BTC passou o topo da hora anterior e encostou em 43,8 mil, com 47 milhões negociados na metade da vela contra 71 milhões da hora anterior inteira. O repique ganhou tração num dia que ainda amarga queda de 9,1%. O próximo teto é o 44 mil, piso do falso rompimento das 15h.",
+      "caption": "A hora 18 rompeu o topo da 17h e segurou por cima de 43,6 mil; o dia segue em queda de 9,1%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-18h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-18h33",
+      "slides": [
+        {
+          "title": "O rebote engatou",
+          "body": "A hora 18 rompeu o topo da 17h e segurou por cima de 43,6 mil; o dia segue em queda de 9,1%."
+        },
+        {
+          "title": "US$ 43,6 mil",
+          "body": "Δ1h +0,65% · Δ24h −9,1% · vol 7,0 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Topo da 17h quebrado com aceitação acima de 43,6 mil, ainda dentro do espaço formado pela queda do dia · Smart money: funding +0,0033% e L/S 3,0",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Fechamento acima de 44 mil",
+          "body": "Suporte 43,0 mil (−1,4%) · Resistência 44,0 mil (+0,9%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-17h32",
       "date": "2026-12-05",
       "time": "17h32",
