@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-01h33",
+      "date": "2026-12-05",
+      "time": "01h33",
+      "hook": "BTC 44,8 mil · queda de 13,9% nas 24h varreu o fundo em 42 mil, e o preço já devolveu 6,6%",
+      "caption": "Queda de dois dígitos nas 24h e 7 bi negociados na Binance. O preço parou em cima do nível que cedeu ontem à noite.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-01h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-01h33",
+      "slides": [
+        {
+          "title": "O repique encostou no 45 mil perdido",
+          "body": "Queda de dois dígitos nas 24h e 7 bi negociados na Binance. O preço parou em cima do nível que cedeu ontem à noite."
+        },
+        {
+          "title": "US$ 44,8 mil",
+          "body": "Δ1h +0,8% · Δ24h −13,9% · vol 7,0 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Repique ainda dentro do movimento de baixa: funding +0,006% e L/S 3,3. Dinheiro alavancado segue comprando a queda.",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "45 mil no centro do teste",
+          "body": "Acima do preço: 46 mil (+2,8%), último patamar antes da queda · Abaixo: 43 mil (−3,9%), piso da hora",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-22h32",
       "date": "2026-12-04",
       "time": "22h32",
