@@ -2,6 +2,56 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-05",
+      "date": "2026-12-05",
+      "hook": "Projetos em 5 de dezembro",
+      "caption": "O agente que controla o PC por voz ganhou port para Windows, o honeypot aprendeu a contra-atacar o invasor e o OSS atacou as três dores de sempre: orquestração, memória e privacidade.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-05",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-05",
+      "slides": [
+        {
+          "title": "Projetos em 5 de dezembro",
+          "body": "O agente que controla o PC por voz ganhou port para Windows, o honeypot aprendeu a contra-atacar o invasor e o OSS atacou as três dores de sempre: orquestração, memória e privacidade."
+        },
+        {
+          "title": "Dictator ganha port para Windows",
+          "body": "O agente controlado por voz que o Telegram lançou para macOS em 02/12 já tem port open-source para Windows. Roda o Hermes Agent local na máquina do usuário: lê e escreve Telegram em nome da pessoa, controla o Windows e digita o ditado por voz em qualquer app.",
+          "source": "github.com/sarvarbekabdupattoyev/dictator-win"
+        },
+        {
+          "title": "Honeypot que hackeia o agente de volta",
+          "body": "A ArtexPot é um conjunto de honeypots desenhados para agentes de hacking com IA: quando o agente morde a isca, o honeypot contra-ataca a sessão dele.",
+          "source": "github.com/NebuSec/ArtexPot"
+        },
+        {
+          "title": "Agentes de voz que fazem ligação de verdade",
+          "body": "Framework open-source de agentes de voz capazes de atender e originar chamadas telefônicas reais.",
+          "source": "github.com/FuturixAI-and-Quantum-Works/Bulbula"
+        },
+        {
+          "title": "Fones de fala silenciosa, sem calibração",
+          "body": "Show HN de fones que captam a fala silenciosa (o usuário articula sem emitir som) e transcrevem, sem calibração por usuário.",
+          "source": {
+            "label": "Show HN, 04 dez",
+            "url": "https://news.ycombinator.com/item?id=50762807"
+          }
+        },
+        {
+          "title": "Modo swarm para qualquer coding agent",
+          "body": "O OpenSwarm adiciona coordenação em time a coding agents existentes: Claude Code, Codex, DeepSeek Harness e Cursor, sobre a mesma base de código.",
+          "source": "github.com/neumyor/OpenSwarm"
+        },
+        {
+          "title": "Memória sem perdas para o Claude Code",
+          "body": "Ferramenta do pesquisador de segurança dwisiswant0 que dá ao Claude Code memória completa, sem perdas e pesquisável entre sessões.",
+          "source": "github.com/dwisiswant0/cluede"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O combo agente + mensageiro + sistema operacional já é padrão replicável, não experimento isolado. E a comunidade OSS concentrou o esforço nas três frentes que todo time sente: coordenar vários agentes, lembrar entre sessões e manter o dado na máquina do dono."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-05",
       "date": "2026-12-05",
       "hook": "IA em 5 de dezembro",
