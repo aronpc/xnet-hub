@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-05",
+      "date": "2026-12-05",
+      "hook": "Skills e MCP em 5 de dezembro",
+      "caption": "A OpenAI montou MCP server como filesystem, o Metabase publicou as lições do rebuild do próprio server e o Blender é o destino mais quente de agentes. Nove histórias do ecossistema.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-05",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-05",
+      "slides": [
+        {
+          "title": "Skills e MCP em 5 de dezembro",
+          "body": "A OpenAI montou MCP server como filesystem, o Metabase publicou as lições do rebuild do próprio server e o Blender é o destino mais quente de agentes. Nove histórias do ecossistema."
+        },
+        {
+          "title": "OpenAI abre o mcpfs: MCP como filesystem",
+          "body": "O mcpfs expõe MCP servers como um filesystem somente leitura, montável via FUSE no Linux ou servido a VM por virtio-fs. Recursos e arquivos de skill passam a abrir com ferramentas Unix comuns. O README avisa: é demo de desenvolvedor, e montar um server lento atrasa o mount todo.",
+          "source": "github.com/openai/mcpfs"
+        },
+        {
+          "title": "Metabase publica as lições do rebuild do MCP",
+          "body": "Post de engenharia com as decisões do rebuild: menos ferramentas por server, operações de edição em vez de reescrita, e mensagens de erro escritas para ensinar o modelo a se corrigir.",
+          "source": {
+            "label": "Metabase, 03 dez",
+            "url": "https://www.metabase.com/blog/mcp-tool-design-lessons"
+          }
+        },
+        {
+          "title": "Blender ganha assistente com MCP server",
+          "body": "Addon que dá ao Blender um assistente de IA com chat visual, ferramentas de cena e workflows multi-agente, funcionando como MCP server.",
+          "source": "github.com/okimesem1983/blender-ai-mcp-addon"
+        },
+        {
+          "title": "Agent Skill para jogos em pixel art",
+          "body": "Skill dedicada a criar jogos e animações em pixel art, com o formato SKILL.md.",
+          "source": "github.com/xikhar/pixelcore"
+        },
+        {
+          "title": "Kit Claude Code para jogos de Roblox",
+          "body": "Toolkit para construir jogos Roblox no Claude Code: 19 skills, 15 agentes, hook de segurança Luau e MCP local.",
+          "source": "github.com/PROROBLOX43/roblox-devkit-ai"
+        },
+        {
+          "title": "Skill brasileira: vídeo vira landing no scroll",
+          "body": "Skill em português para o Claude Code que converte qualquer vídeo em landing page com o playback amarrado ao scroll da página.",
+          "source": "github.com/matheusmongarde/scroll-video"
+        },
+        {
+          "title": "A skill que conserta MCP servers",
+          "body": "Audita, corrige e testa um MCP server para que agentes escolham a ferramenta certa e mantenham o server saudável.",
+          "source": "github.com/glassray/good-mcp-server"
+        },
+        {
+          "title": "Hooks que impedem o agente de ler segredos",
+          "body": "Conjunto de hooks para o Claude Code que bloqueiam a leitura de valores secretos pelo agente durante a sessão.",
+          "source": "github.com/alittlenerdy/claude-code-safety-hooks"
+        },
+        {
+          "title": "Kit de Agent Skills para o Douyin",
+          "body": "Skills para o ecossistema do TikTok chinês: análise de contas, quebra de vídeos virais, benchmark de concorrentes e clone de IA do criador.",
+          "source": "github.com/alchaincyf/huashu-douyin-kit"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O MCP ganhou endosso da OpenAI como interface de arquivo e uma base de design documentada por quem mantém server em produção. A skill deixou de ser coisa só de dev: criativo, comunidade e monetização de conteúdo já têm kits prontos. E consertar server ruim também já é produto."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-05",
       "date": "2026-12-05",
       "hook": "Projetos em 5 de dezembro",
