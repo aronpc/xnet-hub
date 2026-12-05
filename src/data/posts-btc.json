@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-15h32",
+      "date": "2026-12-05",
+      "time": "15h32",
+      "hook": "Uma hora depois de passar dos 44 mil, o BTC voltou pra conferir o degrau: opera a 44,0 mil, colado no ponto de onde tinha saído. A última hora tem recuo de 0,9%, e o dia segue com queda de 11,5%. O fechamento das 16h mostra se a passagem segurou.",
+      "caption": "O salto da hora 14 não esticou, e o preço voltou ao ponto de partida à espera de definição.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-15h32",
+      "slides": [
+        {
+          "title": "44 mil de novo, agora como prova",
+          "body": "O salto da hora 14 não esticou, e o preço voltou ao ponto de partida à espera de definição."
+        },
+        {
+          "title": "US$ 44,0 mil",
+          "body": "Δ1h −0,9% · Δ24h −11,5% · vol 7,7 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Sem sequência após o salto, o preço voltou à porta de saída e agora tudo passa pelo fechamento · Smart money: funding +0,0093% e L/S 3,0",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Decisão às 16h00",
+          "body": "Abaixo de 44 mil (−0,1%): 43 mil (−2,3%) · Acima: 45 mil (+2,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-14h32",
       "date": "2026-12-05",
       "time": "14h32",
