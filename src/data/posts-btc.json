@@ -35,6 +35,39 @@
       ]
     },
     {
+      "id": "2026-12-05-08h32",
+      "date": "2026-12-05",
+      "time": "08h32",
+      "hook": "BTC 43,9 mil · o mercado voltou ao fundo de 42 mil pela segunda vez na manhã desta sexta e a visita durou minutos: o preço saltou 3,2% na última hora. Nas 24h, a queda ainda soma 15,3%.",
+      "caption": "O preço tocou o mínimo do dia e voltou rápido; agora opera perto de 44 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-08h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-08h32",
+      "slides": [
+        {
+          "title": "42 mil aguentou a segunda visita",
+          "body": "O preço tocou o mínimo do dia e voltou rápido; agora opera perto de 44 mil."
+        },
+        {
+          "title": "US$ 43,9 mil",
+          "body": "Δ1h +3,2% · Δ24h −15,3% · vol 7,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Recuperação técnica depois da queda de 52 para 42 mil, ainda sem convicção de reversão · Sentimento: 9 em 100, medo extremo · funding +0,0047%, L/S 3,1",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O degrau de 44,5 mil decide a próxima hora",
+          "body": "Acima: 44.500 (+1,3%) e 45.500 (+3,6%) · Abaixo: perder 43.600 encaminha reteste do 42.000 (−4,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-07h35",
       "date": "2026-12-05",
       "time": "07h35",
