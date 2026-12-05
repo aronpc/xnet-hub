@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-04-22h32",
+      "date": "2026-12-04",
+      "time": "22h32",
+      "hook": "Há três horas a leitura dizia que o dia havia parado de piorar, com queda de 8,5%. Não parou. O recuo agora é de 16,9%, e o preço voltou aos 44,1 mil depois de um repique que não passou dos 45 mil. Leitura técnica, não é recomendação.",
+      "caption": "Queda do dia: de 8,5% para 16,9% em 3 horas · US$ 6,6 bi negociados\n\nLeia: https://xbtc.aronpc.dev/#2026-12-04-22h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-04-22h32",
+      "slides": [
+        {
+          "title": "O alívio durou três horas",
+          "body": "Queda do dia: de 8,5% para 16,9% em 3 horas · US$ 6,6 bi negociados"
+        },
+        {
+          "title": "US$ 44,1 mil",
+          "body": "Δ1h −2,3% · Δ24h −16,9% · vol US$ 6,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Venda contínua no gráfico de 1h, com repiques cada vez mais curtos · funding +0,004% · L/S 3,2",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "45 mil é o degrau da vez",
+          "body": "Perdido há pouco, a +2,1% do preço · Embaixo, 42 mil (−4,7%), o limite da varredura de hoje · Acima dos 45, a zona de 46 mil (+4,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora, no relatório vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-20h32",
       "date": "2026-12-04",
       "time": "20h32",
