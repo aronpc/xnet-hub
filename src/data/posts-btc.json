@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-15h34",
+      "date": "2026-12-06",
+      "time": "15h34",
+      "hook": "Ao meio-dia o preço passava de 46,9 mil e a alta de 24 horas ia além de 10%. A tarde apagou boa parte disso: o movimento bateu na linha de 46,4 mil, não passou e caiu 1,4% na última hora, para 46,0 mil. Do ganho do dia, sobrou metade.",
+      "caption": "Preço a 46,0 mil, queda de 1,4% na hora · a alta de 24h encolheu para 5,2%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-15h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-15h34",
+      "slides": [
+        {
+          "title": "Bateu em 46,4 e voltou",
+          "body": "Preço a 46,0 mil, queda de 1,4% na hora · a alta de 24h encolheu para 5,2%"
+        },
+        {
+          "title": "US$ 46,0 mil",
+          "body": "Δ1h −1,4% · Δ24h +5,2% · vol 47,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A arrancada da manhã não conseguiu passar de 46,4 mil e a leitura voltou ao neutro · 73% das contas posicionadas na compra (L/S 2,72), com funding em −0,008%",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "45,8 mil no radar, a −0,4%",
+          "body": "É a faixa que segurou o dia inteiro · Acima, 46,4 mil a +0,9% é o teto do momento, e superá-lo devolve o caminho a 47,3",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-13h32",
       "date": "2026-12-06",
       "time": "13h32",
