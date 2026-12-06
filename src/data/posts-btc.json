@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-05-21h32",
+      "date": "2026-12-05",
+      "time": "21h32",
+      "hook": "A hora 20 levou o Bitcoin até 42,5 mil, sem alcançar os 42 mil. A resposta veio na hora seguinte: alta de 1,7% e o preço de volta à casa dos 43 mil, num dia que ainda perde 4,2%.",
+      "caption": "O tombo da noite parou antes dos 42 mil e a recuperação já passou dos 43 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-05-21h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-05-21h32",
+      "slides": [
+        {
+          "title": "A queda encontrou limite",
+          "body": "O tombo da noite parou antes dos 42 mil e a recuperação já passou dos 43 mil."
+        },
+        {
+          "title": "US$ 43,3 mil",
+          "body": "Δ1h +1,68% · Δ24h −4,2% · vol 5,3 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "De volta ao meio do canal de 42,5 a 44 mil, depois de segurar a marca de 42,5 mil · Smart money: funding +0,0046% e L/S 3,1",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Próxima parada: 43,6 mil",
+          "body": "Suporte 43,0 mil (−0,7%) · Resistência 43,6 mil (+0,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-20h32",
       "date": "2026-12-05",
       "time": "20h32",
