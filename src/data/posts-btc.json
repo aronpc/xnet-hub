@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-13h32",
+      "date": "2026-12-06",
+      "time": "13h32",
+      "hook": "São 10,3% de alta na janela de 24 horas e o medo nem se mexeu: o termômetro de humor do mercado segue em 8 de 100, medo extremo, a mesma leitura do começo do dia. O preço marca 46,8 mil, o viés voltou ao neutro e a arrancada do meio-dia já esfriou.",
+      "caption": "Termômetro de humor em 8 de 100, medo extremo · Preço a 46,8 mil, viés neutro\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-13h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-13h32",
+      "slides": [
+        {
+          "title": "Alta de 10% com o medo intacto",
+          "body": "Termômetro de humor em 8 de 100, medo extremo · Preço a 46,8 mil, viés neutro"
+        },
+        {
+          "title": "US$ 46,8 mil",
+          "body": "Δ1h -0,3% · Δ24h +10,3% · vol 52,7 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A arrancada do meio-dia não vingou e a leitura voltou ao neutro · Três em cada quatro contratos de varejo apostam na alta (L/S 2,81), com funding levemente negativo",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "47,3 mil segue sem ser atravessada",
+          "body": "Preço a +1,1% da marca · Embaixo, 46,4 mil a -0,8%, e depois 45,8 mil a -2,1%",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-12h34",
       "date": "2026-12-06",
       "time": "12h34",
