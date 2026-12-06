@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-07h31",
+      "date": "2026-12-06",
+      "time": "07h31",
+      "hook": "O repique engatou: +1,83% em uma hora colocaram o bitcoin, pela primeira vez hoje, no terço de cima do intervalo de 24 horas. Faltam 0,9% para a máxima do dia, 45,2 mil. E o termômetro de medo segue em 8 de 100.",
+      "caption": "Aceleração matinal levou o preço ao terço superior do intervalo 24h (40,8 a 45,2 mil).\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-07h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-07h31",
+      "slides": [
+        {
+          "title": "Encostou na máxima do dia",
+          "body": "Aceleração matinal levou o preço ao terço superior do intervalo 24h (40,8 a 45,2 mil)."
+        },
+        {
+          "title": "US$ 44,8 mil",
+          "body": "Δ1h +1,83% · Δ24h +2,65% · vol 3,4 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Ganhou o terço superior do intervalo do dia e encosta na máxima de 45,2 mil · Smart money: funding +0,003%, L/S 2,92 (74,5% das contas no lado comprado)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "45,2 mil, a 0,9%",
+          "body": "É ela que separa o repique de 46 mil · Embaixo, 44 mil (−1,8%) é a referência que segura, com 43,6 mil logo atrás",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-03h35",
       "date": "2026-12-06",
       "time": "03h35",
