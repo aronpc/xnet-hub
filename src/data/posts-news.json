@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-06",
+      "date": "2026-12-06",
+      "hook": "Skills e MCP em 6 de dezembro",
+      "caption": "As skills de vídeo dominam a janela: UGC realista com Muse e curta animado inteiro em Blender headless. O híbrido skill+CLI se consolida, Kent Beck vira skill e a figura padrão Nature sai de um script R. Sete histórias.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-06",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-06",
+      "slides": [
+        {
+          "title": "Skills e MCP em 6 de dezembro",
+          "body": "As skills de vídeo dominam a janela: UGC realista com Muse e curta animado inteiro em Blender headless. O híbrido skill+CLI se consolida, Kent Beck vira skill e a figura padrão Nature sai de um script R. Sete histórias."
+        },
+        {
+          "title": "muse-ugc-skills: do roteiro ao corte final",
+          "body": "Coleção de Agent Skills que conduz o criador do script ao final cut de vídeos UGC realistas feitos com Muse.",
+          "source": "github.com/Frio99/muse-ugc-skills"
+        },
+        {
+          "title": "ohmyrust: skill com CLI de verdade",
+          "body": "Toolkit que combina Agent Skill com um CLI de build caching em Rust, zero dependências, para iteração rápida e Clippy estrito.",
+          "source": "github.com/agnogad/ohmyrust"
+        },
+        {
+          "title": "Curta inteiro em Blender headless",
+          "body": "Skills para o Claude Code que produzem curtas animados com path tracing e trilha sonora, tudo via Python num Blender que nunca abre janela.",
+          "source": "github.com/manfye/blender-film-making"
+        },
+        {
+          "title": "agent-history-mcp: memória entre agentes",
+          "body": "Servidor MCP local e unificado para buscar e transferir contexto entre sessões de diferentes agentes de código, de Claude Code a Codex.",
+          "source": "github.com/luo0629/agent-history-mcp"
+        },
+        {
+          "title": "xagent: subagentes em outros modelos",
+          "body": "CLI e servidor MCP para delegar subtarefas entre modelos diferentes a partir do Claude Code, Codex, Antigravity e OpenCode.",
+          "source": "github.com/atbe/xagent"
+        },
+        {
+          "title": "Tidy First?, de Kent Beck, como skill",
+          "body": "A skill aplica o método do livro ao trabalho de engenharia diário: limpeza estrutural antes da mudança, na ordem que o Beck prega.",
+          "source": "github.com/zarathon/tidy-first-skill"
+        },
+        {
+          "title": "data2fig: figura padrão Nature via R",
+          "body": "A skill converte seus dados em um único script R gerador de figura no padrão da Nature, e se recusa a fazer atalhos.",
+          "source": "github.com/suyuhan070406-ops/data2fig"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skills viraram app universal: cortam vídeo, formalizam prova, geram figura de journal e já miram gerentes de produto e professoras na Coreia. O que se repete nos melhores repositórios é skill junto de um binário, método clássico destilado e gosto editorial codificado. Volume, hoje, é o que menos importa."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-06",
       "date": "2026-12-06",
       "hook": "Projetos em 6 de dezembro",
