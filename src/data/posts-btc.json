@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-00h33",
+      "date": "2026-12-06",
+      "time": "00h33",
+      "hook": "Ontem foi dia de queda. A noite devolveu o que caiu e, na virada da meia-noite, o preço passou dos 44 mil na quarta tentativa, agora com fechamento acima da marca. Zero a zero nas 24 horas.",
+      "caption": "Depois de três recuos na mesma marca, a vela da meia-noite fechou acima dela pela primeira vez.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-00h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-00h33",
+      "slides": [
+        {
+          "title": "Os 44 mil cederam na quarta tentativa",
+          "body": "Depois de três recuos na mesma marca, a vela da meia-noite fechou acima dela pela primeira vez."
+        },
+        {
+          "title": "US$ 44,4 mil",
+          "body": "Δ1h +1,92% · Δ24h −0,1% · vol 4,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Passagem vem com dinheiro novo: contratos em aberto subindo (+0,9%) junto com o preço · Smart money: funding +0,0061% e L/S 3,0",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Nova faixa: segurar os 44 mil",
+          "body": "Marca superada: 44,0 mil (−0,8%) · topo da meia-noite: 44,6 mil (+0,4%) · máxima de 24h: 45,4 mil (+2,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-21h32",
       "date": "2026-12-05",
       "time": "21h32",
