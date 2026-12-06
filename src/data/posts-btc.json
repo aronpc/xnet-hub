@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-12h34",
+      "date": "2026-12-06",
+      "time": "12h34",
+      "hook": "A pausa do meio-dia durou uma hora. Às 11h34 o viés tinha esfriado para lateral e o preço estava em 46,4 mil. Agora ele subiu de novo, 1,1% na última hora, chegou a 46,9 mil e está a 0,9% da máxima das últimas 24 horas, 47,3 mil. Falta pouco para voltar ao ponto onde a manhã parou.",
+      "caption": "O viés voltou à alta e o preço está a 0,9% do topo das últimas 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-12h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-12h34",
+      "slides": [
+        {
+          "title": "A menos de 1% do teto de 24 horas",
+          "body": "O viés voltou à alta e o preço está a 0,9% do topo das últimas 24 horas."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h +1,1% · Δ24h +9,0% · vol 52,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A parada do meio-dia já foi · 74% dos contratos de varejo no lado da compra (L/S 2,84), com funding neutro",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "47,3 mil, a +0,9%",
+          "body": "Acima da máxima de 24h, a leitura do intraday aponta 48,5 mil · Embaixo, o mercado defende 45,8 mil (−2,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-11h34",
       "date": "2026-12-06",
       "time": "11h34",
