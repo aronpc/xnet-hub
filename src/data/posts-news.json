@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-06",
+      "date": "2026-12-06",
+      "hook": "Projetos em 6 de dezembro",
+      "caption": "O Qwen que escreveu a própria engine de inferência, papers formalizados em Lean pela DeepMind e a onda local-first ganhando corpo: segundo cérebro pessoal, anti-slop e gateway de modelos na barra do VS Code. Sete histórias.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-06",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-06",
+      "slides": [
+        {
+          "title": "Projetos em 6 de dezembro",
+          "body": "O Qwen que escreveu a própria engine de inferência, papers formalizados em Lean pela DeepMind e a onda local-first ganhando corpo: segundo cérebro pessoal, anti-slop e gateway de modelos na barra do VS Code. Sete histórias."
+        },
+        {
+          "title": "Qwen escreveu a própria engine de inferência",
+          "body": "O projeto Qe documenta o Qwen3.8-Flash-Next escrevendo do zero uma engine de inferência que roda 2 vezes mais rápido que o llama.cpp.",
+          "source": "github.com/haschka/qe"
+        },
+        {
+          "title": "Papers de matemática em Lean 4",
+          "body": "O Google DeepMind publicou uma coleção de formalizações de papers de matemática e ciência da computação em Lean 4, com as provas checadas por IA.",
+          "source": "github.com/google-deepmind/formal-papers"
+        },
+        {
+          "title": "anti-slop: um markdown contra a UI genérica",
+          "body": "Repositório com um único arquivo markdown que instrui agentes de IA a parar de produzir design genérico, medido contra 519 dos melhores sites da web.",
+          "source": "github.com/sahilypatel/anti-slop"
+        },
+        {
+          "title": "AnywhereAI: 28 agentes na sua máquina",
+          "body": "Workspace pessoal self-hosted que coordena Claude Code, Codex e mais de 28 agentes de código, locais ou via SSH, com visualização ao vivo do que cada um está fazendo.",
+          "source": "github.com/Fanzy27/AnywhereAI"
+        },
+        {
+          "title": "mica: segundo cérebro que roda em casa",
+          "body": "Base de conhecimento pessoal self-hosted com dedupe de RSS, leitura assistida de papers e sedimentação do que você aprende, com criação em um clique. Veio da comunidade chinesa.",
+          "source": "github.com/SourceAstra/mica"
+        },
+        {
+          "title": "9RouterX chega ao VS Code",
+          "body": "Extensão com model picker, status bar e link de dashboard para o gateway 9RouterX, a camada de roteamento de modelos que agora tem client nativo de IDE.",
+          "source": "github.com/yanstd888/9routerx-vscode"
+        },
+        {
+          "title": "Claude pilotando um drone de 100 dólares",
+          "body": "Um post de blog documenta o Claude pilotando um drone de 100 dólares a partir de instruções em linguagem natural.",
+          "source": {
+            "label": "oleksgorpynich.com — 5 dez",
+            "url": "https://oleksgorpynich.com/blog/claude-drone"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O agente virou infraestrutura e consumidor de infraestrutura: reescreve o próprio runtime, coordena dezenas de colegas na máquina local e pilota hardware barato. E o ciclo de correção open-weight ficou tão rápido que o bug de idioma do Qwen4 foi patchado pela comunidade em menos de 24 horas."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-06",
       "date": "2026-12-06",
       "hook": "IA em 6 de dezembro",
