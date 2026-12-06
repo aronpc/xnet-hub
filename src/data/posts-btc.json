@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-17h32",
+      "date": "2026-12-06",
+      "time": "17h32",
+      "hook": "O nível de 46,4 mil rejeitou o preço duas vezes hoje, uma delas no começo da tarde, e devolveu o BTC para 46,0. Na terceira tentativa cedeu: o preço opera a 46,6 mil, na máxima de 24 horas, com alta de 7,8% no período.",
+      "caption": "Preço a 46,6 mil, máxima de 24 horas · alta de 7,8% no dia\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-17h32",
+      "slides": [
+        {
+          "title": "Na terceira tentativa, passou",
+          "body": "Preço a 46,6 mil, máxima de 24 horas · alta de 7,8% no dia"
+        },
+        {
+          "title": "US$ 46,6 mil",
+          "body": "Δ1h +1,3% · Δ24h +7,8% · vol 47,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A recuperação do nível devolveu a leitura de alta: preço na máxima de 24 horas · quem apostou na queda paga para ficar (funding −0,0026%), com 74% das contas na compra (L/S 2,81)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "47,3 mil, a +1,4%",
+          "body": "É a máxima de 24 horas e o próximo marco acima · Abaixo, 46,0 mil a −1,4% é a linha de defesa da recuperação",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-15h34",
       "date": "2026-12-06",
       "time": "15h34",
