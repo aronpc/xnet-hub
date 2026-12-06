@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-02h33",
+      "date": "2026-12-06",
+      "time": "02h33",
+      "hook": "Depois de fechar acima dos 44 mil na virada, o preço já voltou para o lado de baixo. As máximas das últimas três horas encolheram uma a uma e o volume da última hora foi o menor das últimas seis. Clima de cautela, sem força compradora.",
+      "caption": "Preço de volta abaixo de 44 mil, com máximas cada vez mais baixas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-02h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-02h33",
+      "slides": [
+        {
+          "title": "A recuperação durou duas horas",
+          "body": "Preço de volta abaixo de 44 mil, com máximas cada vez mais baixas."
+        },
+        {
+          "title": "US$ 43.990",
+          "body": "Δ1h −0,78% · Δ24h −2,2% · vol 4,3 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Máximas em queda pela terceira hora e preço do lado de baixo de 44 mil · Smart money: funding +0,0080% e L/S 2,91",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "43,7 mil sob pressão",
+          "body": "Embaixo, 43,7 mil (−0,6%) em teste nesta hora · acima, a zona de 44,0 a 44,1 mil (+0,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-01h33",
       "date": "2026-12-06",
       "time": "01h33",
