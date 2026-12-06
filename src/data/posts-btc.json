@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-11h34",
+      "date": "2026-12-06",
+      "time": "11h34",
+      "hook": "Pela primeira vez no dia o viés trocou de lado: era alta, agora é lateral. O preço chegou a 47,3 mil pela manhã, não segurou e devolveu parte do caminho; agora marca 46,4 mil. Os +9,7% da janela de 24 horas seguem lá, mas o gás acabou: queda de 0,8% na última hora. O mercado entrou em modo de espera, entre 46 e 47,5 mil.",
+      "caption": "Primeira mudança de viés do dia: de alta para lateral, com parte do ganho da manhã devolvida.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-11h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-11h34",
+      "slides": [
+        {
+          "title": "A manhã de alta parou em 47,3 mil",
+          "body": "Primeira mudança de viés do dia: de alta para lateral, com parte do ganho da manhã devolvida."
+        },
+        {
+          "title": "US$ 46,4 mil",
+          "body": "Δ1h -0,75% · Δ24h +9,70% · vol 2,47 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Recuperação esfriou após tocar 47,3 mil, sem desfazer a estrutura do dia · Contratos abertos caem (113,1k → 112,1k BTC), lado comprado lotado (L/S 2,76) · Funding +0,0003%",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Entre 46 e 47,5 mil",
+          "body": "Borda de baixo a -0,8%, borda de cima a +2,4% · Máx/Mín 24h: 47,3 / 42,0 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-10h32",
       "date": "2026-12-06",
       "time": "10h32",
