@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-08h33",
+      "date": "2026-12-06",
+      "time": "08h33",
+      "hook": "O dia já rende +9% e o preço passa a segunda hora seguida encostado no topo. O mais curioso é a origem da força: compra à vista, com os contratos de derivativos parados. Quem já estava comprado, por sinal, diminuiu. Preço agora: 45,1 mil.",
+      "caption": "Segunda hora colado no topo do intervalo de 24h. E a alta, desta vez, saiu de compra direta, não de derivativos.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-08h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-08h33",
+      "slides": [
+        {
+          "title": "Um dia de +9% puxado à vista",
+          "body": "Segunda hora colado no topo do intervalo de 24h. E a alta, desta vez, saiu de compra direta, não de derivativos."
+        },
+        {
+          "title": "US$ 45,1 mil",
+          "body": "Δ1h +0,71% · Δ24h +8,98% · vol 3,2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Força veio de compra à vista, posição alavancada nem cresceu · Smart money: funding +0,0004%, L/S 2,73 (73,2% comprado, esfriando)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "45,5 mil, a +0,8%",
+          "body": "É o topo das últimas 24 horas · Embaixo, 44,0 mil (−2,5%) segue como a referência que segura o movimento",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-07h31",
       "date": "2026-12-06",
       "time": "07h31",
