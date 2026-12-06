@@ -2,6 +2,84 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-06",
+      "date": "2026-12-06",
+      "hook": "IA em 6 de dezembro",
+      "caption": "A crise cripto×IA virou regime: declaração conjunta dos dois maiores labs, bitcoin em mínima de 2 anos e o Chrome com prazo público. No corporativo, a Nvidia sem relatório trimestral e a OpenAI em plateau. Oito histórias.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-06",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-06",
+      "slides": [
+        {
+          "title": "IA em 6 de dezembro",
+          "body": "A crise cripto×IA virou regime: declaração conjunta dos dois maiores labs, bitcoin em mínima de 2 anos e o Chrome com prazo público. No corporativo, a Nvidia sem relatório trimestral e a OpenAI em plateau. Oito histórias."
+        },
+        {
+          "title": "Anthropic e OpenAI assinam declaração conjunta",
+          "body": "Os dois labs confirmam que pesquisadores encontraram fraquezas na matemática que protege a internet, testando modelos não lançados. As fraquezas sempre existiram, não afetam os padrões pós-quânticos do NIST e não são ameaça imediata. Tudo foi reportado ao governo dos EUA, que citou o caso no anúncio de 2 de dezembro. Os labs negam relação com os papers de lattice da Anthropic.",
+          "source": {
+            "label": "Anthropic — 5 dez",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          }
+        },
+        {
+          "title": "Bitcoin em mínima de 2 anos, Coinbase em code red",
+          "body": "O bitcoin caiu abaixo de 45 mil dólares com medo de a IA quebrar a criptografia. A Glassnode chamou a quinta de um dos maiores dias de realização de lucro e prejuízo. Nove devs do Bitcoin Core se comprometeram a redigir BIPs de criptografia pós-quântica até o fim de janeiro, e um memo interno do CEO da Coinbase declara code red para priorizar a migração.",
+          "source": {
+            "label": "CNBC — 4 dez",
+            "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+          }
+        },
+        {
+          "title": "Chrome corta a ECDSA P-256 em março de 2027",
+          "body": "O Chrome deixará de confiar em chaves de autoridade certificadora com ECDSA P-256 a partir de 15 de março de 2027, citando urgência pós-quântica. Reportagem mostra que o Google trocou às pressas a chave de assinatura do próprio Chrome 11 dias antes do anúncio da NSA sobre IA em cripto.",
+          "source": {
+            "label": "Google — 4 dez",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+          }
+        },
+        {
+          "title": "Sem 10-Q, com 138 'não me lembro'",
+          "body": "A Nvidia admitiu que não consegue entregar o 10-Q no prazo, citando fraquezas materiais no controle interno enquanto o conselho investiga o CEO, e pediu extensão à SEC. No depoimento fechado, Jensen Huang disse 138 vezes 'I do not recall' e 122 vezes 'I don't know'. A clearance Q-level dele foi rescindida e há novo depoimento marcado para 10 de dezembro no Intelligence Committee.",
+          "source": {
+            "label": "CNBC — 4 dez",
+            "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+          }
+        },
+        {
+          "title": "Estanca em 50 bilhões e troca o north star",
+          "body": "A OpenAI fechou novembro com 50 bilhões de dólares de receita anualizada, praticamente igual a dois meses antes e cerca de 20% abaixo do pico. Um memo interno manda o time mirar time-discounted revenue antes do IPO. O negócio de anúncios anualizou 3 bilhões de run rate depois da Cyber Monday.",
+          "source": {
+            "label": "WSJ — 4 dez",
+            "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+          }
+        },
+        {
+          "title": "Le Chat morreu, viva o Vibe",
+          "body": "A Mistral renomeou o Le Chat para Vibe e o reposicionou como agente de código para codebases gordos: tarefas de longo horizonte rodando sobre o Mistral Large 4, com apps para macOS e Windows, e iOS e Android no caminho.",
+          "source": "mistral.ai/products/vibe"
+        },
+        {
+          "title": "Perplexity contra curva de loss",
+          "body": "Depois de a OpenAI publicar a perplexity dos seus modelos, a Anthropic respondeu divulgando a própria curva de loss de pretraining e um post sobre como mede o pacing de capacidades da fronteira. O cofundador Sam McCandlish afirma que o compute de treino do Claude é superestimado, e que a maioria dos modelos de 2026 usou menos que o esperado.",
+          "source": {
+            "label": "Anthropic Research — 4 dez",
+            "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+          }
+        },
+        {
+          "title": "'Not living up to its ideals'",
+          "body": "Um post no LessWrong criticando o desvio da Anthropic dos próprios ideais de segurança fez 320 pontos e 219 comentários. No mesmo dia, threads no Reddit questionavam nepotismo e a recusa do Claude em falar sobre a esposa de Dario Amodei.",
+          "source": {
+            "label": "LessWrong — 5 dez",
+            "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A crise cripto×IA ganhou calendário: BIPs do Bitcoin até janeiro, Chrome sem ECDSA P-256 em março de 2027 e code red na Coinbase. E a semana corporativa fechou com a maior empresa de IA sem relatório trimestral, a OpenAI em plateau e a Anthropic entrando no Nasdaq-100 em 21 de dezembro."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-05",
       "date": "2026-12-05",
       "hook": "Skills e MCP em 5 de dezembro",
