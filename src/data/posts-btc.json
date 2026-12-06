@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-03h35",
+      "date": "2026-12-06",
+      "time": "03h35",
+      "hook": "A hora apontava uma visita aos 43,7 mil e ela nem começou: o ponto mais baixo parou 77 dólares acima, e a faixa inteira coube em menos de 300 dólares. Lá em cima, 44,1 mil rejeitou duas vezes seguidas, com só 6 dólares entre os dois topos. O volume encolhe de hora em hora. Resta pouco espaço entre os dois lados.",
+      "caption": "Faixa da hora encolheu a ~290 dólares, com volume menor pela terceira hora seguida.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-03h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-03h35",
+      "slides": [
+        {
+          "title": "Cada vez menos espaço",
+          "body": "Faixa da hora encolheu a ~290 dólares, com volume menor pela terceira hora seguida."
+        },
+        {
+          "title": "US$ 43,9 mil",
+          "body": "Δ1h −0,15% · Δ24h −1,9% · vol 4,2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Piso de 43,7 mil ficou de fora da hora e o teto de 44,1 mil repetiu quase no mesmo ponto · Smart money: funding +0,0078% e L/S 2,87",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "43,7 a 44,1 mil",
+          "body": "Embaixo, 43,7 mil (−0,4%) sem visita nesta hora · em cima, 44,1 mil (+0,4%) nos dois últimos topos",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-02h33",
       "date": "2026-12-06",
       "time": "02h33",
