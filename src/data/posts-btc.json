@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-19h35",
+      "date": "2026-12-06",
+      "time": "19h35",
+      "hook": "A visita a 47 mil durou pouco. O preço virou, caiu 1,4% na última hora e parou em 46,1 mil, encostado na parte de baixo da faixa em que o mercado está preso desde a manhã. Seguem 7% de alta no dia, mas o pico já ficou para trás.",
+      "caption": "Rejeição no topo trouxe o BTC de volta à borda de 46 mil · −1,4% na última hora\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-19h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-19h35",
+      "slides": [
+        {
+          "title": "47 mil disse não",
+          "body": "Rejeição no topo trouxe o BTC de volta à borda de 46 mil · −1,4% na última hora"
+        },
+        {
+          "title": "US$ 46,1 mil",
+          "body": "Δ1h −1,4% · Δ24h +7,0% · vol US$ 2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preso entre 46 e 47 mil o dia inteiro, agora na beirada de baixo · 73% das contas seguem na compra (L/S 2,73), com funding neutro em +0,0005%",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "A borda de 46 mil em teste",
+          "body": "Piso da faixa a −0,2% do preço · teto de 47 mil a +2,0%",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-17h32",
       "date": "2026-12-06",
       "time": "17h32",
