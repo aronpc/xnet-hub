@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-05h36",
+      "date": "2026-12-07",
+      "time": "05h36",
+      "hook": "O recuo das 4h não durou. O Bitcoin voltou ao ponto mais alto do dia e desta vez ficou: 48,5 mil, com 10,3% somados desde a meia-noite.",
+      "caption": "Máxima do dia pela terceira vez em duas horas · leitura 05h36\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-05h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-05h36",
+      "slides": [
+        {
+          "title": "Desta vez, ficou no ponto mais alto",
+          "body": "Máxima do dia pela terceira vez em duas horas · leitura 05h36"
+        },
+        {
+          "title": "US$ 48,5 mil",
+          "body": "Δ1h +0,73% · Δ24h +10,3% · vol US$ 2,33 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço no limite superior do intervalo de 24h, em máxima nova · funding -0,0098% e L/S 1,97",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O dia se define em 48,6 mil",
+          "body": "De 47,9 mil (-1,2%) a 48,6 mil (+0,2%) · fechar acima abre 49 mil; ceder 48 mil devolve 47,8",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-04h33",
       "date": "2026-12-07",
       "time": "04h33",
