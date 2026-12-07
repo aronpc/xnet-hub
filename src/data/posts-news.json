@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-07",
+      "date": "2026-12-07",
+      "hook": "Projetos em 7 de dezembro",
+      "caption": "Dia de harnesses e contra-escala: a Meta abriu o lab para medir se agentes automatizam a própria pesquisa de IA, um transformer de menos de 1 milhão de parâmetros joga xadrez sem busca e a Qwen agenticizou a transcrição de voz. Sete projetos.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-07",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-07",
+      "slides": [
+        {
+          "title": "Projetos em 7 de dezembro",
+          "body": "Dia de harnesses e contra-escala: a Meta abriu o lab para medir se agentes automatizam a própria pesquisa de IA, um transformer de menos de 1 milhão de parâmetros joga xadrez sem busca e a Qwen agenticizou a transcrição de voz. Sete projetos."
+        },
+        {
+          "title": "Meta solta lab para automatizar a pesquisa de IA",
+          "body": "A Facebook Research abriu o Mini-Frontier-Lab, infraestrutura para testar se agentes automatizam a pesquisa de IA em si: propor experimento, treinar e avaliar, incluindo treinar language models do zero, sem humano no loop.",
+          "source": "github.com/facebookresearch/Mini-Frontier-Lab"
+        },
+        {
+          "title": "Xadrez em 0,94M de parâmetros, sem busca",
+          "body": "O pawn é um transformer minúsculo, de 0,94 milhão de parâmetros, que joga xadrez sem árvore de busca nenhuma e acerta 74,6% no puzzle benchmark da DeepMind. 133 estrelas no GitHub em cerca de um dia.",
+          "source": "github.com/d3xvn/pawn"
+        },
+        {
+          "title": "Qwen: agente de fala que busca antes de transcrever",
+          "body": "A org Qwen publicou o Search-ASR, que treina agentes de reconhecimento de fala a executar buscas para resolver entidades (nomes, marcas, contexto) e reduzir erros de transcrição.",
+          "source": "github.com/QwenAudio/Search-ASR"
+        },
+        {
+          "title": "GeoMeshy: modelos 3D escritos como código",
+          "body": "Projeto open-source em que agentes escrevem modelos 3D game-ready como código, sem image-to-3D, sem Blender e sem GPU.",
+          "source": "github.com/LucasLuchetta/GeoMeshy"
+        },
+        {
+          "title": "Elyro: empresa fake com 5 meses de história",
+          "body": "Show HN de uma empresa fictícia completa, com 5 meses de histórico gerado (e-mails, tickets, repositórios, decisões), feita para servir de ambiente de teste determinístico para agentes corporativos.",
+          "source": "elyro.ai"
+        },
+        {
+          "title": "D20 Bench: LLM como mestre de RPG 5E",
+          "body": "Benchmark que avalia LLMs como Game Masters de D&D 5E com correção por código: regras aplicadas corretamente e estado do jogo consistente. 33 pontos no HN.",
+          "source": "d20bench.com"
+        },
+        {
+          "title": "Site inteiro a partir de uma frase",
+          "body": "Agente open-source chinês que gera um site funcional completo (portfólio, apresentação, formulários, pedidos) de uma única frase, sem código, template ou ajuste manual. 38 estrelas no primeiro dia.",
+          "source": "github.com/wuh44515-byte/one-click-site-agent"
+        },
+        {
+          "title": "Ambientes e contra-escala",
+          "body": "A fronteira começou a medir a automação de si mesma, e os evals ganham ambientes determinísticos com história pré-fabricada. No outro extremo, modelos minúsculos de domínio estreito provam que treino denso vale mais que escala, e as ferramentas de voz viram agentes com buscas."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-07",
       "date": "2026-12-07",
       "hook": "IA em 7 de dezembro",
