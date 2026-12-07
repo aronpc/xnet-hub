@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-16h35",
+      "date": "2026-12-07",
+      "time": "16h35",
+      "hook": "O empurrão da tarde durou pouco. Depois de uma hora acima de 47,6 mil, o preço esbarrou de novo no teto de 48 mil e voltou a 47,5 mil. Na queda, o total de contratos em aberto encolheu: quem tinha posição fechou, em vez de abrir nova.",
+      "caption": "A faixa do dia, de 47,3 a 48,3 mil, continua no lugar, e o balanço de baixo segurou a queda.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-16h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-16h35",
+      "slides": [
+        {
+          "title": "O teto segue de pé",
+          "body": "A faixa do dia, de 47,3 a 48,3 mil, continua no lugar, e o balanço de baixo segurou a queda."
+        },
+        {
+          "title": "US$ 47,5 mil",
+          "body": "Δ1h -1,2% · Δ24h +1,6% · vol US$ 2,29 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Tentativas no teto 48,1-48,3 mil não passaram e o balanço de 47,3 mil segue firme · Financiamento -0,005%, quase zero, e contratos em aberto cedendo a 113,2 mil BTC; 68% das contas na alta (L/S 2,11)",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "Desempate entre 47,3 e 48,3 mil",
+          "body": "Recuperar 47,6 mil devolve o preço ao teto; uma hora fechada acima de 48,3 mil mira o topo de 24h, 48,8 mil (+2,7%) · Perder 47,3 mil com volume leva a 46,5 mil (-2,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-15h35",
       "date": "2026-12-07",
       "time": "15h35",
