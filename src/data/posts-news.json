@@ -2,6 +2,78 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-07",
+      "date": "2026-12-07",
+      "hook": "IA em 7 de dezembro",
+      "caption": "A semana da matemática de ponta: a OpenAI alega ter refutado uma conjectura aberta de topologia, e a Anthropic chegou lá junto, no mesmo problema. O estado entra em campo com clearances e hotlines, e a China mostra treino de fronteira com chip doméstico. Oito histórias.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-07",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-07",
+      "slides": [
+        {
+          "title": "IA em 7 de dezembro",
+          "body": "A semana da matemática de ponta: a OpenAI alega ter refutado uma conjectura aberta de topologia, e a Anthropic chegou lá junto, no mesmo problema. O estado entra em campo com clearances e hotlines, e a China mostra treino de fronteira com chip doméstico. Oito histórias."
+        },
+        {
+          "title": "Dois labs no mesmo problema duro",
+          "body": "A OpenAI afirma que seu modelo refutou a smooth 4D Poincaré conjecture, problema em aberto de topologia. Segundo a Nature, o pesquisador da Anthropic Levent Alpöge obteve resultado similar de forma independente. É o segundo marco de IA resolvendo matemática de ponta em uma semana.",
+          "source": {
+            "label": "Nature — 6 dez",
+            "url": "https://www.nature.com/articles/d41586-026-03994-0"
+          }
+        },
+        {
+          "title": "NSA pesa clearances e first-look",
+          "body": "Depois de pedir a Google, OpenAI e Anthropic que pausassem a pesquisa em criptografia, a NSA avalia restrições de credencial de segurança e direito de primeira vista sobre achados de IA. Os três labs teriam dito à agência que plausivelmente quebrariam a criptografia atual com compute suficiente, e releases de modelos chegaram a ser segurados por causa disso.",
+          "source": {
+            "label": "Reuters — 6 dez",
+            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          }
+        },
+        {
+          "title": "Apple estuda App Store de agentes",
+          "body": "A Bloomberg reporta que a Apple discute criar uma loja de agentes de IA como parte da reinvenção do iOS para a era de agentes, além de explorar substituto para o TechWoven. O dispositivo da OpenAI seria construído sobre premissas parecidas.",
+          "source": {
+            "label": "Bloomberg — 6 dez",
+            "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+          }
+        },
+        {
+          "title": "Amazon abre venda do próprio silicon",
+          "body": "No Re:Invent, a Amazon abriu venda externa dos chips da Annapurna: Trainium4, Trn3SR e Graviton5, segundo o deep dive da SemiAnalysis. A empresa deixa de usar os chips só internamente e passa a vendê-los.",
+          "source": {
+            "label": "SemiAnalysis",
+            "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna"
+          }
+        },
+        {
+          "title": "Governo cobra do Google pelos médicos de IA",
+          "body": "O governo brasileiro notificou o Google por vídeos do YouTube com médicos falsos de IA vendendo tratamentos. O caso fez 202 pontos no Hacker News.",
+          "source": {
+            "label": "Latin American Post — 5 dez",
+            "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+          }
+        },
+        {
+          "title": "LLM UI smells: guia de anti-patterns",
+          "body": "Um gist técnico lista os 'cheiros' típicos de UI de produtos construídos sobre LLMs, como loading states que mentem, chat onde não deveria ter chat e streaming mal empregado, com receita de como evitar cada um. Foi a história de IA mais votada do HN em 48 horas, com 828 pontos.",
+          "source": "gist.github.com/birep"
+        },
+        {
+          "title": "A bitter lesson da memória de agentes",
+          "body": "Ensaio da Hatchery aplica a lição de Sutton à memória de agentes: esquemas manuais de curadoria e recuperação perdem para memória bruta e barata conforme os modelos melhoram. 585 pontos no HN.",
+          "source": "hatchery.build"
+        },
+        {
+          "title": "Gemini: system instructions no meio da conversa",
+          "body": "O Google adicionou à API do Gemini a capacidade de injetar e atualizar system instructions durante a conversa, mudando o comportamento do modelo sem reiniciar o contexto. 92 pontos no HN.",
+          "source": "blog.google"
+        },
+        {
+          "title": "O controle da fronteira",
+          "body": "A validação matemática por IA virou corrida entre labs, e o estado responde com clearances, first-look e hotlines de crise. O preço de inferência entra em guerra com um terceiro fornecedor de chips, e o ecossistema amadurece boas práticas de UX pós-LLM. A fronteira deixa de ser só técnica."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-06",
       "date": "2026-12-06",
       "hook": "Skills e MCP em 6 de dezembro",
