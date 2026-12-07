@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-14h32",
+      "date": "2026-12-07",
+      "time": "14h32",
+      "hook": "Duas idas a 48 mil, duas voltas. Agora foi o piso: 47,3 mil, que vinha subindo desde o meio-dia, caiu na última vela, e o Bitcoin volta a 47,2 mil. Quem está posicionado contra a alta segue pagando pra ficar: o financiamento fechou a hora no negativo.",
+      "caption": "A perda do mínimo da hora devolve o preço ao meio-baixo da faixa do dia; medo extremo no terceiro dia e financiamento negativo colocam freio na queda.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-14h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-14h32",
+      "slides": [
+        {
+          "title": "Escapou por baixo",
+          "body": "A perda do mínimo da hora devolve o preço ao meio-baixo da faixa do dia; medo extremo no terceiro dia e financiamento negativo colocam freio na queda."
+        },
+        {
+          "title": "US$ 47,2 mil",
+          "body": "Δ1h -0,6% · Δ24h +2,5% · vol US$ 2,29 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Mínimo da hora perdido e teto duplo em 48,1 mil · Financiamento -0,005% e razão de 2,15: 68% das posições abertas estão na alta",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "A hora de fechar acima de 47,6 mil",
+          "body": "Fechamento de 1h acima encara o teto duplo de 48,1 mil (+1,9%) · Perda de 46,5 mil abre caminho a 46,0 mil (-2,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-13h39",
       "date": "2026-12-07",
       "time": "13h39",
