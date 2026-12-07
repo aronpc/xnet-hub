@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-13h39",
+      "date": "2026-12-07",
+      "time": "13h39",
+      "hook": "Duas vezes o preço tentou 48 mil nesta hora, e duas vezes foi devolvido. O Bitcoin segue a 47,5 mil. O desequilíbrio é o detalhe do dia: sete em cada dez contas com posição aberta estão do lado da alta, a maior concentração da jornada até aqui.",
+      "caption": "Segunda recusa na região de 48 mil devolve o preço a 47,5 mil e trava a sequência de alta da manhã.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-13h39",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-13h39",
+      "slides": [
+        {
+          "title": "48 mil disse não, duas vezes",
+          "body": "Segunda recusa na região de 48 mil devolve o preço a 47,5 mil e trava a sequência de alta da manhã."
+        },
+        {
+          "title": "US$ 47,5 mil",
+          "body": "Δ1h +0,5% · Δ24h +2,2% · vol US$ 2,26 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Recusa dupla em 48,1 mil e fundo da hora subindo em 47,3 mil · Financiamento -0,006% e razão comprado/vendido em 2,36: 70% das contas na alta",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "A hora do 48,1 mil",
+          "body": "Uma hora fechada acima põe 48,8 mil na mesa (+1,3%) · Um recuo abaixo de 47,3 mil procura 46,5 mil (-2,1%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-12h36",
       "date": "2026-12-07",
       "time": "12h36",
