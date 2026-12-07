@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-02h37",
+      "date": "2026-12-07",
+      "time": "02h37",
+      "hook": "Faltam 0,6% para as 48 mil, e apostar contra o Bitcoin ficou duas vezes mais caro na última hora. O dia acumula 8,6% de alta.",
+      "caption": "Preço já percorreu 94% do range do dia · leitura 02h37\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-02h37",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-02h37",
+      "slides": [
+        {
+          "title": "Reta final até 48 mil",
+          "body": "Preço já percorreu 94% do range do dia · leitura 02h37"
+        },
+        {
+          "title": "US$ 47,7 mil",
+          "body": "Δ1h +0,79% · Δ24h +8,6% · vol US$ 2,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Capital novo entra enquanto o preço sobe · funding -0,0089% e L/S 2,44",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O teste das 48 mil",
+          "body": "De 47,2 mil (-1,1%) a 48,0 mil (+0,6%) · acima, 48,5; recusa, 46,8",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-01h34",
       "date": "2026-12-07",
       "time": "01h34",
