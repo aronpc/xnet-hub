@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-01h34",
+      "date": "2026-12-07",
+      "time": "01h34",
+      "hook": "O Bitcoin passou dos 47 mil na madrugada e agora encosta na linha mais alta das últimas 24 horas. O dia acumula 7,1%, com quase 1% só na última hora.",
+      "caption": "96% do range do dia já percorrido · leitura 01h34\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-01h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-01h34",
+      "slides": [
+        {
+          "title": "Na porta dos 47,5 mil",
+          "body": "96% do range do dia já percorrido · leitura 01h34"
+        },
+        {
+          "title": "US$ 47,4 mil",
+          "body": "Δ1h +0,98% · Δ24h +7,1% · vol US$ 2,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço no alto do range com capital novo entrando · funding -0,0040% e L/S 2,49"
+        },
+        {
+          "title": "A última linha do dia",
+          "body": "Chão em 46,4 mil (-2,0%) · topo em 47,5 mil (+0,3%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-00h36",
       "date": "2026-12-07",
       "time": "00h36",
