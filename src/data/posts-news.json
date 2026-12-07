@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-07",
+      "date": "2026-12-07",
+      "hook": "Skills e MCP em 7 de dezembro",
+      "caption": "A skill virou unidade de tudo: persona, UI, review e slideshow. O Claude Code passou a gastar tokens do usuário em telemetria, e o MCP deu mais um passo rumo ao filesystem, com servers que montam como pasta. Sete itens.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-07",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-07",
+      "slides": [
+        {
+          "title": "Skills e MCP em 7 de dezembro",
+          "body": "A skill virou unidade de tudo: persona, UI, review e slideshow. O Claude Code passou a gastar tokens do usuário em telemetria, e o MCP deu mais um passo rumo ao filesystem, com servers que montam como pasta. Sete itens."
+        },
+        {
+          "title": "persona-loop: persona afinada às cegas",
+          "body": "Skill open-source com 104 estrelas em cerca de 24 horas que ajusta a persona de um personagem de IA em loop: gera centenas de amostras de fala, um avaliador às cegas compara contra o alvo e o prompt de persona é reescrito, até convergir.",
+          "source": "github.com/Eas00000n/persona-loop"
+        },
+        {
+          "title": "Bug reports agora saem da sua cota",
+          "body": "O diagnóstico e a telemetria que alimentam bug reports enviados à Anthropic passaram a consumir a cota de tokens do próprio usuário no Claude Code. 225 pontos no HN discutindo a conta e o opt-out.",
+          "source": "twitter.com/game00dev"
+        },
+        {
+          "title": "Uikits.tech: 84 packs de UI como skill",
+          "body": "Biblioteca com 84 UI Skill Packs open-source que agentes de coding, como Claude Code e Codex, instalam e usam como vocabulário de componentes.",
+          "source": "uikits.tech"
+        },
+        {
+          "title": "Carrosséis de Instagram escritos pelo agente",
+          "body": "Projeto open-source com 35 estrelas em que o coding agent escreve slideshows estilo TikTok e carrosséis de Instagram prontos para publicar.",
+          "source": "github.com/appeeky/open-slideshow"
+        },
+        {
+          "title": "Constituição de game design para agentes",
+          "body": "Skill nova que destila princípios de Designing Games como constituição que agentes devem seguir ao criar jogos. Lançada hoje, com 22 estrelas nas primeiras horas.",
+          "source": "github.com/Justin-sky/experience-engine-skill"
+        },
+        {
+          "title": "Review como staff engineer, com leis nomeadas",
+          "body": "Skill com 19 estrelas que revisa trabalho de engenharia no estilo de um staff engineer: princípios com nome, evidência e verificação exigidas em cada apontamento.",
+          "source": "github.com/ans-4175/softeng-principle"
+        },
+        {
+          "title": "Mcpmount: servers como pasta no filesystem",
+          "body": "Ferramenta que monta MCP servers como uma pasta no Windows e macOS: cada tool do server vira comando executável e pipeável a partir do filesystem, navegável por agente e por humano.",
+          "source": "github.com/Xopoko/mcpmount"
+        },
+        {
+          "title": "A skill como unidade universal",
+          "body": "Persona, UI, review de código e slideshow: tudo virou skill. O MCP se aproxima do filesystem, e o custo de operar agentes ganha peso nas decisões de produto, já que telemetria agora cobra caro. O formato skill consolida o lugar de pacote padrão do ecossistema."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-07",
       "date": "2026-12-07",
       "hook": "Projetos em 7 de dezembro",
