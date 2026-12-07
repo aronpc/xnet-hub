@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-15h35",
+      "date": "2026-12-07",
+      "time": "15h35",
+      "hook": "Terceira ida à região de 48 mil no dia, e desta vez com companhia: o Bitcoin subiu 1,9% na última hora, passou dos 47,6 mil, e o volume de contratos abertos cresceu junto com o preço, marca de dinheiro novo entrando, não só de correção de apostas.",
+      "caption": "O degrau subiu: a marca de 47,6 mil ficou para trás e o teste agora é no teto duplo de 48,1 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-15h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-15h35",
+      "slides": [
+        {
+          "title": "Terceira visita, dinheiro novo",
+          "body": "O degrau subiu: a marca de 47,6 mil ficou para trás e o teste agora é no teto duplo de 48,1 mil."
+        },
+        {
+          "title": "US$ 48,1 mil",
+          "body": "Δ1h +1,9% · Δ24h +3,0% · vol US$ 2,29 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Rompeu 47,6 mil e encostou no teto duplo de 48,1 mil · Financiamento -0,003%, contratos abertos subindo a 113,8 mil BTC: dinheiro novo, não só cobertura",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "Fechar acima de 48,3 mil",
+          "body": "Fechamento de 1h acima encara 48,5 mil e o topo de 24h, 48,8 mil (+1,4%) · Recusa no teto devolve ao balanço de 47,3 mil (-1,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-14h32",
       "date": "2026-12-07",
       "time": "14h32",
