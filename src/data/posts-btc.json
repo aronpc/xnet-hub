@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-23h33",
+      "date": "2026-12-06",
+      "time": "23h33",
+      "hook": "O dia fecha no ponto mais alto: BTC a 47 mil, com o maior avanço por hora do dia e a menos de 1% do teto de 47,4 mil. O termômetro de sentimento segue cravado em medo extremo.",
+      "caption": "Maior avanço de 1h do dia · leitura 23h33\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-23h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-23h33",
+      "slides": [
+        {
+          "title": "O dia fecha no alto",
+          "body": "Maior avanço de 1h do dia · leitura 23h33"
+        },
+        {
+          "title": "US$ 47,0 mil",
+          "body": "Δ1h +1,65% · Δ24h +6,5% · vol US$ 2,0 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Última hora foi a mais forte do dia, esbarrando na máxima de 24h · funding −0,0016%, L/S 2,54 e F&G 6",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Próximo teto: 47,4 mil",
+          "body": "Chão em 46,6 mil, a −0,9% · teto em 47,4 mil, a +0,8%",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-20h31",
       "date": "2026-12-06",
       "time": "20h31",
