@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-12h36",
+      "date": "2026-12-07",
+      "time": "12h36",
+      "hook": "Uma hora resolveu a manhã: alta de 2% e o Bitcoin está de volta aos 47,3 mil. Quem apostava contra o movimento foi empurrado para fora nessa subida, e dinheiro novo entrou junto, com o volume de posições abertas acompanhando o preço.",
+      "caption": "Alta de 2% em sessão de 60 minutos devolve o patamar perdido no meio-dia; o degrau seguinte fica em 47,6 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-12h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-12h36",
+      "slides": [
+        {
+          "title": "A hora mais forte do dia",
+          "body": "Alta de 2% em sessão de 60 minutos devolve o patamar perdido no meio-dia; o degrau seguinte fica em 47,6 mil."
+        },
+        {
+          "title": "US$ 47,3 mil",
+          "body": "Δ1h +2,0% · Δ24h +1,2% · vol US$ 2,21 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço acima do meio da faixa do dia, de 45,5 a 48,8 mil · Financiamento em -0,002% com posições abertas subindo junto: entrada nova de verdade, não só saída de aposta errada",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "Próxima parada: 47,6 mil",
+          "body": "Fechar a hora acima abre a área de 48,0 a 48,2 mil (+1,6%) · Recuar devolve o patamar de 46,5 mil (-1,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-11h34",
       "date": "2026-12-07",
       "time": "11h34",
