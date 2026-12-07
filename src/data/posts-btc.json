@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-06-20h31",
+      "date": "2026-12-06",
+      "time": "20h31",
+      "hook": "O teste na zona de baixo aconteceu: o preço caiu abaixo de 46 mil, tocou 45,5 mil e achou comprador na hora. O BTC voltou a 46,4 mil, de novo no meio da faixa de 46 a 47 mil, com 7,6% de alta no dia.",
+      "caption": "A queda abaixo de 46 mil parou em 45,5 mil e o preço virou · Δ1h +0,7%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-06-20h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-06-20h31",
+      "slides": [
+        {
+          "title": "Mergulho comprado",
+          "body": "A queda abaixo de 46 mil parou em 45,5 mil e o preço virou · Δ1h +0,7%"
+        },
+        {
+          "title": "US$ 46,4 mil",
+          "body": "Δ1h +0,7% · Δ24h +7,6% · vol US$ 2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Mais uma ida e volta entre 46 e 47 mil, agora pelo meio · funding +0,0020% e L/S 2,73 (73% das contas na compra)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "46,7 mil é a próxima porta",
+          "body": "Zona de baixo em 46 mil, a −0,9% · topo em 46,7 mil, a +0,6%",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-19h35",
       "date": "2026-12-06",
       "time": "19h35",
