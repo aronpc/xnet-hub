@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-11h34",
+      "date": "2026-12-07",
+      "time": "11h34",
+      "hook": "A linha de 46,5 mil aguentou a manhã e cedeu perto do meio-dia. É a terceira hora seguida de recuo, com o Bitcoin trocando de mãos em 46,3 mil. A parcela que apostava na alta segue pagando a conta: 65% das contas com posição aberta estão nessa direção, pagando juros por isso.",
+      "caption": "Terceira queda seguida na contagem horária; o patamar que freou a manhã agora marca o limite de cima.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-11h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-11h34",
+      "slides": [
+        {
+          "title": "O 46,5 mil virou teto",
+          "body": "Terceira queda seguida na contagem horária; o patamar que freou a manhã agora marca o limite de cima."
+        },
+        {
+          "title": "US$ 46,3 mil",
+          "body": "Δ1h -0,8% · Δ24h -0,2% · vol US$ 2,15 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço no quarto de baixo da faixa do dia, de 45,5 a 48,8 mil · Financiamento em -0,003% com 65% das contas na alta: queda que derruba quem estava comprado, sem entrada nova de peso",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "46,5 mil decide a próxima hora",
+          "body": "Seguir abaixo aponta o piso do dia, 45,5 mil (-1,8%) · Fechar a hora acima, com força, e a região seguinte é 47,2 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-10h32",
       "date": "2026-12-07",
       "time": "10h32",
