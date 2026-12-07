@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-09h33",
+      "date": "2026-12-07",
+      "time": "09h33",
+      "hook": "A faixa de 47,5 mil não segurou a manhã. O preço caiu para 47,2 mil e o índice de sentimento marcou 6, praticamente o chão da escala: pânico que, no histórico, costuma aparecer mais perto do fim das quedas do que do começo.",
+      "caption": "Queda de 1,3% na última hora apagou a linha de 47,5 mil do mapa do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-09h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-09h33",
+      "slides": [
+        {
+          "title": "Sentimento no chão da escala",
+          "body": "Queda de 1,3% na última hora apagou a linha de 47,5 mil do mapa do dia."
+        },
+        {
+          "title": "US$ 47,2 mil",
+          "body": "Δ1h -1,3% · Δ24h +2,4% · vol US$ 2,15 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A linha de 47,5 mil caiu com força na última hora · Das contas alavancadas, 65% apostam na alta com financiamento negativo (-0,008%): a parcela comprada demais vira pressão extra na queda",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "A linha de 47,0 mil é a próxima referência",
+          "body": "Piso seguinte: 46,5 mil (-1,4%) · Voltar acima de 47,8 mil (+1,3%) esfria o pânico da manhã",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-07h35",
       "date": "2026-12-07",
       "time": "07h35",
