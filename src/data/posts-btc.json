@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-19h32",
+      "date": "2026-12-07",
+      "time": "19h32",
+      "hook": "Depois da recusa da tarde, o preço voltou a subir e desta vez passou por cima da linha descendente dos 47,8 mil, com máxima em 47,9 mil. Faltou reforço: quem já estava posicionado seguiu saindo e entrada nova não apareceu. A faixa apertou de vez contra o teto.",
+      "caption": "Mínimas da hora subindo e teto intocado: a faixa de 47,3 a 48,3 mil está perto de escolher lado.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-19h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-19h32",
+      "slides": [
+        {
+          "title": "Compressão encostada em 47,9 mil",
+          "body": "Mínimas da hora subindo e teto intocado: a faixa de 47,3 a 48,3 mil está perto de escolher lado."
+        },
+        {
+          "title": "US$ 47,8 mil",
+          "body": "Δ1h +0,5% · Δ24h +3,1% · vol US$ 2,24 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Linha descendente de 47,8 mil furada e mínimas subindo de 47,3 a 47,6 mil · Financiamento +0,003%, neutro; interesse em aberto cedendo a 112,1 mil BTC, com 68% das contas na alta (razão 2,12)",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "Uma hora acima de 48 mil",
+          "body": "Fechamento de 1h acima de 48,0 mil (+0,3%) testa o teto duplo de 48,3 mil (+0,9%) · Perder 47,3 mil (-1,1%) com volume aponta 46,5 mil (-2,8%)",
+          "source": "https://www.binance.com"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-16h35",
       "date": "2026-12-07",
       "time": "16h35",
