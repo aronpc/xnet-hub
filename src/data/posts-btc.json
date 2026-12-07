@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-10h32",
+      "date": "2026-12-07",
+      "time": "10h32",
+      "hook": "A manhã derrubou o Bitcoin até a casa dos 46,5 mil, e ali a queda perdeu fôlego. Quem aposta contra paga para segurar a posição, custo que pesa quando o movimento não acelera. No acumulado do dia, a soma segue positiva: +1,5%.",
+      "caption": "A pressão vendedora afrouxou na região dos 46,5 mil, e o quadro voltou ao neutro.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-10h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-10h32",
+      "slides": [
+        {
+          "title": "Queda sem fôlego nos 46,5 mil",
+          "body": "A pressão vendedora afrouxou na região dos 46,5 mil, e o quadro voltou ao neutro."
+        },
+        {
+          "title": "US$ 46,7 mil",
+          "body": "Δ1h -1,0% · Δ24h +1,5% · vol US$ 2,14 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no terço de baixo da faixa do dia, de 45,5 a 48,8 mil · 63% das contas alavancadas seguem na alta, e as apostas contra pagam 0,004% a cada 8 horas",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "Tudo passa por 46,5 mil",
+          "body": "Abaixo dessa referência, a seguinte é 45,5 mil (-2,6%) · Acima, 47,2 mil (+1,1%) é a região deixada para trás na queda",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, atualizada ao vivo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-09h33",
       "date": "2026-12-07",
       "time": "09h33",
