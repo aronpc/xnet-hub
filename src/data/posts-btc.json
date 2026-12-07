@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-04h33",
+      "date": "2026-12-07",
+      "time": "04h33",
+      "hook": "Pouco depois das 4h, o Bitcoin passou da máxima de 24h e não ficou: chegou a 48,4 mil e voltou para 48,1 mil, onde segue parado. O dia ainda acumula 9,9%.",
+      "caption": "Máxima de 24h testada e devolvida · leitura 04h33\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-04h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-04h33",
+      "slides": [
+        {
+          "title": "A visita rápida ao topo",
+          "body": "Máxima de 24h testada e devolvida · leitura 04h33"
+        },
+        {
+          "title": "US$ 48,1 mil",
+          "body": "Δ1h 0,0% · Δ24h +9,9% · vol US$ 2,25 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A alta do dia pausa no topo, sem capital novo (OI estável) · funding -0,0108% e L/S 2,34",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Hora da definição",
+          "body": "Da base de 47,8 mil (-0,7%) ao topo de 48,5 mil (+0,7%) · abaixo de 47,2 mil, o impulso do dia perde a força",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-03h35",
       "date": "2026-12-07",
       "time": "03h35",
