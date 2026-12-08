@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-16h31",
+      "date": "2026-12-08",
+      "time": "16h31",
+      "hook": "Segunda tentativa, mesmo resultado: o bitcoin voltou a tocar 47,8 mil e voltou de lá. O preço recua a 47,5 mil dólares e a leitura das 16h31 é de mercado sem direção, com o total de posições abertas encolhendo mais um pouco. A faixa entre 47,0 e 47,8 mil segue sendo o centro da decisão nas próximas horas.",
+      "caption": "Bitcoin a 47,5 mil dólares, praticamente parado na hora e no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-16h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-16h31",
+      "slides": [
+        {
+          "title": "A porta dos 47,8 mil segue trancada",
+          "body": "Bitcoin a 47,5 mil dólares, praticamente parado na hora e no dia."
+        },
+        {
+          "title": "US$ 47,5 mil",
+          "body": "Δ1h +0,3% · Δ24h -0,3% · vol US$ 1,31 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Duas recusas em 47,8 mil e posições abertas em queda (110,6k para 110,0k BTC) · Financiamento +0,002%, com 70% das contas do lado da alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Entre 47,0 e 47,8 mil",
+          "body": "Acima de 47,8 mil (+0,6%), espaço até 48,2 mil (+1,4%), a máxima do dia · abaixo de 47,0 mil (-1,1%), a leitura aponta 46,5 mil (-2,2%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-15h32",
       "date": "2026-12-08",
       "time": "15h32",
