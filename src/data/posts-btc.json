@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-04h39",
+      "date": "2026-12-08",
+      "time": "04h39",
+      "hook": "Três tentativas de passar dos 47,7 mil dólares nesta madrugada, três recusas. Os topos foram ficando cada vez mais baixos e o bitcoin voltou a sentar na faixa dos 47,5 mil, que agora carrega a decisão do movimento.",
+      "caption": "Bitcoin a 47,5 mil dólares, 0,2% abaixo na última hora.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-04h39",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-04h39",
+      "slides": [
+        {
+          "title": "Três recusas no 47,7 mil",
+          "body": "Bitcoin a 47,5 mil dólares, 0,2% abaixo na última hora."
+        },
+        {
+          "title": "US$ 47,5 mil",
+          "body": "Δ1h -0,2% · Δ24h -2,2% · vol US$ 1,86 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Topos mais baixos a cada tentativa (47.752 → 47.700 → 47.691) e ninguém pagando para segurar direção · Smart money: financiamento +0,0027% (quase zero), L/S 2,10, 68% das contas posicionadas na alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A faixa de 47,5 mil decide",
+          "body": "Uma hora fechada acima de 47,75 mil (+0,5%), com volume, abre caminho aos 48,1 mil (+1,2%) · Se a faixa não segurar, o intervalo volta a ser 47,0 a 47,5 mil, e os 47,0 mil (-1,1%) são o próximo teste",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-03h34",
       "date": "2026-12-08",
       "time": "03h34",
