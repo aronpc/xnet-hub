@@ -2,6 +2,84 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-08",
+      "date": "2026-12-08",
+      "hook": "IA em 8 de dezembro",
+      "caption": "O dia em que o mercado começou a cobrar o preço da festa: ações de IA derrubaram Wall Street e a projeção de gastos dos neoclouds caiu 40%. Enquanto isso, Nvidia, Microsoft e OpenAI se unem para fazer agentes de empresas diferentes conversarem entre si.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-08",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-08",
+      "slides": [
+        {
+          "title": "IA em 8 de dezembro",
+          "body": "O dia em que o mercado começou a cobrar o preço da festa: ações de IA derrubaram Wall Street e a projeção de gastos dos neoclouds caiu 40%. Enquanto isso, Nvidia, Microsoft e OpenAI se unem para fazer agentes de empresas diferentes conversarem entre si."
+        },
+        {
+          "title": "As big techs apostam na malha",
+          "body": "Nvidia, Microsoft, OpenAI e Notion criam o consórcio Interoperable Context, para agentes de IA de empresas diferentes compartilharem contexto e dados. O grupo estende os padrões de agentes que já existem em vez de criar um do zero.",
+          "source": {
+            "label": "The Verge — 8 dez",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          }
+        },
+        {
+          "title": "Wall Street cobra o ciclo de IA",
+          "body": "Ações de IA puxaram a bolsa para baixo nesta segunda, com Tesla desabando 10%. O motivo é o medo de superestimativa: capex demais em data centers para um retorno que ainda não apareceu.",
+          "source": {
+            "label": "AP News — 8 dez",
+            "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+          }
+        },
+        {
+          "title": "Corte de 40% no spending dos neoclouds",
+          "body": "Analistas ouvidos pela Bloomberg reduziram em 40% o outlook de gastos dos neoclouds. Alugar GPU esbarrou em custo e ociosidade, e a conta chega em Nvidia e hyperscalers.",
+          "source": {
+            "label": "Bloomberg — 7 dez",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
+          }
+        },
+        {
+          "title": "O mapa do financiamento circular",
+          "body": "Site interativo mapeia os investimentos cruzados entre Nvidia, OpenAI, Anthropic, Oracle e neoclouds: o emaranhado completo, com dados. Fez 50 pontos no Hacker News.",
+          "source": "ai-circular-economy.com"
+        },
+        {
+          "title": "Agentes como vetor de ataque",
+          "body": "SOC Radar documenta campanha em que agentes de IA comprometeram processadores de pagamento: 737.793 cartões expostos. O caso que as áreas de risco esperavam desde a onda de agentes always-on.",
+          "source": {
+            "label": "SOC Radar — 8 dez",
+            "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/"
+          }
+        },
+        {
+          "title": "A cultura de writing da Amazon",
+          "body": "O Pragmatic Engineer levanta: os documentos de 6 páginas da Amazon vêm sendo substituídos por rascunhos de IA, e o ritual que estruturava decisões se dilui. 30 pontos no HN.",
+          "source": {
+            "label": "Pragmatic Engineer — 7 dez",
+            "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/"
+          }
+        },
+        {
+          "title": "Bitcoin para de cair",
+          "body": "O BTC se estabilizou acima da mínima de quase 3 anos, segundo a Reuters. O pânico aberto pelos papers de criptografia com IA dá lugar à digestão; os BIPs de janeiro são o próximo marco.",
+          "source": {
+            "label": "Reuters — 7 dez",
+            "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/"
+          }
+        },
+        {
+          "title": "Depois da economia do teorema",
+          "body": "Em ensaio no Substack, David Bessis argumenta que, com IA resolvendo teoremas, o valor da matemática humana migra para intuição e gosto. Foi a maior tração do cluster matemático no HN, 64 pontos. O FT editorializa no mesmo tom: a comunidade precisa sair dos estágios de luto.",
+          "source": {
+            "label": "David Bessis — Substack",
+            "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy"
+          }
+        },
+        {
+          "title": "A conta e a malha",
+          "body": "O mercado passou a precificar o risco do ciclo de IA: Tesla -10%, neoclouds cortados em 40%, mapa do financiamento circular em rota. A resposta da indústria foi na direção oposta: em vez de um agente vencedor, um consórcio para conectá-los. E a crise cripto×IA entra em digestão com data marcada, BIPs em janeiro."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-07",
       "date": "2026-12-07",
       "hook": "Skills e MCP em 7 de dezembro",
