@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-14h32",
+      "date": "2026-12-08",
+      "time": "14h32",
+      "hook": "O dia era de queda até a mínima de 46,2 mil reagir. O bitcoin saltou para 46,8 mil dólares e, nas últimas horas, cada vela subiu mais que a anterior. Quem apostava contra o preço parou de pagar por isso: o financiamento das posições virou positivo pela primeira vez no dia. E quem comprou o movimento não esperou confirmação, sete em cada dez contas já estão do lado comprado.",
+      "caption": "Bitcoin a 46,8 mil dólares, com alta de 1,0% na última hora e recuo de 1,3% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-14h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-14h32",
+      "slides": [
+        {
+          "title": "O dia tentou virar",
+          "body": "Bitcoin a 46,8 mil dólares, com alta de 1,0% na última hora e recuo de 1,3% no dia."
+        },
+        {
+          "title": "US$ 46,8 mil",
+          "body": "Δ1h +1,0% · Δ24h -1,3% · vol US$ 1,34 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Saltou da mínima e voltou acima dos 46,5 mil, mas segue no terço de baixo do intervalo do dia, preso abaixo dos 47,0 mil · Financiamento positivo (+0,0009%) e 70,5% das contas compradas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Os 47,0 mil decidem a tarde",
+          "body": "Acima deles, caminho até 47,7 mil (+1,8%) · rejeitados, o preço devolve 46,5 mil (-0,7%) e 46,2 mil (-1,4%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-13h30",
       "date": "2026-12-08",
       "time": "13h30",
