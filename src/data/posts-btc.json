@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-06h35",
+      "date": "2026-12-08",
+      "time": "06h35",
+      "hook": "Três vezes a madrugada tentou passar dos 47,7 mil e voltou. Na quarta, passou: o bitcoin fechou a hora acima do nível e já negocia a 47,9 mil, na quinta alta seguida.",
+      "caption": "Bitcoin a 47,9 mil dólares, alta de 1,1% na última hora.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-06h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-06h35",
+      "slides": [
+        {
+          "title": "Passou dos 47,7 mil",
+          "body": "Bitcoin a 47,9 mil dólares, alta de 1,1% na última hora."
+        },
+        {
+          "title": "US$ 47,9 mil",
+          "body": "Δ1h +1,1% · Δ24h +0,6% · vol US$ 1,72 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Sequência de cinco velas de subida com interesse aberto formando junto · Smart money: financiamento +0,0031%, L/S 1,99, 67% das contas na alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O teto de 48,3 mil no radar",
+          "body": "Máx local 48,0 mil (+0,2%) · Topo 24h 48,27 mil (+0,7%) · Se o movimento perder força, a zona de 47,5 mil (-0,9%) reaparece",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-04h39",
       "date": "2026-12-08",
       "time": "04h39",
