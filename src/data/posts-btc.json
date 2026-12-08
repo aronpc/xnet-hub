@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-01h32",
+      "date": "2026-12-08",
+      "time": "01h32",
+      "hook": "O teste à mínima do dia veio e não passou: 46,5 mil segurou, o preço voltou à faixa de 47,0 a 47,6 mil e a hora fecha em alta de 0,5%. Primeiro repique depois de um dia de queda.",
+      "caption": "Bitcoin a 47,2 mil dólares, de volta à faixa de 47,0 a 47,6 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-01h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-01h32",
+      "slides": [
+        {
+          "title": "A mínima do dia passou no teste",
+          "body": "Bitcoin a 47,2 mil dólares, de volta à faixa de 47,0 a 47,6 mil."
+        },
+        {
+          "title": "US$ 47,2 mil",
+          "body": "Δ1h +0,5% · Δ24h -1,3% · vol US$ 2,14 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Faixa de 47,0 a 47,6 mil de volta e mercado sem dono · Smart money: financiamento +0,0026%, L/S 2,16 e 68% das contas na alta, sem descongestionar no tombo",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A faixa tem dois lados",
+          "body": "Fechar acima de 47,5 mil (+0,6%) com volume abre caminho ao topo de 24h em 48,8 mil (+3,4%) · Perder 47,0 mil (-0,4%) outra vez aponta ao reteste de 46,55 mil (-1,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-00h35",
       "date": "2026-12-08",
       "time": "00h35",
