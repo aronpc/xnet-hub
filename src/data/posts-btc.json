@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-15h32",
+      "date": "2026-12-08",
+      "time": "15h32",
+      "hook": "Ficou a tarde inteira abaixo dos 47 mil, e passou: o bitcoin cruzou a linha, tocou 47,8 mil e negocia a 47,4 mil dólares. A subida tem um detalhe, no entanto: o total de posições abertas caiu enquanto o preço subia. O empurrão veio de quem apostava contra pagando para sair, não de dinheiro novo entrando. Com o mercado ainda em medo extremo, as próximas horas vão mostrar se o movimento ganha compradores de verdade.",
+      "caption": "Bitcoin a 47,4 mil dólares, subindo 1,2% na última hora e praticamente estável no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-15h32",
+      "slides": [
+        {
+          "title": "Livre dos 47 mil",
+          "body": "Bitcoin a 47,4 mil dólares, subindo 1,2% na última hora e praticamente estável no dia."
+        },
+        {
+          "title": "US$ 47,4 mil",
+          "body": "Δ1h +1,2% · Δ24h -0,5% · vol US$ 1,33 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Três velas de alta seguidas, com fundos cada vez mais altos acima dos 47,0 mil · Financiamento +0,0015% e 71,1% das contas compradas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A hora da prova dos 47,8 mil",
+          "body": "Acima deles, caminho a 48,2 mil (+1,6%) · de volta abaixo dos 47,0 mil (-0,8%), devolve 46,5 mil (-1,9%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-14h32",
       "date": "2026-12-08",
       "time": "14h32",
