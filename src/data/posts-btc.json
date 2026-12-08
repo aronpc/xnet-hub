@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-03h34",
+      "date": "2026-12-08",
+      "time": "03h34",
+      "hook": "Quatro horas seguidas de alta devolveram o bitcoin aos 47,6 mil. A área de 47,5 mil, que fazia vezes de teto na véspera, agora é referência por baixo. Só falta o volume para virar convicção.",
+      "caption": "Bitcoin a 47,6 mil dólares, subindo 0,8% na última hora.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-03h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-03h34",
+      "slides": [
+        {
+          "title": "47,5 mil trocou de lado",
+          "body": "Bitcoin a 47,6 mil dólares, subindo 0,8% na última hora."
+        },
+        {
+          "title": "US$ 47,6 mil",
+          "body": "Δ1h +0,8% · Δ24h -0,5% · vol US$ 1,93 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA (cautelosa)",
+          "body": "Área de 47,5 mil reconquistada sem dinheiro novo, open interest parada em 111,2k BTC · Smart money: financiamento +0,0024%, L/S 2,13 e 68% das contas na alta",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Falta o volume confirmar",
+          "body": "Acima de 47,75 mil (+0,2%) com volume, o caminho aponta a 48,1 mil (+1,0%) e ao topo de 24h em 48,8 mil (+2,4%) · Rejeição devolve à área de 47,0 a 47,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-01h32",
       "date": "2026-12-08",
       "time": "01h32",
