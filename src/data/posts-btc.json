@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-22h32",
+      "date": "2026-12-07",
+      "time": "22h32",
+      "hook": "A marca de 47 mil ficou para trás, como a leitura anterior tinha apontado. Bitcoin a 46,9 mil, com a variação de 24h agora negativa. O detalhe: 67% das contas seguem do lado da alta enquanto o preço desce, num movimento de quem encerra posição.",
+      "caption": "Depois de um dia inteiro em cima da linha, o preço terminou o turno abaixo dela, em 46,9 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-22h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-22h32",
+      "slides": [
+        {
+          "title": "A noite levou os 47 mil",
+          "body": "Depois de um dia inteiro em cima da linha, o preço terminou o turno abaixo dela, em 46,9 mil."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h -0,5% · Δ24h -0,7% · vol US$ 2,24 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Mínimas da hora recuando de 47,4 para 46,7 mil · Smart money: financiamento +0,001%, L/S 2,07 e 67% das contas na alta, com interesse em aberto caindo 744 BTC na hora: posição encerrada em vez de aposta nova",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Recuperar 47,3 mil muda o clima",
+          "body": "Marca de recuperação em 47,3 mil (+0,8%), com seguimento em 47,6 mil (+1,4%) · Abaixo, as referências da noite são 46,5 mil (-0,9%) e o piso de 24h em 46,0 mil (-2,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-21h32",
       "date": "2026-12-07",
       "time": "21h32",
