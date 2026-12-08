@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-10h33",
+      "date": "2026-12-08",
+      "time": "10h33",
+      "hook": "Ficou a manhã inteira sentado nos 47,5 mil e agora cedeu: o bitcoin caiu abaixo da faixa com contratos novos entrando na queda, em vez de apenas saída de compradores. O volume, porém, veio mais fraco que o da manhã, e quebra sem volume costuma durar pouco.",
+      "caption": "Bitcoin a 47,3 mil dólares, queda de 0,9% na última hora.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-10h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-10h33",
+      "slides": [
+        {
+          "title": "A faixa de 47,5 mil cedeu",
+          "body": "Bitcoin a 47,3 mil dólares, queda de 0,9% na última hora."
+        },
+        {
+          "title": "US$ 47,3 mil",
+          "body": "Δ1h -0,9% · Δ24h +1,8% · vol US$ 1,47 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Interesse aberto subindo com preço caindo: posição nova no lado vendedor, e o financiamento virou negativo (-0,0017%) · L/S 1,92, com 66% das contas ainda posicionadas na alta · F&G em 7, medo extremo",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Os 47,0 mil decidem a sequência",
+          "body": "Balanço 47,0 mil (-0,8%) e piso 24h 46,07 mil (-2,7%) · Recapturar o pivô de 47,5 a 47,6 mil (+0,4%) devolve o intervalo de antes",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-07h34",
       "date": "2026-12-08",
       "time": "07h34",
