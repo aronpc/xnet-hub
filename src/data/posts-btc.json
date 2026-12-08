@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-12h30",
+      "date": "2026-12-08",
+      "time": "12h30",
+      "hook": "Numa hora o bitcoin desfez a recuperação da manhã: caiu 1,6%, passou por 47,3 mil e por 47,0 mil sem encontrar freio e parou na mínima do dia, o mesmo ponto mais baixo da madrugada. O detalhe é quem está empurrando o preço pra lá: contratos novos no lado da queda, pagando o triplo do custo de ontem pra sustentar a pressão.",
+      "caption": "Bitcoin a 46,8 mil dólares, queda de 1,6% na última hora.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-12h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-12h30",
+      "slides": [
+        {
+          "title": "A mínima do dia em teste",
+          "body": "Bitcoin a 46,8 mil dólares, queda de 1,6% na última hora."
+        },
+        {
+          "title": "US$ 46,8 mil",
+          "body": "Δ1h -1,6% · Δ24h -1,4% · vol US$ 1,35 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O intervalo das últimas 24h saiu do lugar pela primeira vez no dia · Financiamento a -0,0049%, o mais caro da semana pra quem aposta contra · 67,6% das contas seguem compradas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O fundo da madrugada aguenta?",
+          "body": "Mínima de 24h em 46,5 mil (-0,6%) · abaixo, região de 46,0 mil (-1,7%) · devolver a queda começa em 47,0 mil (+0,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-11h32",
       "date": "2026-12-08",
       "time": "11h32",
