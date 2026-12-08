@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-21h32",
+      "date": "2026-12-07",
+      "time": "21h32",
+      "hook": "A linha de 47,3 mil segurou o dia inteiro e cedeu no quarto teste. Bitcoin a 47,1 mil, e a força da queda vem de dentro: 68% das contas ainda apostavam na alta quando o preço virou.",
+      "caption": "Depois de oscilar na casa dos 48 mil à tarde, o dia virou: o ganho de 24h encolheu para +1,2%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-21h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-21h32",
+      "slides": [
+        {
+          "title": "A queda veio de dentro",
+          "body": "Depois de oscilar na casa dos 48 mil à tarde, o dia virou: o ganho de 24h encolheu para +1,2%."
+        },
+        {
+          "title": "US$ 47,1 mil",
+          "body": "Δ1h -1,6% · Δ24h +1,2% · vol US$ 2,24 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Mínimas da hora caindo de 47,6 para 47,1 mil · Smart money: funding -0,001% e L/S 2,13, com 68% das contas na compra e interesse aberto saindo (793 BTC na hora)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A pressão alivia em 47,6 mil",
+          "body": "Suporte 47,0 mil (-0,4%) · Resistência 47,6 mil (+0,9%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualizado de hora em hora",
+          "body": "Leitura técnica do movimento, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-19h32",
       "date": "2026-12-07",
       "time": "19h32",
