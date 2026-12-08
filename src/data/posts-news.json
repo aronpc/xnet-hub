@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-08",
+      "date": "2026-12-08",
+      "hook": "Projetos em 8 de dezembro",
+      "caption": "O dia traz a primitiva que faltava para o ciclo de vida de agentes: fork e rollback de trajetória como se fosse código. No resto, fork pró-IA com benchmark público, segurança de agente virando produto consumer e um desktop Unix inteiro rodando numa página estática.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-08",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-08",
+      "slides": [
+        {
+          "title": "Projetos em 8 de dezembro",
+          "body": "O dia traz a primitiva que faltava para o ciclo de vida de agentes: fork e rollback de trajetória como se fosse código. No resto, fork pró-IA com benchmark público, segurança de agente virando produto consumer e um desktop Unix inteiro rodando numa página estática."
+        },
+        {
+          "title": "Ooz: agentes como containers",
+          "body": "Show HN de hoje: Ooz executa agentes em isolamento estilo Docker e permite fork do estado do agente como um commit, com rollback e branch de trajetórias inteiras.",
+          "source": "github.com/jb41/ooz"
+        },
+        {
+          "title": "Fork do LightGBM 27× mais rápido",
+          "body": "Contribuições geradas por IA foram barradas no LightGBM. O time forkou o projeto, aplicou as otimizações e publicou benchmark: 27× mais rápido.",
+          "source": "mechafauna.ai/blog/falcata-1.3.0"
+        },
+        {
+          "title": "Firewall de agentes no seu dispositivo",
+          "body": "Alesia, firewall local que inspeciona o que agentes, dados e shadow AI fazem no dispositivo, liderou o Product Hunt de ontem.",
+          "source": "producthunt.com/leaderboard/daily/2026/12/7"
+        },
+        {
+          "title": "dolly: palco 3D local com render 4K",
+          "body": "Estúdio de cena 3D com UI local e pipeline determinístico de render em 4K, feito para ser dirigido por agentes. 60 estrelas em dias.",
+          "source": "github.com/0xBreadguy/dolly"
+        },
+        {
+          "title": "Anti-alucinação dentro do browser",
+          "body": "FactOne, extensão gratuita que verifica claims de respostas de IA contra fontes enquanto o texto ainda está sendo gerado.",
+          "source": "microsoftedge.microsoft.com/addons"
+        },
+        {
+          "title": "Site pelo Claude Code, editável pela cliente",
+          "body": "heyweb.ai: a dev gera o site com Claude Code e a cliente final edita o conteúdo num layer amigável, sem tocar em código.",
+          "source": "heyweb.ai"
+        },
+        {
+          "title": "Um desktop Unix inteiro numa página estática",
+          "body": "kuber.studio roda Claude Code, Codex e Git dentro do browser, num desktop Unix-like que cabe inteiro num site estático.",
+          "source": "kuber.studio"
+        },
+        {
+          "title": "Agentes ganham gramática de software",
+          "body": "O dia consolida o agente como objeto de engenharia: fork, rollback e isolamento de trajetória como se fosse código, a mesma gramática de worktree e checkpoint que desenvolvedores já usam. No entorno, segurança vira categoria consumer e o artefato do agente vira produto editável."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-08",
       "date": "2026-12-08",
       "hook": "IA em 8 de dezembro",
