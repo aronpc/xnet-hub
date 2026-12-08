@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-13h30",
+      "date": "2026-12-08",
+      "time": "13h30",
+      "hook": "O bitcoin renovou o ponto mais baixo do dia, agora em 46,2 mil dólares, mas chegou lá devagar: cada hora caiu menos que a anterior. E quem sustentava a queda está recolhendo parte da aposta, com o custo de manter posições contra o preço caindo à metade em uma hora.",
+      "caption": "Bitcoin a 46,4 mil dólares, recuo de 0,9% na última hora e 1,9% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-13h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-13h30",
+      "slides": [
+        {
+          "title": "O preço desceu, a pressão não",
+          "body": "Bitcoin a 46,4 mil dólares, recuo de 0,9% na última hora e 1,9% no dia."
+        },
+        {
+          "title": "US$ 46,4 mil",
+          "body": "Δ1h -0,9% · Δ24h -1,9% · vol US$ 1,33 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Perdeu os 46,5 mil pela manhã e só parou nos 46,2 mil, onde orbita desde então · Financiamento a -0,0025%, metade do aperto do meio-dia · Contratos abertos em queda, 2,21 comprados para cada vendido",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O dia depende dos 46,2 mil",
+          "body": "Ponto mais baixo do dia em 46,2 mil (-0,4%) · abaixo, 46,0 mil (-0,9%) · reverter o movimento começa em 46,5 mil (+0,2%) e estende a 47,0 mil (+1,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-12h30",
       "date": "2026-12-08",
       "time": "12h30",
