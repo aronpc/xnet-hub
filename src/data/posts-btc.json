@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-07-23h32",
+      "date": "2026-12-07",
+      "time": "23h32",
+      "hook": "Era o que faltava para o clima virar: o preço voltou acima dos 47,3 mil que tinha perdido à noite e fechou a hora em 47,4 mil, com a variação de 24h de novo positiva. A recuperação veio sem reforço: o financiamento virou levemente negativo e ninguém abriu posição nova.",
+      "caption": "Uma hora depois de cair para 46,9 mil, o preço repôs o que tinha perdido: 47,4 mil e variação diária de volta ao positivo.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-07-23h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-07-23h32",
+      "slides": [
+        {
+          "title": "Recuperação sem convicção",
+          "body": "Uma hora depois de cair para 46,9 mil, o preço repôs o que tinha perdido: 47,4 mil e variação diária de volta ao positivo."
+        },
+        {
+          "title": "US$ 47,4 mil",
+          "body": "Δ1h +1,0% · Δ24h +0,4% · vol US$ 2,23 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique de +1,0% dentro do intervalo de 46,0 a 48,8 mil, com as mínimas de 46,8 mil defendidas duas vezes · Smart money: financiamento -0,0003%, L/S 2,09 com 68% das contas na alta e interesse aberto plano: ninguém entrou, quem estava continuou",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "47,6 mil decide a sequência",
+          "body": "Fechar a hora acima de 47,6 mil (+0,4%) encaminha para a zona de 48,1 mil (+1,5%) · Recusa ali devolve o preço ao intervalo de 47,0 a 47,6 mil (-0,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-22h32",
       "date": "2026-12-07",
       "time": "22h32",
