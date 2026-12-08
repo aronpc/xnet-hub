@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-11h32",
+      "date": "2026-12-08",
+      "time": "11h32",
+      "hook": "Passava menos de uma hora da perda dos 47,5 mil e o bitcoin já estava de volta à faixa. A tentativa de queda encontrou compradores no chão e virou contra quem vendeu o movimento. Agora o preço gira em torno dos 47,5 mil, sem convicção pra nenhum lado.",
+      "caption": "Bitcoin a 47,5 mil dólares, alta de 0,4% na última hora.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-11h32",
+      "slides": [
+        {
+          "title": "De volta aos 47,5 mil",
+          "body": "Bitcoin a 47,5 mil dólares, alta de 0,4% na última hora."
+        },
+        {
+          "title": "US$ 47,5 mil",
+          "body": "Δ1h +0,4% · Δ24h -0,1% · vol US$ 1,41 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Queda da manhã rejeitada, preço de volta ao centro do intervalo de 47,5 a 47,6 mil · Financiamento negativo (-0,0033%) e 67% das contas no lado comprado",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Teto em 48 mil",
+          "body": "De 47,9 a 48,0 mil (+0,9%) · piso imediato 47,3 mil (-0,5%) · topo do dia 48.267 (+1,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-10h33",
       "date": "2026-12-08",
       "time": "10h33",
