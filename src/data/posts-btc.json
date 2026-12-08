@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-08-00h35",
+      "date": "2026-12-08",
+      "time": "00h35",
+      "hook": "A recuperação da meia-noite durou uma hora: o preço devolveu os 47 mil e fechou a leitura em 46,9 mil, com a variação diária de volta ao negativo. O volume de posições abertas nem se mexeu, e a queda veio sem entrada nova de dinheiro.",
+      "caption": "Bitcoin a 46,9 mil, com a variação diária em -1,2% e a hora fechada abaixo dos 47 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-08-00h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-08-00h35",
+      "slides": [
+        {
+          "title": "A alta que durou uma hora",
+          "body": "Bitcoin a 46,9 mil, com a variação diária em -1,2% e a hora fechada abaixo dos 47 mil."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h -0,9% · Δ24h -1,2% · vol US$ 2,20 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Três topos em queda (47,7, 47,5 e 47,0 mil) e o reteste dos 47 mil não passou · Smart money: financiamento +0,0019% e L/S 2,17, com 68% das contas ainda na alta e interesse aberto plano",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "46,5 mil decide a hora",
+          "body": "Uma hora fechada abaixo de 46,55 mil (-0,9%) aponta ao piso do dia em 46,0 mil (-2,0%) · Retomar e segurar 47,0 mil (+0,1%) recoloca o preço no intervalo de 47,0 a 47,6 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-23h32",
       "date": "2026-12-07",
       "time": "23h32",
