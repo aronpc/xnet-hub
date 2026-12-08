@@ -2,6 +2,68 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-08",
+      "date": "2026-12-08",
+      "hook": "Skills e MCP em 8 de dezembro",
+      "caption": "A skill consolida o estatuto de canal de primeira classe: vendor de database publica skill oficial, due-diligence de stars ganha CLI e MCP, e a dor de token do Claude Code ganha um par de ferramentas práticas.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-08",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-08",
+      "slides": [
+        {
+          "title": "Skills e MCP em 8 de dezembro",
+          "body": "A skill consolida o estatuto de canal de primeira classe: vendor de database publica skill oficial, due-diligence de stars ganha CLI e MCP, e a dor de token do Claude Code ganha um par de ferramentas práticas."
+        },
+        {
+          "title": "meshmuse: chat que modela no Blender",
+          "body": "Assistente com modelo local ou nuvem que constrói objetos e materiais direto no Blender via ponte MCP. 489 estrelas em poucos dias, o maior boom da semana.",
+          "source": "github.com/liebridunin1973/meshmuse"
+        },
+        {
+          "title": "Foto vira código Blender e render",
+          "body": "unrender: skill de agente que converte foto em Python do Blender e renderiza fotorrealista no Cycles. 115 estrelas.",
+          "source": "github.com/chingswy/unrender"
+        },
+        {
+          "title": "Estúdio UGC local com 4 skills",
+          "body": "machinas-ugc-studio: estúdio open-source de produção UGC local com quatro skills, de teardown a corte final. 96 estrelas.",
+          "source": "github.com/machina-exm/machinas-ugc-studio"
+        },
+        {
+          "title": "Auditoria de estrelas do GitHub",
+          "body": "gh-star-audit: CLI e MCP server que auditam a credibilidade de stars, com skew fork-to-star, anomalias de velocidade e thresholds configuráveis. 80 estrelas.",
+          "source": "github.com/dominikmaye5/gh-star-audit"
+        },
+        {
+          "title": "DragonflyDB publica skill oficial",
+          "body": "redis-audit-skill, pela própria DragonflyDB no Show HN: camada segura para agentes inspecionarem instâncias Redis e Valkey sem poder destruir nada.",
+          "source": "github.com/dragonflydb/redis-audit-skill"
+        },
+        {
+          "title": "Refactor multi-arquivo em batch",
+          "body": "agent-batch: skill que agrupa refactors multi-arquivo de coding agents em batch, com rollback: menos tokens e menos contexto estourado.",
+          "source": "github.com/nick353/agent-batch-skill"
+        },
+        {
+          "title": "/context on steroids",
+          "body": "claude-context-breakdown: quebra o /context do Claude Code mostrando exatamente o que consome a janela: sistema, skills, MCP, histórico.",
+          "source": "github.com/chapati23/claude-context-breakdown"
+        },
+        {
+          "title": "Memória Raw-RAG offline: skill + MCP",
+          "body": "raw-rag-agent-memory: memória de longo prazo offline empacotada em dupla, skill e MCP server, para Claude Code, Codex e Antigravity.",
+          "source": "github.com/ouruocun-dotcom/raw-rag-agent-memory"
+        },
+        {
+          "title": "Benchmark pré-registrado de senioridade",
+          "body": "SeniorGate mede, com pré-registro, se agentes com skills estilo staff-engineer, de leis nomeadas a verificação, decidem melhor de fato.",
+          "source": "github.com/moelsaka01/seniorgate"
+        },
+        {
+          "title": "Skill vira canal de primeira classe",
+          "body": "Vendors publicando skill oficial, due-diligence virando CLI com MCP e a dor de token ganhando par dedicado: o ecossistema parou de tratar skill como prompt bonito e começou a tratá-la como produto, com benchmark pré-registrado para separar o que funciona do que só promete."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-08",
       "date": "2026-12-08",
       "hook": "Projetos em 8 de dezembro",
