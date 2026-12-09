@@ -2,6 +2,66 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-09",
+      "date": "2026-12-09",
+      "hook": "Skills e MCP em 9 de dezembro",
+      "caption": "Oito escolhas do dia: domínio inteiro virando skill, de vídeo de lançamento a deploy de LLM local, e o computer use aberto se consolidando em MCP.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-09",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-09",
+      "slides": [
+        {
+          "title": "Skills e MCP em 9 de dezembro",
+          "body": "Oito escolhas do dia: domínio inteiro virando skill, de vídeo de lançamento a deploy de LLM local, e o computer use aberto se consolidando em MCP."
+        },
+        {
+          "title": "ui-harness: browser-use entrega Chrome e o Mac via MCP",
+          "body": "A organização browser-use dá ao agente o navegador Chrome e os apps nativos do Mac sobre MCP, como sucessor do browser-use clássico.",
+          "source": "github.com/browser-use/ui-harness"
+        },
+        {
+          "title": "Claude Code 2.1.340: auditoria no gateway, fixes de MCP e plugins",
+          "body": "O gateway passa a registrar sign-ins, IP e user-agent nos audit events, e o login por Google chega para orgs Vertex no Enterprise Admin Console. Nos fixes: tools MCP indisponíveis após resposta lenta de servidor remoto e plugins desligados por update, a regressão do 2.1.339.",
+          "source": {
+            "label": "GitHub · 8 dez",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+          }
+        },
+        {
+          "title": "GemBridge: o agente na nuvem edita seu código local",
+          "body": "Ponte HTTPS que conecta clientes web, como Gemini Web e Claude Web, aos seus repositórios locais com Remote MCP nativo.",
+          "source": "github.com/mingzi206-gh/GemBridge"
+        },
+        {
+          "title": "Vídeo de lançamento on-brand em um shot",
+          "body": "Skill que gera vídeos de lançamento dentro da identidade visual da marca em Remotion, com 7 exemplos de antes e depois no README.",
+          "source": "github.com/acooldora/launch-video-skills"
+        },
+        {
+          "title": "3d-inflate: de PNG a malha low-poly jogável",
+          "body": "Skill que converte qualquer PNG em malha fechada low-poly com textura, valida o resultado e exporta pronto para engine, FiveM-ready.",
+          "source": "github.com/PHUMWIWAT/3d-inflate"
+        },
+        {
+          "title": "mygo-render-skill: mídia por código em Go",
+          "body": "Skill do egoist para gerar vídeos e imagens em Go usando o plugin de render do MyGo.",
+          "source": "github.com/egoist/mygo-render-skill"
+        },
+        {
+          "title": "Skills evidence-first: scouts paralelos e wave planning",
+          "body": "Coleção harness-agnóstica com scouts rodando em paralelo e um Orchestrator v2 que planeja ondas de trabalho antes de tocar código.",
+          "source": "github.com/victoralcazardev/skills"
+        },
+        {
+          "title": "Deploy de LLM local virou skill",
+          "body": "Skill com benchmark para subir o Qwen4-35B-A3B, contexto de 1M, num Colab G4 com RTX PRO 6000 Blackwell. Passos validados ponta a ponta.",
+          "source": "github.com/ninehills/colab-qwen"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Domínio inteiro codificado como skill, de SEO a 3D, no mesmo dia do corte das skills órfãs por aqui: toda novata nasce com régua de uso. E o computer use aberto achou seu formato, que é MCP."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-09",
       "date": "2026-12-09",
       "hook": "Projetos IA em 9 de dezembro",
