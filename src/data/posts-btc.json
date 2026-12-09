@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-07h31",
+      "date": "2026-12-09",
+      "time": "07h31",
+      "hook": "A madrugada subiu em etapas: passou dos 48 mil, respirou e voltou a subir. O bitcoin opera a 48,7 mil dólares, o patamar mais alto do dia, a 1,7% do teto das últimas 24 horas.",
+      "caption": "Preço a 48,7 mil dólares, subindo 0,9% na hora e 2,4% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-07h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-07h31",
+      "slides": [
+        {
+          "title": "Escadinha até o ponto mais alto do dia",
+          "body": "Preço a 48,7 mil dólares, subindo 0,9% na hora e 2,4% no dia."
+        },
+        {
+          "title": "US$ 48,7 mil",
+          "body": "Δ1h +0,92% · Δ24h +2,41% · vol US$ 31,0 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço no ponto mais alto do dia, com 2,4% acumulados · Smart money: funding +0,004%, neutro, e L/S 1,67, terceira leitura de queda seguida",
+          "source": "https://www.binance.com"
+        },
+        {
+          "title": "O teto do intervalo está em 49,5 mil",
+          "body": "Faixa das últimas 24 horas: de 46,0 mil (-5,5%) a 49,5 mil (+1,7%). Acima do teto, a próxima referência fica em 51 mil."
+        },
+        {
+          "title": "De hora em hora",
+          "body": "Uma nova leitura a cada 60 minutos."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-06h38",
       "date": "2026-12-09",
       "time": "06h38",
