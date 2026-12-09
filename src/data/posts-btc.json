@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-17h32",
+      "date": "2026-12-09",
+      "time": "17h32",
+      "hook": "A queda da tarde foi só um soluço. Na leitura das 17h32, o bitcoin opera a 49,7 mil dólares, com o dia somando alta de 4,2% e o viés de volta ao positivo depois do recuo de pouco antes das 16h30.",
+      "caption": "Bitcoin a 49,7 mil dólares, de volta ao trecho alto do canal do dia depois do recuo da máxima.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-17h32",
+      "slides": [
+        {
+          "title": "A queda da tarde durou pouco",
+          "body": "Bitcoin a 49,7 mil dólares, de volta ao trecho alto do canal do dia depois do recuo da máxima."
+        },
+        {
+          "title": "US$ 49,7 mil",
+          "body": "Δ1h +0,13% · Δ24h +4,16% · vol US$ 1,9 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Hora de leve alta e dia positivo devolveram o viés de alta · Smart money: funding +0,001%, neutro; L/S 1,42",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "46,5 a 51,5 mil",
+          "body": "É a janela de preço das últimas 24 horas, com a borda de baixo a 6,4% e a de cima a 3,7%. Fora dela, as referências citadas seguem sendo 44 e 54 mil.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "O intraday atualiza a cada hora",
+          "body": "A próxima leitura sai por volta das 18h32, sempre no mesmo lugar."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-16h31",
       "date": "2026-12-09",
       "time": "16h31",
