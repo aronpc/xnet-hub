@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-10h31",
+      "date": "2026-12-09",
+      "time": "10h31",
+      "hook": "Faltam pouco mais de 300 dólares para o número redondo. A caminhada da manhã levou o bitcoin a 49,7 mil dólares, com o dia rendendo quase 5%, e o máximo das últimas 24 horas é justamente os 50 mil.",
+      "caption": "Preço a 49,7 mil dólares, subindo 1,6% na hora e 4,8% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-10h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-10h31",
+      "slides": [
+        {
+          "title": "A 300 dólares do número redondo",
+          "body": "Preço a 49,7 mil dólares, subindo 1,6% na hora e 4,8% no dia."
+        },
+        {
+          "title": "US$ 49,7 mil",
+          "body": "Δ1h +1,58% · Δ24h +4,77% · vol US$ 1,4 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço a 0,6% do máximo de 24 horas · Smart money: funding +0,003%, neutro; a razão L/S cai pela quarta leitura seguida, agora em 1,61, enquanto o preço sobe"
+        },
+        {
+          "title": "O 50 mil é a borda de cima",
+          "body": "Mínimo das 24 horas: 46,0 mil, a 7,5% de distância · Borda de cima: 50,0 mil, a 0,6% do preço; passado o 50 mil, o número seguinte na régua é 52 mil"
+        },
+        {
+          "title": "De hora em hora",
+          "body": "Uma nova leitura a cada 60 minutos."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-07h31",
       "date": "2026-12-09",
       "time": "07h31",
