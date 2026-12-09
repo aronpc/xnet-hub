@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-18h34",
+      "date": "2026-12-09",
+      "time": "18h34",
+      "hook": "Depois do vaivém da tarde, o bitcoin negocia a 50,1 mil dólares às 18h34, a 1,7% da máxima do dia, e o pregão já acumula 5,1% de alta.",
+      "caption": "Bitcoin a 50,1 mil dólares, colado na máxima depois do sobe-e-desce da tarde.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-18h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-18h34",
+      "slides": [
+        {
+          "title": "A um passo do topo do dia",
+          "body": "Bitcoin a 50,1 mil dólares, colado na máxima depois do sobe-e-desce da tarde."
+        },
+        {
+          "title": "US$ 50,1 mil",
+          "body": "Δ1h +0,90% · Δ24h +5,14% · vol US$ 1,9 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Hora em alta e preço na franja superior do dia · Smart money: funding +0,003%, neutro; L/S 1,44",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "De 47,3 a 51,1 mil",
+          "body": "O dia começou em 47,3 mil, passou por 51,1 mil e agora negocia a 50,1 mil. Referências do relatório: 49 mil, 2,2% abaixo; 51,1 mil, 1,7% acima.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "Leitura nova às 19h32",
+          "body": "O intraday se atualiza de hora em hora, sempre no mesmo lugar."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-17h32",
       "date": "2026-12-09",
       "time": "17h32",
