@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-05h31",
+      "date": "2026-12-09",
+      "time": "05h31",
+      "hook": "O avanço da madrugada esbarrou em 48,6 mil e a hora seguinte foi de recuo. O bitcoin opera a 48,0 mil dólares, a 31 dólares do número redondo: a primeira hora negativa desde o movimento, com o dia ainda no positivo. Fase de assentar o que subiu.",
+      "caption": "Preço a 48,0 mil dólares, recuo de 0,4% na hora e alta de 1,4% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-05h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-05h31",
+      "slides": [
+        {
+          "title": "O salto da madrugada ganhou uma pausa",
+          "body": "Preço a 48,0 mil dólares, recuo de 0,4% na hora e alta de 1,4% no dia."
+        },
+        {
+          "title": "US$ 48,0 mil",
+          "body": "Δ1h -0,36% · Δ24h +1,39% · vol US$ 1,15 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Primeira hora negativa após o salto, preço colado no redondo 48.000 · Smart money: funding +0,0047% e razão L/S 1,80, aliviando de 1,93",
+          "source": "https://www.binance.com"
+        },
+        {
+          "title": "Segurar 48 mil devolve o ímpeto",
+          "body": "Zona de baixo: 48,0 mil (-0,1%) · Zona de cima: 48.577 (+1,1%); acima dela, 49,0 mil (+2,0%)"
+        },
+        {
+          "title": "De hora em hora",
+          "body": "Uma nova leitura a cada 60 minutos."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-04h31",
       "date": "2026-12-09",
       "time": "04h31",
