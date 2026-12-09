@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-06h38",
+      "date": "2026-12-09",
+      "time": "06h38",
+      "hook": "A única hora negativa do dia durou pouco. O bitcoin opera a 48,2 mil dólares, de volta à subida, com o topo do intervalo de 24 horas a menos de 2% de distância.",
+      "caption": "Preço a 48,2 mil dólares, subindo 0,4% na hora e 0,8% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-06h38",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-06h38",
+      "slides": [
+        {
+          "title": "A queda não passou de uma hora",
+          "body": "Preço a 48,2 mil dólares, subindo 0,4% na hora e 0,8% no dia."
+        },
+        {
+          "title": "US$ 48,2 mil",
+          "body": "Δ1h +0,40% · Δ24h +0,83% · vol US$ 30,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço a 1,6% do topo do intervalo de 24 horas · Smart money: funding +0,005%, neutro, e razão L/S 1,73, segunda queda seguida",
+          "source": "https://www.binance.com"
+        },
+        {
+          "title": "49 mil é a próxima referência",
+          "body": "Zona de baixo do intervalo: 46,0 mil (-4,6%) · Zona de cima: 49,0 mil (+1,6%); acima dela, 50,5 mil"
+        },
+        {
+          "title": "De hora em hora",
+          "body": "Uma nova leitura a cada 60 minutos."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-05h31",
       "date": "2026-12-09",
       "time": "05h31",
