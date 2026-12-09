@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-01h31",
+      "date": "2026-12-09",
+      "time": "01h31",
+      "hook": "A queda da virada durou uma hora. O bitcoin perdeu 47 mil dólares na madrugada, recomprou o nível na sequência e agora troca de mãos a 47,3 mil. A pressão vendedora perdeu força, mas dinheiro novo ainda não apareceu: o preço voltou pro meio do caminho entre 46,2 e 48,2 mil.",
+      "caption": "Bitcoin a 47,3 mil dólares, subindo 1% na hora. O fundo da madrugada segurou em 47,0 mil, sem chegar a 46,5.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-01h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-01h31",
+      "slides": [
+        {
+          "title": "O piso perdido virou degrau",
+          "body": "Bitcoin a 47,3 mil dólares, subindo 1% na hora. O fundo da madrugada segurou em 47,0 mil, sem chegar a 46,5."
+        },
+        {
+          "title": "US$ 47,3 mil",
+          "body": "Δ1h +1,0% · Δ24h -0,3% · vol US$ 1,12 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda da virada foi absorvida e o preço voltou ao meio do range de 24h, entre 46,2 e 48,2 mil · Smart money: funding +0,0028%, quase zerado, e razão L/S em 2,09",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O teto imediato é 47,4 mil",
+          "body": "Acima dele, a zona de 47,8 a 47,9 mil (+1,0%) e o topo do dia em 48,2 mil (+1,8%) · Abaixo, 47,0 mil (-0,7%) e 46,5 mil (-1,8%) reaparecem"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-00h32",
       "date": "2026-12-09",
       "time": "00h32",
