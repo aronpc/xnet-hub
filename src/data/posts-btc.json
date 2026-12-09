@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-15h36",
+      "date": "2026-12-09",
+      "time": "15h36",
+      "hook": "A espera da tarde acabou para cima. Na leitura das 15h36, o bitcoin negocia a 50,8 mil dólares, encostado no teto das últimas 24 horas, e a taxa de funding virou negativa: quem apostou na queda é quem está pagando a conta da subida.",
+      "caption": "Preço a 50,8 mil dólares, subindo 0,5% na última hora e 7,3% no dia, com o viés de volta à alta.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-15h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-15h36",
+      "slides": [
+        {
+          "title": "De volta à alta, rente ao teto",
+          "body": "Preço a 50,8 mil dólares, subindo 0,5% na última hora e 7,3% no dia, com o viés de volta à alta."
+        },
+        {
+          "title": "US$ 50,8 mil",
+          "body": "Δ1h +0,54% · Δ24h +7,27% · vol US$ 1,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Depois da pausa da tarde, voltou a apertar o topo das 24h · Smart money: funding -0,003%, shorts pagando o repique; L/S 1,41",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "51,1 mil na frente",
+          "body": "Teto de 24h em 51,1 mil, a meio por cento do preço; se ceder, o 52,5 mil entra na conversa · Abaixo, o degrau de 50,0 mil e o fundo do range em 46,5 mil (-8,5%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Leitura nova daqui a pouco",
+          "body": "O intraday se atualiza de hora em hora, sempre no mesmo lugar."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-14h34",
       "date": "2026-12-09",
       "time": "14h34",
