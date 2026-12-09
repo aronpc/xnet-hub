@@ -2,6 +2,95 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-09",
+      "date": "2026-12-09",
+      "hook": "IA em 9 de dezembro",
+      "caption": "Dia de produto: o Google lançou o Nano Banana 3, o GitHub abriu o Copilot Fusion para todos os planos e a OpenRouter publicou os números do ano. Nove histórias que importam, cada uma com fonte.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-09",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-09",
+      "slides": [
+        {
+          "title": "IA em 9 de dezembro",
+          "body": "Dia de produto: o Google lançou o Nano Banana 3, o GitHub abriu o Copilot Fusion para todos os planos e a OpenRouter publicou os números do ano. Nove histórias que importam, cada uma com fonte."
+        },
+        {
+          "title": "Nano Banana 3: edição por objeto, tipografia e 8K",
+          "body": "O novo modelo de imagem do Google edita por objeto, controla tipografia e mantém personagem e produto consistentes entre turnos, com upscaling até 8K. Já roda no Gemini, no Search, no Flow e na API.",
+          "source": {
+            "label": "Google · 8 dez",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          }
+        },
+        {
+          "title": "Copilot Fusion em GA: nº 1 em coding agents, 1/3 do custo",
+          "body": "A orquestração multi-modelo do GitHub chegou a todos os planos Copilot: single, cascade ou critique, com três níveis de esforço. No Coding Agent Index da Artificial Analysis, o Fusion Max tem a maior pontuação da fronteira de Pareto.",
+          "source": {
+            "label": "GitHub · 8 dez",
+            "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+          }
+        },
+        {
+          "title": "Tokens multiplicados por 25, e 79% do tráfego é de agentes",
+          "body": "O State of AI 2026 da OpenRouter mostra o consumo saltando de 127 trilhões para 3,13 quatrilhões de tokens. Em novembro, agentes responderam por 79% dos tokens, contra 19% um ano antes.",
+          "source": {
+            "label": "OpenRouter",
+            "url": "https://openrouter.ai/state-of-ai/2026"
+          }
+        },
+        {
+          "title": "Muse Ember 1.1 puxa a fronteira inteligência-custo da Meta",
+          "body": "O modelo de eficiência da Meta fez 40,8 pontos no Intelligence Index v5.0.2, a US$ 0,077 por tarefa em esforço máximo. A Haiku 5.5 fez 24,6 pontos a US$ 0,092, e o Ember 1.0 custava US$ 0,116.",
+          "source": {
+            "label": "Meta · 8 dez",
+            "url": "https://research.meta.ai/blog/muse-ember-1-1"
+          }
+        },
+        {
+          "title": "Anthropic proíbe usar Claude para quebrar criptografia",
+          "body": "O update da Usage Policy de 8 de dezembro bloqueia pedidos de ataque a algoritmos padrão atuais e aos substitutos pós-quânticos. Pedidos afetados passam a aparecer numa categoria própria, cryptanalysis, e a regra vale até para clientes verificados do Cyber Verification Program.",
+          "source": {
+            "label": "Anthropic · 8 dez",
+            "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+          }
+        },
+        {
+          "title": "Modelo aberto chinês empata com o frontier nos cyber ranges",
+          "body": "O UK AI Security Institute montou cyber ranges mais duros que os anteriores. O Kimi K3.1 Pro, aberto e da Moonshot, pontuou comparável ao Claude Mythos 5 e não recusou nenhuma tarefa.",
+          "source": {
+            "label": "UK AISI · 8 dez",
+            "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+          }
+        },
+        {
+          "title": "15% dos americanos já se informam por chatbots",
+          "body": "Pesquisa Pew de 7 de dezembro: 15% dos americanos relatam obter notícias de chatbots ao menos às vezes, contra 9% em 2025. Só 1% confia neles como fonte principal.",
+          "source": {
+            "label": "Pew · 7 dez",
+            "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/"
+          }
+        },
+        {
+          "title": "Ergo 1.0 quase empata com o Opus em review, custando 3× mais",
+          "body": "A Kodus colocou o modelo open-weight de engenharia de software da Amazon no Code Review Bench, com 30 PRs reais. Com agente único, achou quase tantos bugs quanto o Opus 5.5, com precisão maior, e cada review custou cerca de três vezes mais.",
+          "source": {
+            "label": "Kodus · 7 dez",
+            "url": "https://kodus.io/en/amazon-ergo-vs-claude/"
+          }
+        },
+        {
+          "title": "Vitalik abre o capô da multiplicação abaixo de n log n",
+          "body": "Ensaio de 7 de dezembro sobre o novo algoritmo de multiplicação abaixo de n log n, descoberto com auxílio de LLMs: o que os modelos fizeram, o que seguiu humano e o que isso diz sobre descoberta matemática automatizada.",
+          "source": {
+            "label": "Vitalik · 7 dez",
+            "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A unidade de competição em código passou do modelo para o conjunto de modelos, e o preço veio junto. O tráfego virou majoritariamente de agentes. E o perímetro de segurança anda em direções opostas: a Anthropic proíbe criptoanálise no produto enquanto um aberto chinês empata no frontier de cyber."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-08",
       "date": "2026-12-08",
       "hook": "Skills e MCP em 8 de dezembro",
