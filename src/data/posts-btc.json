@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-00h32",
+      "date": "2026-12-09",
+      "time": "00h32",
+      "hook": "Oito horas encostado na mesma faixa e, na virada do dia, o chão sumiu: o bitcoin deixou 47,5 mil e agora troca de mãos a 46,9 mil dólares. Quem estava comprado foi fechando posição devagar, e o total em jogo só encolhe. O dia começa mais barato do que ontem terminou.",
+      "caption": "Bitcoin a 46,9 mil dólares, caindo 1% na hora e quase 1% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-00h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-00h32",
+      "slides": [
+        {
+          "title": "A faixa que segurou ontem cedeu",
+          "body": "Bitcoin a 46,9 mil dólares, caindo 1% na hora e quase 1% no dia."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h -1,0% · Δ24h -0,9% · vol US$ 1,10 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A queda iniciada ontem à noite se confirmou na primeira hora do dia · Smart money: funding +0,0002% e 67% das contas compradas, com o total de posições encolhendo",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "46,8 mil na balança",
+          "body": "Abaixo, 46,5 mil (-0,8%) e a mínima do dia em 46.191 (-1,4%) · de volta acima de 47,0 mil (+0,3%), a queda perde fôlego",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-16h31",
       "date": "2026-12-08",
       "time": "16h31",
