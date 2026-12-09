@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-04h31",
+      "date": "2026-12-09",
+      "time": "04h31",
+      "hook": "A região de 47,8 a 47,9 mil barrava o preço desde ontem, com quatro rejeições. De madrugada, na maior hora do dia, o bitcoin passou por ela, cruzou os 48 mil e tocou 48,6 mil antes de estabilizar em 48,2 mil. O medo no mercado, porém, segue no extremo: o humor não acompanhou o avanço.",
+      "caption": "Preço a 48,2 mil dólares, subindo 1,27% na hora e quase 1% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-04h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-04h31",
+      "slides": [
+        {
+          "title": "Bitcoin passa dos 48 mil na maior hora do dia",
+          "body": "Preço a 48,2 mil dólares, subindo 1,27% na hora e quase 1% no dia."
+        },
+        {
+          "title": "US$ 48,2 mil",
+          "body": "Δ1h +1,27% · Δ24h +0,96% · vol US$ 1,16 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A alta veio com volume e com contratos em aberto maiores (109,9 → 110,1 mil BTC) · Smart money: funding +0,0034%, quase neutro, e razão L/S 1,93",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O topo do movimento está em 48,6 mil",
+          "body": "Acima: 48,6 mil (+0,8%) e depois a marca de 49 mil (+1,65%) · Abaixo: 48 mil (-0,4%) devolve o preço à antiga barreira de 47,8 a 47,9 mil · Sentimento em medo extremo (F&G 5) pela 8ª hora seguida",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação de investimento."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-02h31",
       "date": "2026-12-09",
       "time": "02h31",
