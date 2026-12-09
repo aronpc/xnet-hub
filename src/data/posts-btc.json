@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-11h34",
+      "date": "2026-12-09",
+      "time": "11h34",
+      "hook": "A investida nos 50 mil parou na porta. Depois de subir quase 5% no dia, o bitcoin perdeu gás na casa dos 49,6 mil, e a leitura das 11h34 mostra mercado sem direção.",
+      "caption": "Preço em 49,6 mil dólares, com o dia ainda positivo em 4,7%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-11h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-11h34",
+      "slides": [
+        {
+          "title": "O 50 mil não deixou passar",
+          "body": "Preço em 49,6 mil dólares, com o dia ainda positivo em 4,7%."
+        },
+        {
+          "title": "US$ 49,6 mil",
+          "body": "Δ1h -0,16% · Δ24h +4,69% · vol US$ 1,4 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A subida da manhã esbarrou no máximo do dia e parou · Smart money: funding +0,004%, neutro; razão long/short em 1,50, quinto recuo seguido"
+        },
+        {
+          "title": "Preso entre 46 e 50",
+          "body": "Borda de cima: 50,0 mil, a 0,7% do preço · Fundo do dia: 46,0 mil, a 7,3% · acima dos 50 mil, o próximo número da régua é 52 mil"
+        },
+        {
+          "title": "O relógio não para",
+          "body": "Leitura nova a cada hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-10h31",
       "date": "2026-12-09",
       "time": "10h31",
