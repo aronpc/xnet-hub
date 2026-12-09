@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-14h34",
+      "date": "2026-12-09",
+      "time": "14h34",
+      "hook": "Duas horas e meia de mercado quase no mesmo ponto. O bitcoin subiu 7,9% nas últimas 24 horas e depois passou a tarde grudadinho nos 50,6 mil dólares, sem avançar e sem devolver. A leitura das 14h34 é de mercado em espera.",
+      "caption": "Bitcoin a 50,6 mil dólares; o dia segue positivo em 7,9%, mas a última hora não saiu do lugar.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-14h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-14h34",
+      "slides": [
+        {
+          "title": "Depois do salto, a espera",
+          "body": "Bitcoin a 50,6 mil dólares; o dia segue positivo em 7,9%, mas a última hora não saiu do lugar."
+        },
+        {
+          "title": "US$ 50,6 mil",
+          "body": "Δ1h -0,19% · Δ24h +7,86% · vol US$ 1,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Encostou no 51 mil perto do meio-dia e ficou: mais de duas horas oscilando num espaço pequeno · Smart money: funding -0,004%, neutro; L/S recuou de 1,63 para 1,47"
+        },
+        {
+          "title": "1,9% até a máxima",
+          "body": "Máxima de 24h: 51,5 mil · Mínima: 46,5 mil, a 8,0% abaixo · Régua de medo e ganância segue no 5, medo extremo, mesmo com o dia em alta"
+        },
+        {
+          "title": "Tem leitura nova em uma hora",
+          "body": "O intraday se atualiza de hora em hora, sempre no mesmo lugar."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-12h33",
       "date": "2026-12-09",
       "time": "12h33",
