@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-12h33",
+      "date": "2026-12-09",
+      "time": "12h33",
+      "hook": "Há uma hora, os 50 mil ainda eram parede. Na leitura das 12h33, o bitcoin já negocia do lado de lá: 50,7 mil dólares, rente ao máximo do dia, com alta de 2,2% na última hora.",
+      "caption": "Preço em 50,7 mil dólares, subindo 2,2% na última hora e 8,4% no dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-12h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-12h33",
+      "slides": [
+        {
+          "title": "Do outro lado dos 50 mil",
+          "body": "Preço em 50,7 mil dólares, subindo 2,2% na última hora e 8,4% no dia."
+        },
+        {
+          "title": "US$ 50,7 mil",
+          "body": "Δ1h +2,19% · Δ24h +8,39% · vol US$ 1,5 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Subida de 2,2% em uma hora deixou o preço rente ao máximo do dia · Smart money: funding +0,001%, neutro; razão long/short subiu a 1,63"
+        },
+        {
+          "title": "O novo teto é 51",
+          "body": "Teto das últimas 24h: 51,0 mil, a 0,6% do preço · Piso: 46,0 mil, a 9,3% · Se o teto ceder, aparece o 53,5 mil na conversa"
+        },
+        {
+          "title": "Volte na próxima hora",
+          "body": "A leitura se atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-11h34",
       "date": "2026-12-09",
       "time": "11h34",
