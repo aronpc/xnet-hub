@@ -2,6 +2,64 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-09",
+      "date": "2026-12-09",
+      "hook": "Projetos IA em 9 de dezembro",
+      "caption": "A infraestrutura de agentes virou mercado fundado: nasceu startup de antifraude, de permissão por agente na rede e de e-mail próprio para agentes. Sete escolhas do dia, do repo que explodiu em estrelas ao celular como controle remoto do agente.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-09",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-09",
+      "slides": [
+        {
+          "title": "Projetos IA em 9 de dezembro",
+          "body": "A infraestrutura de agentes virou mercado fundado: nasceu startup de antifraude, de permissão por agente na rede e de e-mail próprio para agentes. Sete escolhas do dia, do repo que explodiu em estrelas ao celular como controle remoto do agente."
+        },
+        {
+          "title": "zword: engenharia reversa empacotada para agentes",
+          "body": "Repositório novo que decompila binários inteiros em segundos e entrega a resposta pronta para o agente consumir. O README resume: reverse engineering engine built for AI agents.",
+          "source": "github.com/sai2fast/zword"
+        },
+        {
+          "title": "Foil, do Nikita Bier: antifraude para agentes de IA",
+          "body": "O ex-chefe de produto do X anunciou a Foil, co-fundada para detectar agentes de IA cometendo fraude. Estreia com um navegador de agentes e ferramentas próprias.",
+          "source": {
+            "label": "Bloomberg · 8 dez",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-08/nikita-bier-x-product-boss-under-musk-unveils-new-agentic-firm"
+          }
+        },
+        {
+          "title": "Formal: least-privilege para agentes na camada de rede",
+          "body": "A startup de um crypto wunderkind levantou US$ 35 milhões da a16z e da Thrive para controlar o que cada agente de IA pode acessar dentro da empresa, direto na camada de rede.",
+          "source": {
+            "label": "TechCrunch · 8 dez",
+            "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+          }
+        },
+        {
+          "title": "sleepytoken gasta sua quota de tokens enquanto você dorme",
+          "body": "Conecta nas suas contas de LLM, pega as ideias anotadas nos seus notes e usa o crédito ocioso da noite para transformá-las em projetos.",
+          "source": "github.com/erkamyaman/sleepytoken"
+        },
+        {
+          "title": "Detector de texto de IA offline, direto na CPU",
+          "body": "O Paper AI Detector 2.2.0 faz detecção lexicográfica cega a conteúdo em inglês, chinês e bilíngue, rodando offline em CPU. Voltado à revisão acadêmica.",
+          "source": "github.com/chengqing198-lang/paper-ai-detector"
+        },
+        {
+          "title": "Frostbyte: um Linear leve para você e seu Claude Code",
+          "body": "Issue tracker enxuto, alternativo ao Linear, desenhado para ser operado junto com o Claude Code. O agente como colega de sprint.",
+          "source": "getfrostbyte.dev"
+        },
+        {
+          "title": "Hotline: ordens ao Claude Code por SMS ou ligação",
+          "body": "Bridge que expõe a sessão local de Claude Code ou Codex para texto e chamada do celular. Você dá a ordem da rua e ouve o resultado.",
+          "source": "github.com/1broseidon/hotline"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Antifraude, permissão de rede, e-mail próprio: a camada de infraestrutura para agentes está sendo fundada agora, com rodadas para provar. E em volta do Claude Code, ferramenta pequena e específica continua nascendo todo dia."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-09",
       "date": "2026-12-09",
       "hook": "IA em 9 de dezembro",
