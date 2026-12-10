@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-10-14h36",
+      "date": "2026-12-10",
+      "time": "14h36",
+      "hook": "A subida do início da tarde não passou de 47,7 mil dólares. Às 14h36 o bitcoin negocia a 47,6 mil e cada tentativa de alta encontra venda pela frente. O dia acumula queda de 5,7%, com o preço colado na mínima das 24 horas.",
+      "caption": "Bitcoin a 47,6 mil dólares às 14h36, depois de o repique da uma hora parar em 47,7 mil. O dia segue em queda de 5,7%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-10-14h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-10-14h36",
+      "slides": [
+        {
+          "title": "47,7 virou o limite da tarde",
+          "body": "Bitcoin a 47,6 mil dólares às 14h36, depois de o repique da uma hora parar em 47,7 mil. O dia segue em queda de 5,7%."
+        },
+        {
+          "title": "US$ 47,6 mil",
+          "body": "Δ1h -0,1% · Δ24h -5,7% · vol US$ 1,9 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço colado na mínima de 24h, com as altas sendo vendidas abaixo de 47,7 mil · Smart money: funding +0,004%, L/S 2,00",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Preso entre 47,0 e 47,7 mil",
+          "body": "Piso de 24h a 1,2% · topo de 24h a 0,2% do preço. Passar de 47,7 abre espaço para 48,4 mil.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "Daqui a uma hora",
+          "body": "O painel se atualiza de hora em hora, no mesmo endereço."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-13h34",
       "date": "2026-12-10",
       "time": "13h34",
