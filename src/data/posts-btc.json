@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-10-13h34",
+      "date": "2026-12-10",
+      "time": "13h34",
+      "hook": "O bitcoin passou por 47,2 mil dólares no início da tarde e voltou: negocia a 47,6 mil, com alta de 0,4% na última hora. O dia ainda acumula queda de 6,1%, mas o volume de cada vela caiu de 2,3 mil para 0,8 mil bitcoins, e a pressão vendedora perdeu força.",
+      "caption": "Bitcoin a 47,6 mil dólares às 13h34, recuperando 0,4% na última hora depois de raspar 47,2 mil. O dia segue em queda de 6,1%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-10-13h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-10-13h34",
+      "slides": [
+        {
+          "title": "Passou por 47 e voltou",
+          "body": "Bitcoin a 47,6 mil dólares às 13h34, recuperando 0,4% na última hora depois de raspar 47,2 mil. O dia segue em queda de 6,1%."
+        },
+        {
+          "title": "US$ 47,6 mil",
+          "body": "Δ1h +0,4% · Δ24h -6,1% · vol US$ 1,9 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Recuperação a partir de 47,2 mil com volume cedendo (0,8 mil BTC por vela, contra 2,3 mil na queda) · Smart money: funding +0,002%, L/S 1,98",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "De 47,0 a 48,0 mil",
+          "body": "O ponto em que o dia parou, 47,0 mil, fica 1,3% abaixo do preço; a área deixada para trás na queda da manhã, 48,0 mil, 0,8% acima.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "Daqui a uma hora",
+          "body": "O painel se atualiza de hora em hora, no mesmo endereço."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-12h33",
       "date": "2026-12-10",
       "time": "12h33",
