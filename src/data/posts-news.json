@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-10",
+      "date": "2026-12-10",
+      "hook": "Projetos IA em 10 de dezembro",
+      "caption": "Sete escolhas do dia: a inferência local chega aos 35 bilhões de parâmetros no bolso, o vLLM confirma o posto de kernel de inferência da indústria, e o workflow de modelo gerando asset para engine aberta vira padrão.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-10",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-10",
+      "slides": [
+        {
+          "title": "Projetos IA em 10 de dezembro",
+          "body": "Sete escolhas do dia: a inferência local chega aos 35 bilhões de parâmetros no bolso, o vLLM confirma o posto de kernel de inferência da indústria, e o workflow de modelo gerando asset para engine aberta vira padrão."
+        },
+        {
+          "title": "vLLM 0.35.0: 1.709 commits e Kimi K3.1 Pro em Blackwell",
+          "body": "O release de 8 de dezembro reúne 1.709 commits de 571 contribuidores, sendo 193 estreantes. O Kimi K3.1 Pro passa a ser servível em NVIDIA Blackwell, entre outros backends.",
+          "source": "github.com/vllm-project"
+        },
+        {
+          "title": "Qwen4-35B a 20 tokens/s no NPU do celular",
+          "body": "Um dev mostrou no Show HN, com vídeo na thread, uma engine de inferência em C escrita do zero rodando o Qwen4-35B a cerca de 20 tokens por segundo direto no NPU de um telefone.",
+          "source": "twitter.com/redp314"
+        },
+        {
+          "title": "Live2D sem SDK: rig de 47 partes gerado pelo Nano Banana 3",
+          "body": "Studio WebGL2 para Live2D sem SDK pago, com rig de 47 partes gerado pelo Nano Banana 3, física Physics3 e blendshapes ARKit 52 rodando local. 614 estrelas no primeiro dia.",
+          "source": "github.com/Misakago"
+        },
+        {
+          "title": "Minimail: cliente Gmail multi-conta feito para agentes",
+          "body": "Show HN com 51 pontos apresenta um cliente Gmail para múltiplas contas desenhado para agentes: acesso programático limpo ao e-mail, sem gambiarras de IMAP.",
+          "source": "github.com/riseandignite"
+        },
+        {
+          "title": "Qwen4 35B a 1.500 tok/s, com benchmark de TTFT aberto",
+          "body": "Serviço que serve o Qwen4 35B a 1.500 tokens por segundo e publicou como open-source o benchmark de time-to-first-token usado para validar o número.",
+          "source": "cloud.hemmingway.io"
+        },
+        {
+          "title": "Relecture: LLM de 2B só para correção gramatical",
+          "body": "Modelo pequeno e especializado em grammar checking multilíngue, treinado do zero pelo autor e mostrado no Show HN.",
+          "source": "github.com/arnaudsm"
+        },
+        {
+          "title": "open-recursion: self-improvement verificável em open-source",
+          "body": "Framework para recursive self-improvement com \"evolução de inteligência verificável\". 119 estrelas no primeiro dia.",
+          "source": "github.com/DeepNeuron"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A fronteira da inferência on-device saltou para dezenas de bilhões de parâmetros, e o asset criativo que exigia SDK pago nasce agora de modelo de imagem direto na engine open-source. Serving cada vez mais rápido, modelos cada vez mais especializados em um trabalho só."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-10",
       "date": "2026-12-10",
       "hook": "Panorama IA em 10 de dezembro",
