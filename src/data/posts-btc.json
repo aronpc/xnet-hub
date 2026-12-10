@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-10-17h32",
+      "date": "2026-12-10",
+      "time": "17h32",
+      "hook": "Depois de um dia de queda pesada, o bitcoin parou de cair e ficou: às 17h32 negocia a 47,5 mil dólares, colado na mínima das últimas 24 horas. O mercado segue em medo extremo, mas o ritmo de venda diminuiu.",
+      "caption": "Bitcoin a 47,5 mil dólares às 17h32, com a pressão vendedora mais fraca depois de um dia de -4,5%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-10-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-10-17h32",
+      "slides": [
+        {
+          "title": "A queda deu uma trégua em 47,5 mil",
+          "body": "Bitcoin a 47,5 mil dólares às 17h32, com a pressão vendedora mais fraca depois de um dia de -4,5%."
+        },
+        {
+          "title": "US$ 47,5 mil",
+          "body": "Δ1h +0,1% · Δ24h -4,5% · vol US$ 1,6 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda perdeu velocidade e a leitura mudou de baixa para lateral: preço encostado no ponto mais baixo de 24h, sem recuperação nem tombo novo · Smart money: funding +0,009%, L/S 2,02",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Faixa entre 47,0 e 47,6 mil",
+          "body": "Mínima de 24h a 1,1% · topo de 24h a 0,2%. Acima de 47,6, a referência seguinte é 48,3 mil; abaixo de 47,0, 46,0 mil.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "Daqui a uma hora",
+          "body": "O painel se atualiza de hora em hora, no mesmo endereço."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-14h36",
       "date": "2026-12-10",
       "time": "14h36",
