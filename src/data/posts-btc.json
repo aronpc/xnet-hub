@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-09-22h33",
+      "date": "2026-12-09",
+      "time": "22h33",
+      "hook": "Contraste do fim da noite: o dia do bitcoin acumula alta de 5,37%, mas o termômetro de sentimento do mercado está em 5 de 100, zona de medo extremo. Às 22h33, o preço está em 49,5 mil dólares, de volta ao meio da faixa do dia.",
+      "caption": "Bitcoin a 49,5 mil dólares às 22h33; alta de 5,37% nas 24 horas e sentimento em medo extremo.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-09-22h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-09-22h33",
+      "slides": [
+        {
+          "title": "Dia em alta, humor no chão",
+          "body": "Bitcoin a 49,5 mil dólares às 22h33; alta de 5,37% nas 24 horas e sentimento em medo extremo."
+        },
+        {
+          "title": "US$ 49,5 mil",
+          "body": "Δ1h -1,12% · Δ24h +5,37% · vol US$ 2,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no meio da faixa de 46,8 a 51,1 mil, sem convicção · Smart money: funding -0,005%, quem aposta na queda paga para manter a posição; L/S 1,41",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "46,5 mil e 51,0 mil",
+          "body": "As duas marcações que o relatório acompanha: 46,5 mil está 6,1% abaixo do preço atual; 51,0 mil, 2,9% acima.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "Atualização às 23h33",
+          "body": "O intraday acompanha o pregão de hora em hora, no mesmo endereço."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-18h34",
       "date": "2026-12-09",
       "time": "18h34",
