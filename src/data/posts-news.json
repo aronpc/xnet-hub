@@ -2,6 +2,53 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-10",
+      "date": "2026-12-10",
+      "hook": "Skills e MCP em 10 de dezembro",
+      "caption": "Seis escolhas do dia: o MCP verticalizou de vez, com color science profissional e entidades de banco com segurança granular, o Claude Code ganhou a peça que faltava para gateways com token rotativo, e orquestração de agentes virou commodity.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-10",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-10",
+      "slides": [
+        {
+          "title": "Skills e MCP em 10 de dezembro",
+          "body": "Seis escolhas do dia: o MCP verticalizou de vez, com color science profissional e entidades de banco com segurança granular, o Claude Code ganhou a peça que faltava para gateways com token rotativo, e orquestração de agentes virou commodity."
+        },
+        {
+          "title": "Claude Code 2.1.341: headers custom por comando para gateways",
+          "body": "Novo setting customHeadersHelper: um comando que injeta HTTP headers nas requests de modelo, feito para gateways que exigem token de curta duração. Mais fixes de sessões travadas.",
+          "source": "github.com/anthropics"
+        },
+        {
+          "title": "openai-agents-python no 1.0.0-alpha.6: provider por agente",
+          "body": "A linha alpha do SDK de agentes da OpenAI deixa escolher model provider para cada agente, autenticar localmente com a conta ChatGPT e manter histórico no Responses API, ou importar conversa de texto de um SQLite clássico.",
+          "source": "github.com/openai"
+        },
+        {
+          "title": "778 referências de design e 50 Design Agent Skills",
+          "body": "Repositório com 778 referências de UI e motion design taggeadas, com breakdown bilíngue, e 50 Design Agent Skills open-source prontas para uso.",
+          "source": "github.com/SpaceZephyr"
+        },
+        {
+          "title": "color-scope: color science estilo DaVinci para agentes",
+          "body": "Analyzer headless de color science e grader OpenColorIO num pacote só: scopes em HTML, interface CLI e MCP server.",
+          "source": "github.com/moyu12-ae"
+        },
+        {
+          "title": "Entity MCP: entidades com RLS/FLS em vez de SQL cru",
+          "body": "Servidor MCP que expõe o banco a agentes como entidades com schema, UI e Row/Field Level Security, em vez de liberar queries SQL diretas.",
+          "source": "github.com/yourappspace"
+        },
+        {
+          "title": "openuse: computer use FOSS para qualquer agente",
+          "body": "Biblioteca open-source de computer use desenhada para funcionar com qualquer agente, em qualquer ambiente.",
+          "source": "github.com/mylesndavid"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O MCP parou de ser wrapper de API genérica e começou a verticalizar em domínios que exigem vocabulário profissional e controle de acesso. Na camada de cima, orquestração multi-provider virou commodity, e computer use aberto pressiona o padrão."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-10",
       "date": "2026-12-10",
       "hook": "Projetos IA em 10 de dezembro",
