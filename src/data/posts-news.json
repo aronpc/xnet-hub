@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-10",
+      "date": "2026-12-10",
+      "hook": "Panorama IA em 10 de dezembro",
+      "caption": "Sete escolhas do dia: a conta ambiental da IA virou número auditado, da água por query à pluma de poluição visível do espaço, e o jogo político acelerou, com a Microsoft pedindo regra com força de lei. Na técnica, um foundation model treinado sobre pesos de redes neurais.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-10",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-10",
+      "slides": [
+        {
+          "title": "Panorama IA em 10 de dezembro",
+          "body": "Sete escolhas do dia: a conta ambiental da IA virou número auditado, da água por query à pluma de poluição visível do espaço, e o jogo político acelerou, com a Microsoft pedindo regra com força de lei. Na técnica, um foundation model treinado sobre pesos de redes neurais."
+        },
+        {
+          "title": "Theta: foundation model treinado sobre pesos de redes neurais",
+          "body": "A Weight Space Labs, com a Universidade de St. Gallen, treinou um modelo de 3 bilhões de parâmetros sobre 50 mil redes curadas, tiradas de um pool de 3,2 milhões de modelos abertos. Ele comprime qualquer rede num embedding latente e devolve pesos funcionais: uma CNN de CIFAR-10 chega a 66% de acurácia em 2,8 vezes menos passos que o Adam, e um ResNet-50 nunca visto é reconstruído a 60,4%.",
+          "source": "weightspacelabs.ai/theta"
+        },
+        {
+          "title": "OpenAI publica água e energia por query, direta e indireta",
+          "body": "Com dados reais de julho de 2026 de ChatGPT e Codex, a mediana por query é 0,33 Wh e 0,002 mL de água no data center, mais 0,91 mL para gerar a energia e 0,15 g de CO₂e. As médias sobem para 2,9 Wh e 11 mL por causa dos jobs longos. Uma garrafa de 500 mL equivale a 250 mil queries medianas.",
+          "source": "openai.com"
+        },
+        {
+          "title": "Gemini agent chega ao Workspace no mundo inteiro",
+          "body": "Em 9 de dezembro o Google começou o rollout global faseado do Gemini agent nos apps do Workspace, na web e no celular. Traz delegação de tarefas por e-mail, \"minis\", que são coworkers de IA para cada funcionário, team agents com conta própria e suporte a modelos da Anthropic e da OpenAI.",
+          "source": "cloud.google.com"
+        },
+        {
+          "title": "Google AI Ultra passa a valer em coding agents de terceiros",
+          "body": "Piloto fixo de 30 dias, até 9 de janeiro: assinantes do Ultra passam a usar os modelos Gemini 4 dentro de coding agents terceiros elegíveis, com cota mensal extra que não mexe nos limites do Gemini app, AI Studio ou Antigravity.",
+          "source": "blog.google"
+        },
+        {
+          "title": "Brad Smith: a humanidade perdeu o controle da IA",
+          "body": "Em evento em Washington, o presidente da Microsoft disse que a humanidade perdeu o controle, coletivamente, sobre a IA que criamos. Contou que os cyberataques praticamente dobraram no segundo semestre, que a criptografia que protege bancos e abastecimento de água está ameaçada, e propôs um plano de 5 passos para guardrails com força de lei.",
+          "source": "theverge.com"
+        },
+        {
+          "title": "Pluma de poluição do data center de Musk é visível do espaço",
+          "body": "Imagens de satélite mostram a pluma de NO₂ do complexo de Memphis, o Colossus: 69 turbinas a gás portáteis emitindo 19 vezes o permitido, com as turbinas de Mississippi respondendo por cerca de 1.200 kg por hora.",
+          "source": "tomshardware.com"
+        },
+        {
+          "title": "CIA compartilha inteligência econômica com os labs de IA",
+          "body": "Segundo o Washington Post, com base em fontes oficiais, a CIA passa inteligência econômica classificada às principais empresas de IA. Inédito na relação entre a agência e os labs; os detalhes ficaram atrás do paywall.",
+          "source": "washingtonpost.com"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O debate ambiental da IA ganhou número de referência, e quem vende IA corporativa passou a pedir regra obrigatória. No terreno técnico, ensaia-se treinar modelos no espaço latente dos pesos, enquanto o Estado aproxima os labs da inteligência classificada."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-09",
       "date": "2026-12-09",
       "hook": "Skills e MCP em 9 de dezembro",
