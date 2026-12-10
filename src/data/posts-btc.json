@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-10-01h31",
+      "date": "2026-12-10",
+      "time": "01h31",
+      "hook": "A madrugada devolveu parte da alta de ontem: às 01h31 o bitcoin estava a 48,8 mil dólares, 1,3% abaixo dos 49,5 mil da última leitura da noite. Nas 24 horas, o saldo segue positivo, em 2,73%.",
+      "caption": "Bitcoin a 48,8 mil dólares às 01h31, depois de recuar 1,3% desde a leitura das 22h33.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-10-01h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-10-01h31",
+      "slides": [
+        {
+          "title": "A noite deu de volta um pedaço",
+          "body": "Bitcoin a 48,8 mil dólares às 01h31, depois de recuar 1,3% desde a leitura das 22h33."
+        },
+        {
+          "title": "US$ 48,8 mil",
+          "body": "Δ1h -0,59% · Δ24h +2,73% · vol US$ 2,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Dentro da faixa de 24h, de 47,4 a 51,1 mil, sem escolher lado · Smart money: funding -0,005%, com apostas na queda saindo mais caras; L/S 1,66",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "47,0 e 50,0 mil",
+          "body": "A linha de baixo está 3,8% abaixo do preço de agora; a de cima, 2,4% acima. A hora seguinte se desenha entre as duas.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "A hora que vem",
+          "body": "O intraday atualiza de hora em hora, no mesmo endereço."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-22h33",
       "date": "2026-12-09",
       "time": "22h33",
