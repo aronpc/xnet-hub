@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-10-09h53",
+      "date": "2026-12-10",
+      "time": "09h53",
+      "hook": "A madrugada levou o bitcoin aos 47,6 mil dólares, a cotação mais baixa do dia, e o índice de medo e ganância caiu a 5, na faixa de medo extremo. Às 09h53 o preço estava a 48,3 mil, subindo devagar. No dia, queda de 2%.",
+      "caption": "Bitcoin a 48,3 mil dólares às 09h53, depois de tocar 47,6 mil de madrugada. O dia opera em queda de 2%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-10-09h53",
+      "link": "https://xbtc.aronpc.dev/#2026-12-10-09h53",
+      "slides": [
+        {
+          "title": "Manhã de medo extremo",
+          "body": "Bitcoin a 48,3 mil dólares às 09h53, depois de tocar 47,6 mil de madrugada. O dia opera em queda de 2%."
+        },
+        {
+          "title": "US$ 48,3 mil",
+          "body": "Δ1h +0,1% · Δ24h -2,0% · vol US$ 2,2 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Terço inferior da faixa de 24h, de 47,5 a 51,1 mil, com máximas cada vez mais baixas · Smart money: funding -0,002%, L/S 2,06",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "47,5 e 49,0 mil",
+          "body": "Os 47,5 mil ficam 1,6% abaixo do preço de agora; os 49,0 mil, 1,5% acima.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "Daqui a uma hora",
+          "body": "O intraday atualiza de hora em hora, no mesmo endereço."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-01h31",
       "date": "2026-12-10",
       "time": "01h31",
