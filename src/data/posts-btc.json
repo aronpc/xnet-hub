@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-13h31",
+      "date": "2026-12-11",
+      "time": "13h31",
+      "hook": "Depois do susto da manhã, quando chegou a 45,6 mil, o bitcoin subiu 2,4% e agora encosta na parte de cima da faixa do dia, a pouco mais de 1% de 47,5 mil. É a primeira hora de ganho firme depois de uma manhã inteira no vermelho.",
+      "caption": "Bitcoin a 46,7 mil dólares, a 1,6% do limite superior da faixa.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-13h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-13h31",
+      "slides": [
+        {
+          "title": "O repique chega ao teto do dia",
+          "body": "Bitcoin a 46,7 mil dólares, a 1,6% do limite superior da faixa."
+        },
+        {
+          "title": "US$ 46.760",
+          "body": "Δ1h +1,10% · Δ24h -1,62% · volume em 24h: US$ 1,35 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Subiu por dentro da faixa de 45,5 a 47,5 mil; falta fechar acima dela para o desenho do dia mudar · Smart money: funding +0,000% + L/S 2,34",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "47,5 mil decide a tarde",
+          "body": "Acima disso, 47,7 mil; abaixo de 46,5 mil, a conversa volta a 45,5 mil · Suporte 45.500 (−2,7%) · Resistência 47.500 (+1,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualização a cada 60 minutos",
+          "body": "Preço, volume e contexto do mercado de bitcoin no painel intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-12h36",
       "date": "2026-12-11",
       "time": "12h36",
