@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-11",
+      "date": "2026-12-11",
+      "hook": "Skills e MCP em 11 de dezembro",
+      "caption": "O Claude Code aprendeu a retomar workflows parados e a trocar de modelo sozinho. No campo, skill multi-runtime, computer-use de 0,8 bilhão de parâmetros rodando local e corpus de conferência virando lição consultável pelo agente.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-11",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-11",
+      "slides": [
+        {
+          "title": "Skills e MCP em 11 de dezembro",
+          "body": "O Claude Code aprendeu a retomar workflows parados e a trocar de modelo sozinho. No campo, skill multi-runtime, computer-use de 0,8 bilhão de parâmetros rodando local e corpus de conferência virando lição consultável pelo agente."
+        },
+        {
+          "title": "Claude Code 2.1.345: retomar workflows e troca de modelo",
+          "body": "A release de 10/12 traz o resume de workflows parados com P no /workflows, sem rodar de novo agentes já concluídos, login corporativo por Vertex Workforce e Entra ID, e troca automática de modelo quando safeguards classificam a mensagem como criptoanálise.",
+          "source": {
+            "label": "github.com/anthropics/claude-code",
+            "url": "https://github.com/anthropics/claude-code/releases"
+          }
+        },
+        {
+          "title": "Skill de trailer de mini-game roda em 4 agentes",
+          "body": "Skill open-source que produz vídeos promocionais com gameplay real gravada pelo próprio agente. Funciona em Claude Code, Codex, Muse e Google Antigravity.",
+          "source": "github.com/springwall/mini-game-video-skill"
+        },
+        {
+          "title": "Dexter-1: computer-use de 0,8B rodando local com MCP",
+          "body": "Repositório para rodar no Windows o Dexter-1, modelo de computer-use de 0,8 bilhão de parâmetros: install de um comando e MCP server pronto.",
+          "source": "github.com/Pirog17000/dexter-windows"
+        },
+        {
+          "title": "284 palestras Rails destiladas em 159 lições",
+          "body": "A skill empacota talks de RailsConf e Rails World em lições graduadas para o agente consultar enquanto codifica Rails.",
+          "source": "github.com/crow-rojas/rails-lessons"
+        },
+        {
+          "title": "Toolkit MIT monta coding agent sem vendor",
+          "body": "Toolkit licenciado em MIT para montar coding agent provider-agnostic sobre o OpenCode.",
+          "source": "github.com/CentipedeIntrigue/opencode-coding-agent-toolkit"
+        },
+        {
+          "title": "Servidor MCP cruza mercados da China e dos EUA",
+          "body": "MCP server que expõe fluxo de capital por setor, ranking de instituições e mapeamento de temas americanos para ações A-share.",
+          "source": "github.com/kevinke1203/a-share-mcp"
+        },
+        {
+          "title": "Celesketch: o agente desenha a arquitetura em 3D",
+          "body": "Show HN de 09/12: a ferramenta deixa o coding agent desenhar em 3D a arquitetura do aplicativo a partir do próprio código que escreveu.",
+          "source": "celesketch.com"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O agente ganhou continuidade: workflow que retoma de onde parou, skill que roda em vários runtimes e computer-use que fica na máquina local. E o formato skill mostrou alcance além do Claude Code, de trailer de jogo a corpus de conferência."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-11",
       "date": "2026-12-11",
       "hook": "Projetos IA em 11 de dezembro",
