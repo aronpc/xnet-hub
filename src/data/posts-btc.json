@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-10h34",
+      "date": "2026-12-11",
+      "time": "10h34",
+      "hook": "A hora passou e nenhum lado cedeu: o preço rodou entre 46,6 e 47 mil, e a leitura das 10h34 parou de apontar queda. O dia segue negativo, mas a pressão da manhã aliviou.",
+      "caption": "Bitcoin a 46,7 mil dólares, no meio do espaço que o mercado vem ocupando desde cedo.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-10h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-10h34",
+      "slides": [
+        {
+          "title": "Nada cedeu",
+          "body": "Bitcoin a 46,7 mil dólares, no meio do espaço que o mercado vem ocupando desde cedo."
+        },
+        {
+          "title": "US$ 46.743",
+          "body": "1h: -0,12% · 24h: -2,41% · volume em 24h: US$ 1,25 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço entre a mínima de 24h (46,0 mil) e o teto das últimas 4 horas (47,1 mil) · financiamento -0,001%; para cada conta vendida há pouco mais de duas compradas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "1,6% até cada borda",
+          "body": "46.000 é a mínima do dia cheio; 47.500, a área de cima. O movimento da sessão cabe nesse espaço.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualização a cada 60 minutos",
+          "body": "Preço, volume e contexto do mercado de bitcoin no painel intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-09h34",
       "date": "2026-12-11",
       "time": "09h34",
