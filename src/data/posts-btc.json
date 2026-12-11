@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-05h33",
+      "date": "2026-12-11",
+      "time": "05h33",
+      "hook": "Mínima nova do dia em 46,2 mil dólares, e a volta veio rápido. O bitcoin opera a 46,6 mil, na mesma região de antes da tentativa de queda.",
+      "caption": "O dia ainda perde 3,3%, mas o piso de 46,2 mil apareceu e foi comprado.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-05h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-05h33",
+      "slides": [
+        {
+          "title": "A nova mínima não vingou",
+          "body": "O dia ainda perde 3,3%, mas o piso de 46,2 mil apareceu e foi comprado."
+        },
+        {
+          "title": "US$ 46,6 mil",
+          "body": "1h: -0,6% · 24h: -3,3% · volume em 24h: US$ 1,35 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Queda da madrugada revertida, preço de volta à região dos últimos dias · Sentimento em 5 de 100, comprados na razão de 2,12 e funding caindo pela 2ª hora",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Dois preços carregam a sessão",
+          "body": "Piso do dia em 46,2 mil, a -0,8% · Teto da região em 47,0 mil, a +0,9%",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualização a cada 60 minutos",
+          "body": "Preço, volume e contexto do mercado de bitcoin no painel intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-01h31",
       "date": "2026-12-11",
       "time": "01h31",
