@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-11",
+      "date": "2026-12-11",
+      "hook": "Panorama IA em 11 de dezembro",
+      "caption": "O Claude Duet abriu para mais de 150 países e ganhou uma loja de artifacts ao lado. O Google entrou no terreno da transcrição com modelo nativo, e a OpenAI desligou seis famílias de modelo da API. Sete histórias para entender o dia.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-11",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-11",
+      "slides": [
+        {
+          "title": "Panorama IA em 11 de dezembro",
+          "body": "O Claude Duet abriu para mais de 150 países e ganhou uma loja de artifacts ao lado. O Google entrou no terreno da transcrição com modelo nativo, e a OpenAI desligou seis famílias de modelo da API. Sete histórias para entender o dia."
+        },
+        {
+          "title": "Claude Duet sai da preview em 150+ países",
+          "body": "O app de agente proativo da Anthropic ficou disponível sem waitlist para os planos Pro, Max, Ultra e Team, no iOS, Android, Mac e web. EEA e Reino Unido ficam de fora por enquanto.",
+          "source": {
+            "label": "claude.com",
+            "url": "https://claude.com/resources/articles/claude-duet"
+          }
+        },
+        {
+          "title": "Google lança modelo nativo de transcrição",
+          "body": "O Gemini Transcribe 1 foi construído para áudio, sem ser um chat model adaptado. Foi a história de IA mais votada do dia no Hacker News, com 444 pontos.",
+          "source": {
+            "label": "blog.google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-transcribe-1/"
+          }
+        },
+        {
+          "title": "Seis famílias de modelo saem da API da OpenAI",
+          "body": "Hoje, 11/12, gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 e o3-pro deixam a API. O aviso veio em junho, com substituto nomeado para cada família. Requests aos snapshots aposentados passam a falhar.",
+          "source": {
+            "label": "developers.openai.com",
+            "url": "https://developers.openai.com/api/docs/deprecations"
+          }
+        },
+        {
+          "title": "EUA: projeto quer identidade verificada para baixar pesos",
+          "body": "O TRACE Act, apresentado em 09/12 por um democrata e um republicano, obriga plataformas como Hugging Face e GitHub a verificar quem sobe e quem baixa modelos cobertos, com multas até US$ 50 mil.",
+          "source": {
+            "label": "gottheimer.house.gov",
+            "url": "https://gottheimer.house.gov/posts/release-gottheimer-announces-new-bipartisan-legislation-on-ai-safety-to-protect-jersey-families-national-security"
+          }
+        },
+        {
+          "title": "Anthropic ouviu 490 mil pessoas sobre IA",
+          "body": "O pedido número 1 no mundo é IA mais segura. Em países de renda mais baixa, o pedido vira acesso: na África subsaariana, quatro vezes mais gente considera a IA cara. E 76% relatam ganho econômico próprio, enquanto mais de 80% das histórias sobre terceiros são negativas.",
+          "source": {
+            "label": "institute.anthropic.com",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+          }
+        },
+        {
+          "title": "WSJ documenta êxodo para modelos chineses",
+          "body": "O Wall Street Journal mostra devs e empresas migrando em massa para modelos chineses open-weight baratos, e classifica a mudança como ameaça existencial ao negócio de OpenAI e Anthropic.",
+          "source": {
+            "label": "wsj.com",
+            "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
+          }
+        },
+        {
+          "title": "Claude Explore: hub de artifacts em beta",
+          "body": "Novo espaço na sidebar do Claude para descobrir, rodar e remixar artifacts criados por outros usuários: apps, dashboards e jogos, com curadoria da casa e categorias como Produtividade e Estudo.",
+          "source": {
+            "label": "claude.com",
+            "url": "https://claude.com/resources/articles/explore-artifacts"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A Anthropic deixou de ser só chat app: Duet global e Explore deram distribuição própria ao ecossistema. Do outro lado do tabuleiro, pesos chineses baratos e o TRACE Act empurram a regulação para o download de modelos. E a aposentadoria de seis famílias da API lembra que o chão do stack muda mais rápido que o app construído em cima."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-10",
       "date": "2026-12-10",
       "hook": "Skills e MCP em 10 de dezembro",
