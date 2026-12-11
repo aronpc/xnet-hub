@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-11h33",
+      "date": "2026-12-11",
+      "time": "11h33",
+      "hook": "O preço desceu até a linha mais baixa das últimas quatro horas, e a maioria segue apostando em alta: são duas apostas em alta para cada uma em baixo. A sessão inteira cabe nessa contradição.",
+      "caption": "Bitcoin a 46,5 mil dólares, colado na região mais baixa do movimento de hoje.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-11h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-11h33",
+      "slides": [
+        {
+          "title": "Queda com torcida",
+          "body": "Bitcoin a 46,5 mil dólares, colado na região mais baixa do movimento de hoje."
+        },
+        {
+          "title": "US$ 46.489",
+          "body": "Δ1h -0,54% · Δ24h -1,59% · volume em 24h: US$ 1,22 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A queda da última hora levou o preço ao andar de baixo do range de 4h; repiques curtos param em 47,1 mil · Smart money: funding +0,001% + L/S 2,22",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "46,4 mil segura a hora",
+          "body": "Suporte 46.400 (−0,2%) · Resistência 47.100 (+1,3%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualização a cada 60 minutos",
+          "body": "Preço, volume e contexto do mercado de bitcoin no painel intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-10h34",
       "date": "2026-12-11",
       "time": "10h34",
