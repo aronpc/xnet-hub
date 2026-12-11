@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-12h36",
+      "date": "2026-12-11",
+      "time": "12h36",
+      "hook": "A queda encontrou limite em 45,6 mil, o ponto mais baixo do dia. Dali o preço recuperou 1,3% e a leitura técnica passou de queda a neutra. O medo no mercado, por sinal, fechou em 5 de 100.",
+      "caption": "Bitcoin a 46,3 mil dólares depois de visitar o ponto mais baixo da sessão.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-12h36",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-12h36",
+      "slides": [
+        {
+          "title": "O fundo do dia aguentou",
+          "body": "Bitcoin a 46,3 mil dólares depois de visitar o ponto mais baixo da sessão."
+        },
+        {
+          "title": "US$ 46.251",
+          "body": "Δ1h -0,51% · Δ24h -2,77% · volume em 24h: US$ 1,30 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O dia acumula queda de 2,8%, mas o fundo segurou e o preço voltou ao meio da faixa de 45,5 a 47,0 mil · Smart money: funding +0,001% + L/S 2,23",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "47 mil de um lado, 45,5 mil do outro",
+          "body": "Acima de 47,0 mil, espaço até 47,8 mil; abaixo de 45,5 mil, 45,0 mil · Suporte 45.500 (−1,6%) · Resistência 47.000 (+1,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualização a cada 60 minutos",
+          "body": "Preço, volume e contexto do mercado de bitcoin no painel intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-11h33",
       "date": "2026-12-11",
       "time": "11h33",
