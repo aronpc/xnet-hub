@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-06h37",
+      "date": "2026-12-11",
+      "time": "06h37",
+      "hook": "O bitcoin passou a madrugada inteira oscilando menos de 1%. Agora opera a 46,5 mil dólares, e a leitura técnica voltou a apontar queda.",
+      "caption": "Queda de 2,3% no dia, sentimento em 5 de 100 e nenhum lado convencido até aqui.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-06h37",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-06h37",
+      "slides": [
+        {
+          "title": "Seis horas sem sair do lugar",
+          "body": "Queda de 2,3% no dia, sentimento em 5 de 100 e nenhum lado convencido até aqui."
+        },
+        {
+          "title": "US$ 46,5 mil",
+          "body": "1h: +0,04% · 24h: -2,3% · volume em 24h: US$ 1,3 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Leitura técnica voltou a apontar queda após as últimas horas sem direção · posições compradas na razão de 2 para 1 e funding neutro em +0,0009%",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O dia é decidido na linha de 46 mil",
+          "body": "Embaixo, a defesa de 46 mil, a 1,2%. Em cima, 49 mil, a 5,3%.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualização a cada 60 minutos",
+          "body": "Preço, volume e contexto do mercado de bitcoin no painel intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-05h33",
       "date": "2026-12-11",
       "time": "05h33",
