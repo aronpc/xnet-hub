@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-11",
+      "date": "2026-12-11",
+      "hook": "Projetos IA em 11 de dezembro",
+      "caption": "O dia ficou para a camada de persistência dos agentes: banco de dados sobre object storage, memória compartilhada entre pessoas e contexto que viaja entre apps. Passando por pentest autônomo e benchmark de voz. Sete repos e apostas.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-11",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-11",
+      "slides": [
+        {
+          "title": "Projetos IA em 11 de dezembro",
+          "body": "O dia ficou para a camada de persistência dos agentes: banco de dados sobre object storage, memória compartilhada entre pessoas e contexto que viaja entre apps. Passando por pentest autônomo e benchmark de voz. Sete repos e apostas."
+        },
+        {
+          "title": "SpurDB: banco para agentes sobre object storage",
+          "body": "A Onehouse, empresa do criador do Apache Hudi, abriu o SpurDB: database open-source serverless pensado para agentes de IA, com estado e auditoria sobre object storage.",
+          "source": "github.com/onehouseinc/SpurDB"
+        },
+        {
+          "title": "muse-xkit: leitura do X sem login para agentes",
+          "body": "Toolkit gratuito que dá a agentes de IA leitura de posts e comentários do X, com busca em 5 idiomas, sem login. A Microsoft cortou o acesso da Muse ao X, e a comunidade respondeu com contorno.",
+          "source": "github.com/Jonnyhlkw/muse-xkit"
+        },
+        {
+          "title": "Artex: pentest autônomo por IA, em open-source",
+          "body": "Sistema open-source de pentesting autônomo com IA. A discussão no Hacker News, com 64 pontos, mostra a tração na comunidade de segurança.",
+          "source": "github.com/BaaRai/ARTEX"
+        },
+        {
+          "title": "omega: framework de agentes que se autoaprimoram",
+          "body": "A future-agi lançou o omega, framework open-source para agentes autônomos de longa duração com self-improvement verificável.",
+          "source": "github.com/future-agi/omega"
+        },
+        {
+          "title": "Cekura publica benchmark de inteligência emocional para voz",
+          "body": "A empresa roda evals para times de voice AI há 2 anos e abriu benchmarks públicos de EQ em voz. A dúvida número 1 dos clientes era qual modelo usar.",
+          "source": {
+            "label": "news.ycombinator.com",
+            "url": "https://news.ycombinator.com/item?id=50840628"
+          }
+        },
+        {
+          "title": "Shmem: memória de coding agent compartilhada com o time",
+          "body": "Memória open-source para coding agents que atravessa sessões e pessoas: o agente lembra contexto entre execuções, e o time enxerga a mesma memória.",
+          "source": "github.com/second-moment-ai/shmem"
+        },
+        {
+          "title": "Merrai quer contexto interoperável entre apps de IA",
+          "body": "Show HN de 10/12: uma interface geral para IA em que histórico e conhecimento viajam com você entre aplicativos.",
+          "source": "merrai.co"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A camada entre o agente e o disco virou frente de produto: estado em object storage, memória em equipe e contexto portátil apareceram no mesmo dia. Enquanto isso, pentest autônomo e self-improvement verificável deixaram de ser paper."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-11",
       "date": "2026-12-11",
       "hook": "Panorama IA em 11 de dezembro",
