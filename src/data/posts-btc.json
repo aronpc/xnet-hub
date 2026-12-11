@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-00h35",
+      "date": "2026-12-11",
+      "time": "00h35",
+      "hook": "O repique de ontem à noite não durou. O bitcoin voltou a 46,8 mil dólares e negocia a 0,8% da pior cotação das últimas 24 horas, com perda de 4,7% no período.",
+      "caption": "A defesa de 46,9 mil cedeu na vela das 23h e o preço voltou para perto da menor marca do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-00h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-00h35",
+      "slides": [
+        {
+          "title": "A recuperação não passou da meia-noite",
+          "body": "A defesa de 46,9 mil cedeu na vela das 23h e o preço voltou para perto da menor marca do dia."
+        },
+        {
+          "title": "US$ 46,8 mil",
+          "body": "1h: -0,7% · 24h: -4,7% · volume em 24h: US$ 1,48 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A faixa de 46,9 mil, que segurava o preço, virou teto · funding em +0,006% e posições compradas na razão de 2 para 1",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Tudo acontece entre 46,4 e 47,0 mil",
+          "body": "Embaixo, a menor cotação de 24 horas, a 0,8%. Em cima, o teto da sessão, a 0,5%.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Leitura de hora em hora",
+          "body": "O painel intraday atualiza a cada 60 minutos com preço, volume e contexto do mercado."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-22h35",
       "date": "2026-12-10",
       "time": "22h35",
