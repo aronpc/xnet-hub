@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-10-20h39",
+      "date": "2026-12-10",
+      "time": "20h39",
+      "hook": "Nova mínima no dia do bitcoin: 46,7 mil dólares, antes de o preço regressar a 47,0 mil, onde negocia agora. O dia acumula queda de 6,7% e a leitura do painel aponta para baixo de novo.",
+      "caption": "Bitcoin a 47,0 mil dólares às 20h39, depois de encostar em 46,7 mil, a mínima da sessão.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-10-20h39",
+      "link": "https://xbtc.aronpc.dev/#2026-12-10-20h39",
+      "slides": [
+        {
+          "title": "O dia cravou 46,7 mil",
+          "body": "Bitcoin a 47,0 mil dólares às 20h39, depois de encostar em 46,7 mil, a mínima da sessão."
+        },
+        {
+          "title": "US$ 47,0 mil",
+          "body": "Δ1h -0,5% · Δ24h -6,7% · vol US$ 1,5 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A faixa de 47,2 a 47,6 mil cedeu e a mínima desceu a 46,7 mil: a leitura deixou o lateral e virou para baixa · Smart money: funding +0,008%, L/S 2,0",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Entre 46,7 e 47,6 mil",
+          "body": "Mínima do dia a -0,7% do preço · topo da oferta a +1,2%. Abaixo de 46,7 mil, espaço até 46,0 mil; acima de 47,3 mil, o repique tem pela frente 47,6 a 48,0 mil.",
+          "source": "https://www.binance.com/en/price/bitcoin"
+        },
+        {
+          "title": "A cada 60 minutos",
+          "body": "A leitura viva do intraday fica no painel, atualizada hora a hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-17h32",
       "date": "2026-12-10",
       "time": "17h32",
