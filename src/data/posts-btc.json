@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-01h31",
+      "date": "2026-12-11",
+      "time": "01h31",
+      "hook": "A mínima do dia foi testada de novo e resistiu. O bitcoin opera a 46,9 mil dólares, dentro de um corredor de 0,8% entre a pior cotação da sessão e a linha de 47 mil.",
+      "caption": "A queda do dia pausou na mínima de 46,6 mil; o retorno parou antes de completar 47 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-01h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-01h31",
+      "slides": [
+        {
+          "title": "Tudo cabe numa faixa de 350 dólares",
+          "body": "A queda do dia pausou na mínima de 46,6 mil; o retorno parou antes de completar 47 mil."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "1h: +0,3% · 24h: -3,9% · volume em 24h: US$ 1,45 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda de 24h pausou sem virar recuperação · posições compradas na razão de 2 para 1 e funding em +0,006%",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Acima de 47,5 mil, o clima muda",
+          "body": "Mínima do dia a 0,6% · linha de 47 mil a 0,2%. Entre as duas, a sessão segue de espera.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Atualização a cada 60 minutos",
+          "body": "Preço, volume e contexto do mercado de bitcoin no painel intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-00h35",
       "date": "2026-12-11",
       "time": "00h35",
