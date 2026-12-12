@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-14h33",
+      "date": "2026-12-12",
+      "time": "14h33",
+      "hook": "BTC perdeu os 48 mil, tocou 47,7 mil na tarde e voltou na sequência. A queda não teve continuação.",
+      "caption": "Queda de 0,8% na hora; no dia, ainda alta de 2,5%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-14h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-14h33",
+      "slides": [
+        {
+          "title": "O fundo do dia foi testado e segurou",
+          "body": "Queda de 0,8% na hora; no dia, ainda alta de 2,5%."
+        },
+        {
+          "title": "US$ 47.842",
+          "body": "Δ1h -0,78% · Δ24h +2,48% · vol 24h 823 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Quem estava comprado foi saindo, sem entrada de vendedores novos: OI -1% na hora · funding +0,003% · L/S 2,11",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Duas portas: 47,8 e 48,0 mil",
+          "body": "Fecho acima de 48,0 mil devolve o caminho a 48,3 · abaixo de 47,8 mil, degraus em 47,6 e 47,5",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Medo no extremo, preço parado",
+          "body": "Índice de medo e ganância em 7. O preço segue entre 47,8 e 48,3 mil, sem escolher lado."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-13h33",
       "date": "2026-12-12",
       "time": "13h33",
