@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-10h32",
+      "date": "2026-12-12",
+      "time": "10h32",
+      "hook": "O limite de 47,9 mil segurou duas investidas ontem e cedeu hoje de manhã: primeiro fechamento acima dele, com o maior ritmo de negócios do dia chegando junto. O termômetro de humor segue em medo extremo, e a subida anda na contramão do sentimento.",
+      "caption": "Primeira leitura com fechamento acima da faixa antiga, em máximas seguidas do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-10h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-10h32",
+      "slides": [
+        {
+          "title": "O limite de 47,9 mil cedeu",
+          "body": "Primeira leitura com fechamento acima da faixa antiga, em máximas seguidas do dia."
+        },
+        {
+          "title": "US$ 47.836",
+          "body": "Δ1h +0,41% · Δ24h +4,81% · vol 24h 1,07 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Terceira vela seguida de alta, agora fora do range de ontem. Smart Money: funding +0,000% + L/S 2,27"
+        },
+        {
+          "title": "Falta confirmar acima de 47,9 mil",
+          "body": "Fechar acima com volume sustenta o movimento; rejeição devolve ao piso novo de 47,5 mil. Suporte $47.550 (-0,6%) · Resistência $47.960 (+0,3%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Alta contra o medo",
+          "body": "Termômetro em 7 de 100, zona de medo extremo, enquanto o preço encosta nas máximas do dia.",
+          "source": "https://alternative.me/crypto/fear-and-greed-index/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-08h33",
       "date": "2026-12-12",
       "time": "08h33",
