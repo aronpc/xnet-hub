@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-16h31",
+      "date": "2026-12-12",
+      "time": "16h31",
+      "hook": "O chão de 47,6 mil levou duas batidas na mesma tarde, às 15h e às 16h, e seguiu de pé. Sobrou pouca força dos dois lados: o ritmo negociado caiu quase pela metade e o dia ainda guarda alta de 2,2%.",
+      "caption": "A marca de 47,6 mil foi testada às 15h e às 16h; nas duas, o preço voltou por cima.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-16h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-16h31",
+      "slides": [
+        {
+          "title": "Duas batidas no mesmo chão",
+          "body": "A marca de 47,6 mil foi testada às 15h e às 16h; nas duas, o preço voltou por cima."
+        },
+        {
+          "title": "US$ 47.729",
+          "body": "Δ1h +0,09% · Δ24h +2,22% · vol 24h 816 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "L/S caiu de 2,04 a 2,00 e os contratos em aberto pararam de recuar · funding +0,007%",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A tarde inteira entre 47,6 e 47,9 mil",
+          "body": "Acima de 48,0 mil o quadro vira; abaixo de 47,6 mil, vêm 47,5 e 47,4",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-15h32",
       "date": "2026-12-12",
       "time": "15h32",
