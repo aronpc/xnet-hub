@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-21h31",
+      "date": "2026-12-11",
+      "time": "21h31",
+      "hook": "Perto das 21h30 o bitcoin passou dos 47 mil pela primeira vez no dia e fechou a hora em máxima. A leitura virou de alta. O detalhe: quase todo o mercado de contratos está do mesmo lado, e isso costuma deixar qualquer topo frágil.",
+      "caption": "Primeira passagem do dia pelos 47 mil, com volume junto e máxima na sequência.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-21h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-21h31",
+      "slides": [
+        {
+          "title": "47 mil cedeu no fim do dia",
+          "body": "Primeira passagem do dia pelos 47 mil, com volume junto e máxima na sequência."
+        },
+        {
+          "title": "US$ 47.240",
+          "body": "Δ1h +0,77% · Δ24h +0,79% · vol 24h 1,27 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A faixa da manhã ficou para trás e o preço encostou no limite de 24h. Smart money: funding -0,001% e L/S 2,34, subindo junto com o preço."
+        },
+        {
+          "title": "47,4 mil na mira",
+          "body": "Acima disso com volume, o caminho fica livre até 48 mil. Suporte $47.000 (-0,5%) · Resistência $47.400 (+0,3%). Perder 47 mil devolve ao campo de 46,4 a 46,8 mil.",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Medo em 7 de 100",
+          "body": "O índice de medo e ganância segue no extremo do medo enquanto o preço faz máxima.",
+          "source": "https://alternative.me/crypto/fear-and-greed-index/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-13h31",
       "date": "2026-12-11",
       "time": "13h31",
