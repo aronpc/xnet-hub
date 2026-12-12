@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-13h33",
+      "date": "2026-12-12",
+      "time": "13h33",
+      "hook": "O dia ainda rende +3,2%, mas o impulso sumiu. A máxima de 48,3 mil ficou para trás e a terceira hora seguida acaba com o preço em volta dos 48 mil, esperando uma decisão.",
+      "caption": "A vela das 12h tocou 48,3 mil e voltou; desde então, nada de novo.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-13h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-13h33",
+      "slides": [
+        {
+          "title": "A subida fez uma pausa nos 48 mil",
+          "body": "A vela das 12h tocou 48,3 mil e voltou; desde então, nada de novo."
+        },
+        {
+          "title": "US$ 48.218",
+          "body": "Δ1h +0,04% · Δ24h +3,23% · vol 24h 840 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Impulso pela metade: cerca de 36 mi por hora contra 63 mi no pico da manhã, e o estoque de contratos do mesmo tamanho. Smart Money: funding -0,001% + L/S 2,20"
+        },
+        {
+          "title": "A faixa de 48 mil decide o que vem",
+          "body": "Fecho acima de 48,3 mil reabre o caminho a 48,5 mil; recusa devolve o chão de 47,9 mil. Suporte $48.000 (-0,4%) · Resistência $48.287 (+0,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Sobe no dia, encalha na hora",
+          "body": "O preço segue a 0,1% da máxima da sessão, sem força para nenhum lado."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-11h32",
       "date": "2026-12-12",
       "time": "11h32",
