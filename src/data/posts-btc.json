@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-19h34",
+      "date": "2026-12-12",
+      "time": "19h34",
+      "hook": "A hora que faltava chegou: o preço atravessou os 48 mil às 18h e a leitura seguinte não devolveu nada. O número que limitava a tarde virou referência por baixo. O dia já acumula alta de 2,9%.",
+      "caption": "Duas leituras seguidas acima do redondo, com máxima em 48,2 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-19h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-19h34",
+      "slides": [
+        {
+          "title": "Do outro lado dos 48 mil",
+          "body": "Duas leituras seguidas acima do redondo, com máxima em 48,2 mil."
+        },
+        {
+          "title": "US$ 48.117",
+          "body": "Δ1h +0,42% · Δ24h +2,85% · vol 24h 766 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Redondo de 48 mil superado às 18h e confirmado às 19h · funding +0,005% · L/S 2,09 engrossando: quase todo mundo do mesmo lado",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Sobrou pouco acima",
+          "body": "Acima de 48.252 (+0,3%) resta o topo do dia, 48.288 · atrás, o degrau de 47.987 (-0,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-16h31",
       "date": "2026-12-12",
       "time": "16h31",
