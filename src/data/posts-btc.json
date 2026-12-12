@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-15h32",
+      "date": "2026-12-12",
+      "time": "15h32",
+      "hook": "Desta vez não teve volta: os 48 mil ficaram lá em cima e o BTC terminou a tarde colado em 47,7 mil, onde a venda parou de empurrar. A queda vem de quem estava comprado e quis sair, não de aposta nova contra. O dia ainda rende 1,8%.",
+      "caption": "Topos da tarde cada vez mais baixos desde 48,3 mil; a última parada foi em cima de 47,6 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-15h32",
+      "slides": [
+        {
+          "title": "A escada desce um degrau por hora",
+          "body": "Topos da tarde cada vez mais baixos desde 48,3 mil; a última parada foi em cima de 47,6 mil."
+        },
+        {
+          "title": "US$ 47.686",
+          "body": "Δ1h -0,33% · Δ24h +1,83% · vol 24h 825 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Contratos em aberto caíram 0,4% na hora junto com o preço: desmonte de posições compradas · funding +0,005% · L/S 2,04",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O que muda o quadro",
+          "body": "Voltar acima de 47,9 mil mira o redondo de 48,0; perder 47,6 mil encaminha a 47,5 e 47,4",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-14h33",
       "date": "2026-12-12",
       "time": "14h33",
