@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-11-23h31",
+      "date": "2026-12-11",
+      "time": "23h31",
+      "hook": "O empurrão que levou o bitcoin aos 47 mil na sexta à noite perdeu força na porta de 47,6 mil. A última hora quase não mexeu no preço, colado no teto do dia, enquanto a multidão de contratos comprados seguia crescendo.",
+      "caption": "Preço travado a um passo do limite de 24h depois de três pernas de alta.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-11-23h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-11-23h31",
+      "slides": [
+        {
+          "title": "A alta parou na porta dos 47,6 mil",
+          "body": "Preço travado a um passo do limite de 24h depois de três pernas de alta."
+        },
+        {
+          "title": "US$ 47.416",
+          "body": "Δ1h -0,02% · Δ24h +0,59% · vol 24h 1,25 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Três pernas de alta e o preço sem passar do limite do dia. Contratos: funding -0,004% e L/S 2,56, subindo."
+        },
+        {
+          "title": "Decisão em 47,6 mil",
+          "body": "Acima disso com volume, espaço até 48 mil; abaixo de 47 mil, volta à faixa de 46,7 a 46,8 mil. Suporte $47.000 (-0,9%) · Resistência $47.600 (+0,4%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Contratos no topo",
+          "body": "O estoque de contratos abertos está em 108 mil BTC, cerca de US$ 5,1 bi, em máxima do dia.",
+          "source": "https://www.coinglass.com/bitcoin"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-21h31",
       "date": "2026-12-11",
       "time": "21h31",
