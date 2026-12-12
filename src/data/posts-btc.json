@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-08h33",
+      "date": "2026-12-12",
+      "time": "08h33",
+      "hook": "O bitcoin passou a manhã subindo degrau por degrau e chega à terceira visita ao teto de 47,9 mil. Desta vez o dinheiro novo voltou: o estoque de contratos em aberto subiu junto com o preço, algo que faltava nas tentativas anteriores. O volume é o que ainda não apareceu.",
+      "caption": "Preço acima do limite que segurou ontem à noite, com contratos em aberto voltando a subir.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-08h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-08h33",
+      "slides": [
+        {
+          "title": "Terceira visita ao teto de 47,9 mil",
+          "body": "Preço acima do limite que segurou ontem à noite, com contratos em aberto voltando a subir."
+        },
+        {
+          "title": "US$ 47.719",
+          "body": "Δ1h +0,08% · Δ24h +2,13% · vol 24h 1,10 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Cinco velas de 1h fechando em alta, uma depois da outra, sem passar do teto do dia. Funding -0,002%, neutro; L/S 2,32, a multidão segue comprada."
+        },
+        {
+          "title": "O volume decide a hora",
+          "body": "Acima disso com volume, caminho à faixa de 48 mil; sem força, o degrau de 47,4 mil continua segurando o recuo. Suporte $47.400 (-0,7%) · Resistência $47.900 (+0,4%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Dinheiro novo de volta",
+          "body": "São 108,2 mil BTC em contratos em aberto, uns US$ 5,2 bi. Na última hora o número cresceu 0,3%, acompanhando o preço.",
+          "source": "https://www.coinglass.com/bitcoin"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-23h31",
       "date": "2026-12-11",
       "time": "23h31",
