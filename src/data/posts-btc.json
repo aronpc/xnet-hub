@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-11h32",
+      "date": "2026-12-12",
+      "time": "11h32",
+      "hook": "A confirmação que a manhã pedia chegou: a vela das 11h acelerou até 48,2 mil, máxima do dia, e o preço segue acima do piso antigo de 47,9 mil com o maior ritmo de negócios da sessão. Desta vez o dinheiro novo veio junto, com os contratos em aberto subindo na mesma hora em que o preço subiu.",
+      "caption": "A vela das 11h trouxe volume e dinheiro novo junto, o que faltava nas subidas de ontem.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-11h32",
+      "slides": [
+        {
+          "title": "O bitcoin passou dos 48 mil e ficou",
+          "body": "A vela das 11h trouxe volume e dinheiro novo junto, o que faltava nas subidas de ontem."
+        },
+        {
+          "title": "US$ 48.147",
+          "body": "Δ1h +0,65% · Δ24h +3,37% · vol 24h 1,00 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Máxima do dia em $48.215, com ritmo de $63 mi/h na hora (o dobro do mínimo de $30 mi/h). Smart Money: funding -0,001% + L/S 2,29 (multidão comprada)"
+        },
+        {
+          "title": "Segurar os 48 mil",
+          "body": "Fechamento firme com ritmo forte encaminha à faixa de 48,5 mil; recusa devolve ao piso de 47,9 mil. Suporte $47.960 (-0,4%) · Resistência $48.215 (+0,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Primeira hora acima da nova faixa",
+          "body": "Preço e contratos em aberto subindo juntos pela primeira vez no dia."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-10h32",
       "date": "2026-12-12",
       "time": "10h32",
