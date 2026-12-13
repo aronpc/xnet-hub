@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-15h32",
+      "date": "2026-12-13",
+      "time": "15h32",
+      "hook": "Duas horas atrás, a leitura do intraday ainda apontava queda. Às 15h32, aponta alta: o Bitcoin opera a 48,0 mil dólares, subiu 0,42% na última hora e voltou ao meio da faixa de 24 horas. A tarde escolheu um lado.",
+      "caption": "Leitura das 15h32 em alta; preço de 48,0 mil dólares no meio da faixa de 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-15h32",
+      "slides": [
+        {
+          "title": "De queda a alta em duas horas",
+          "body": "Leitura das 15h32 em alta; preço de 48,0 mil dólares no meio da faixa de 24 horas."
+        },
+        {
+          "title": "US$ 48,0 mil",
+          "body": "Δ1h +0,42% · Δ24h +0,63% · vol 24h 770 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "O preço voltou ao meio da faixa de 24 horas, entre 47,4 e 48,7 mil · Smart Money: funding +0,003% + L/S 2,12",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A próxima marca é 48,5 mil",
+          "body": "Acima dela, 49,0 mil; abaixo de 47,0, a referência passa a ser 46,5. Estão a +1,0% e -2,2% do preço de agora.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-14h30",
       "date": "2026-12-13",
       "time": "14h30",
