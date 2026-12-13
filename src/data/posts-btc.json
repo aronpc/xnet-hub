@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-19h30",
+      "date": "2026-12-13",
+      "time": "19h30",
+      "hook": "A alta do meio da tarde não durou. Às 19h30 o Bitcoin opera a 47,7 mil dólares, caiu 0,49% na última hora e voltou à parte de baixo do intervalo de 24 horas (47,4 a 48,7 mil).",
+      "caption": "Leitura das 19h30 em baixa; preço de 47,7 mil dólares no terço inferior do intervalo de 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-19h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-19h30",
+      "slides": [
+        {
+          "title": "O ensaio de alta acabou embaixo",
+          "body": "Leitura das 19h30 em baixa; preço de 47,7 mil dólares no terço inferior do intervalo de 24 horas."
+        },
+        {
+          "title": "US$ 47,7 mil",
+          "body": "Δ1h -0,49% · Δ24h +0,34% · vol 24h 778 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Seis fechamentos de 1h em queda desde 48,0 mil, sem reação até agora · Smart Money: funding +0,004% + L/S 2,10",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O dia ainda cabe entre 47,0 e 48,5 mil",
+          "body": "Referência de baixo a -1,5% · de cima a +1,7% · além delas, 46,5 e 49,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-16h31",
       "date": "2026-12-13",
       "time": "16h31",
