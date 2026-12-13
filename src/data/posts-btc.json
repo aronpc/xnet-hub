@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-21h33",
+      "date": "2026-12-12",
+      "time": "21h33",
+      "hook": "A vela das 20h foi a mais negociada do dia e deixou o preço em 47,4 mil. A resposta veio morna: repique até 47,8 mil em vela vazia, com um quarto do volume da hora anterior. A definição ficou para depois.",
+      "caption": "Da mínima de 47,4 mil, o preço já voltou a 47,7 mil, sem pressa e sem volume.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-21h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-21h33",
+      "slides": [
+        {
+          "title": "A queda parou no meio do caminho",
+          "body": "Da mínima de 47,4 mil, o preço já voltou a 47,7 mil, sem pressa e sem volume."
+        },
+        {
+          "title": "US$ 47.719",
+          "body": "Δ1h +0,41% · Δ24h +1,02% · vol 24h 723 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique em volume seco e pressão vendedora perdendo gás; contratos em aberto pararam de cair · Smart Money: funding +0,001% + L/S 2,10",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Trancado entre 47,4 e 48 mil",
+          "body": "O fundo do tombo das 20h está a -0,7%; a marca de 47.987 (+0,6%) guarda a entrada dos 48 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-20h33",
       "date": "2026-12-12",
       "time": "20h33",
