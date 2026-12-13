@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-07h33",
+      "date": "2026-12-13",
+      "time": "07h33",
+      "hook": "O empate das quatro da manhã não durou. O Bitcoin perdeu os 48 mil e escorregou até 47,8 mil, devolvendo quase toda a alta do dia. E a queda veio de dentro: dois terços das posições abertas no mercado ainda eram de compra, e foi essa multidão presa que alimentou o movimento.",
+      "caption": "Queda de quase 1% na última hora; preço na parte de baixo da faixa do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-07h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-07h33",
+      "slides": [
+        {
+          "title": "O empate virou queda",
+          "body": "Queda de quase 1% na última hora; preço na parte de baixo da faixa do dia."
+        },
+        {
+          "title": "US$ 47.810",
+          "body": "Δ1h -0,94% · Δ24h +0,17% · vol 24h 730 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A quebra dos 48 mil puxou a queda da última hora e a pressão segue · Smart Money: funding +0,0012% + L/S 2,03",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O chão de 47,4 mil",
+          "body": "Suporte 47.400 (-0,8%) · Resistência 48.200 (+1,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-04h32",
       "date": "2026-12-13",
       "time": "04h32",
