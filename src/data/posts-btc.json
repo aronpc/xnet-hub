@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-11h33",
+      "date": "2026-12-13",
+      "time": "11h33",
+      "hook": "A queda da manhã não foi além dos 47 e poucos mil. O Bitcoin parou de descer lá pelas oito e dali não saiu: variação de 0,15% na última hora, preço na parte de baixo da faixa do dia. O que mudou foi quem paga a conta. Agora, quem aposta contra é que desembolsa as horas.",
+      "caption": "Quatro horas sem direção; o preço não saiu do fundo da faixa de 24h.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-11h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-11h33",
+      "slides": [
+        {
+          "title": "A queda ficou nos 47 e poucos",
+          "body": "Quatro horas sem direção; o preço não saiu do fundo da faixa de 24h."
+        },
+        {
+          "title": "US$ 47.843",
+          "body": "Δ1h +0,15% · Δ24h -0,53% · vol 24h 719 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A pressão da manhã perdeu força no fundo da faixa · Smart Money: funding -0,000% + L/S 2,19",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "48,5 pra cima, 47 pra baixo",
+          "body": "Faixa do dia entre 47.000 (-1,7%) e 48.500 (+1,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-07h33",
       "date": "2026-12-13",
       "time": "07h33",
