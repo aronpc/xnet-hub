@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-04h32",
+      "date": "2026-12-13",
+      "time": "04h32",
+      "hook": "O salto das duas da manhã deixou o Bitcoin em 48,5 mil, encostado no teto do dia. Desde então, nada: não passou dos 48,7 mil, mas também não devolveu nada do que ganhou. Um empate, por enquanto, com o dia fechado em alta de 2%.",
+      "caption": "Δ24h +2,08% e preço a um passo do topo das últimas 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-04h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-04h32",
+      "slides": [
+        {
+          "title": "Empurrão parou, ganho ficou",
+          "body": "Δ24h +2,08% e preço a um passo do topo das últimas 24 horas."
+        },
+        {
+          "title": "US$ 48.532",
+          "body": "Δ1h -0,10% · Δ24h +2,08% · vol 24h 696 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O impulso das 02h perdeu força ao encostar no topo; a alta do dia segue de pé · Smart Money: funding +0,000% + L/S 2,07",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Passar dos 48,7 mil",
+          "body": "Chão do dia 48.250 (-0,6%) · Teto 48.750 (+0,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-02h36",
       "date": "2026-12-13",
       "time": "02h36",
