@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-12-20h33",
+      "date": "2026-12-12",
+      "time": "20h33",
+      "hook": "A passagem pelos 48 mil durou pouco mais de duas horas. Na leitura das 20h33 o preço já está quase 500 dólares abaixo, depois da hora mais negociada do dia: queda de 1,2%, com mínima em 47,4 mil.",
+      "caption": "A hora das 20h movimentou 43,8 milhões de dólares e o preço voltou a 47,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-12-20h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-12-20h33",
+      "slides": [
+        {
+          "title": "Os 48 mil não duraram a noite",
+          "body": "A hora das 20h movimentou 43,8 milhões de dólares e o preço voltou a 47,5 mil."
+        },
+        {
+          "title": "US$ 47.522",
+          "body": "Δ1h -1,24% · Δ24h +1,37% · vol 24h 763 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A cada mínima, mais quem estava comprado é obrigado a sair; contratos em aberto recuam 0,8% na hora · funding +0,003% · L/S 2,10",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Primeiro teste em 47,4 mil",
+          "body": "A mínima da hora está a -0,2%; para cima, a marca a reconquistar é 47.987 (+1,0%), na boca dos 48 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-19h34",
       "date": "2026-12-12",
       "time": "19h34",
