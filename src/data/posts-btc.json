@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-14h30",
+      "date": "2026-12-13",
+      "time": "14h30",
+      "hook": "A leitura de queda das 13h31 não vingou. Às 14h30 o Bitcoin segue em 47,8 mil, com alta de 0,22% na última hora, e o viés voltou ao neutro. O dia ainda não escolheu lado.",
+      "caption": "Leitura das 14h30 de volta ao neutro; o preço segue em 47,8 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-14h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-14h30",
+      "slides": [
+        {
+          "title": "A queda durou uma hora",
+          "body": "Leitura das 14h30 de volta ao neutro; o preço segue em 47,8 mil."
+        },
+        {
+          "title": "US$ 47,8 mil",
+          "body": "Δ1h +0,22% · Δ24h +0,32% · vol 24h 757 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda da 13h31 não se confirmou e o viés volta ao neutro · Smart Money: funding +0,002% + L/S 2,08",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Dois números: 49,0 e 46,5",
+          "body": "Se passar de 48,5 mil, o próximo é 49,0; se cair de 47,0, 46,5. Ficam a +1,4% e -1,7% do preço.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-13h31",
       "date": "2026-12-13",
       "time": "13h31",
