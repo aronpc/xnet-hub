@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-22h31",
+      "date": "2026-12-13",
+      "time": "22h31",
+      "hook": "A recuperação das 21h durou menos de uma hora. Às 22h31 o Bitcoin opera a 47,6 mil dólares, colado na mínima das últimas 24 horas, e o viés voltou a apontar para baixo. É também a primeira leitura do dia com funding negativo: esperar pela queda passou a custar.",
+      "caption": "Leitura das 22h31 em baixa; 47,6 mil dólares, a 0,4% do menor preço das últimas 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-22h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-22h31",
+      "slides": [
+        {
+          "title": "Fim de dia encostado na mínima de 24 horas",
+          "body": "Leitura das 22h31 em baixa; 47,6 mil dólares, a 0,4% do menor preço das últimas 24 horas."
+        },
+        {
+          "title": "US$ 47,6 mil",
+          "body": "Δ1h -0,60% · Δ24h -0,70% · vol 24h 776 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço no ponto mais baixo do dia, sem reação até agora · Smart Money: funding -0,001% + L/S 2,14",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "47,0 e 48,5 mil seguem sendo as linhas do dia",
+          "body": "Linha de baixo a -1,3% · linha de cima a +1,9% · rompidas, os próximos números são 46,5 e 49,0 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-21h30",
       "date": "2026-12-13",
       "time": "21h30",
