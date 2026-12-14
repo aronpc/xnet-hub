@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-14h32",
+      "date": "2026-12-14",
+      "time": "14h32",
+      "hook": "A manhã inteira parada em 46,9 mil acabou em descida lenta: o preço escorregou, passou por baixo de 46,8 mil e agora encosta na mínima do dia, 46,5 mil. Na última hora, -0,7%; no dia, -2,4%.",
+      "caption": "Leitura das 14h32: 46,6 mil dólares, no limite de baixo do corredor.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-14h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-14h32",
+      "slides": [
+        {
+          "title": "Encostou na mínima do dia",
+          "body": "Leitura das 14h32: 46,6 mil dólares, no limite de baixo do corredor."
+        },
+        {
+          "title": "US$ 46,6 mil",
+          "body": "Δ1h -0,7% · Δ24h -2,4% · vol 24h 879 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O corredor de 46,5 a 47,0 mil segue inteiro, mas o peso ficou todo embaixo · Smart Money: funding -0,000% + L/S 2,30",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Tudo se decide na linha de 46,5 mil",
+          "body": "Suporte 46,5 mil (-0,3%) · Resistência 47,0 mil (+0,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-08h34",
       "date": "2026-12-14",
       "time": "08h34",
