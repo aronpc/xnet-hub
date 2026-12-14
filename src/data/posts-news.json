@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-14",
+      "date": "2026-12-14",
+      "hook": "Projetos IA de 14 de dezembro",
+      "caption": "O dia empurra a infra do agente pra dentro de casa: metabusca self-hosted para grounding, música gerada local em peso aberto, skill que substitui asset store para dev de jogo e visão espacial 3D em modelo pequeno.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-14",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-14",
+      "slides": [
+        {
+          "title": "Projetos IA de 14 de dezembro",
+          "body": "O dia empurra a infra do agente pra dentro de casa: metabusca self-hosted para grounding, música gerada local em peso aberto, skill que substitui asset store para dev de jogo e visão espacial 3D em modelo pequeno."
+        },
+        {
+          "title": "Molmo 3: raciocínio espacial 3D em 4B e 8B abertos",
+          "body": "O Allen Institute liberou a família Molmo 3 no Hugging Face, com modelos de 4B e 8B que entendem espaço em 3D, na linha dos pesos abertos compactos.",
+          "source": {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/allenai/Molmo3-8B"
+          }
+        },
+        {
+          "title": "Skill gera sprite de personagem em pixel art de verdade",
+          "body": "A nb3-pixel-character-craft usa o Nano Banana 3 para gerar sprites 2D de personagens com 12 estilos de estúdio, no formato true-pixel. Fez 320 estrelas em 48 horas no GitHub.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+          }
+        },
+        {
+          "title": "RustXNG: metabusca self-hosted para dar grounding ao agente",
+          "body": "Motor de metabusca e grounding montado sobre SearXNG para rodar próprio e alimentar agentes de IA. 184 estrelas em 48 horas.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/sahenjp/RustXNG"
+          }
+        },
+        {
+          "title": "Cidade natal de 144 km² modelada conversando com um Echo Dot",
+          "body": "Engenheiro da Quesma plugou um agente num Echo Dot velho e, só na conversa por voz, modelou e gerou um mundo 3D aberto de 144 km² da própria cidade.",
+          "source": {
+            "label": "Quesma",
+            "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+          }
+        },
+        {
+          "title": "ACE-Music V1 Flash: texto para música rodando local",
+          "body": "Modelo de geração de música por texto em pesos abertos, na versão flash, leve, mostrado no Hacker News com demos rodando na própria máquina.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+          }
+        },
+        {
+          "title": "Superglass: diagramas 2D e 3D que o agente lê e escreve",
+          "body": "Ferramenta de diagramação desenhada para agentes criarem e consumirem diagramas de fábricas de software em 2D e 3D, apresentada em Show HN.",
+          "source": {
+            "label": "superglass.dev",
+            "url": "https://superglass.dev/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A infra do agente está voltando pra casa: busca própria, música local, sprite empacotado em skill e visão espacial em peso aberto. O comum aos repos do dia é tirar intermediário de API do caminho."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-14",
       "date": "2026-12-14",
       "hook": "Panorama IA de 14 de dezembro",
