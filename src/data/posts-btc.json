@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-00h31",
+      "date": "2026-12-14",
+      "time": "00h31",
+      "hook": "A noite passou empatada e a madrugada desempatou para baixo. Às 00h31 o Bitcoin troca de mão a 47,3 mil dólares, 0,7% abaixo da leitura anterior. Depois de horas sem lado, a leitura volta a apontar queda. Faltam 0,6% até os 47,0 mil, o degrau inferior da faixa das últimas 24 horas.",
+      "caption": "Leitura das 00h31 em queda; 47,3 mil dólares, rente ao degrau inferior da faixa de 24 horas (47,1 a 48,7 mil).\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-00h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-00h31",
+      "slides": [
+        {
+          "title": "O empate da noite acabou para baixo",
+          "body": "Leitura das 00h31 em queda; 47,3 mil dólares, rente ao degrau inferior da faixa de 24 horas (47,1 a 48,7 mil)."
+        },
+        {
+          "title": "US$ 47,3 mil",
+          "body": "Δ1h -0,69% · Δ24h -1,53% · vol 24h 844 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço no extremo de baixo da faixa de 24h e venda firme na última hora · Smart Money: funding +0,002% + L/S 2,06",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A 0,6% dos 47,0 mil",
+          "body": "Borda de baixo a -0,6% · borda de cima a +2,5% · níveis seguintes: 46,5 e 49,0 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-23h31",
       "date": "2026-12-13",
       "time": "23h31",
