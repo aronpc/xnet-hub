@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-18h32",
+      "date": "2026-12-14",
+      "time": "18h32",
+      "hook": "O preço encostou quatro vezes na linha de 46,5 mil e ela segurou; no quinto toque, passou por baixo. Nova mínima de 24 horas em 46,1 mil, negociação a 46,3 mil e queda de 3,3% no dia. O total de contratos em aberto cresceu durante a descida, sinal de que o movimento tem participação.",
+      "caption": "Leitura das 18h32: 46,3 mil dólares, do lado de baixo da linha de 46,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-18h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-18h32",
+      "slides": [
+        {
+          "title": "Cedeu na quinta tentativa",
+          "body": "Leitura das 18h32: 46,3 mil dólares, do lado de baixo da linha de 46,5 mil."
+        },
+        {
+          "title": "US$ 46,3 mil",
+          "body": "Δ1h -0,4% · Δ24h -3,3% · vol 24h 965 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Perdeu a linha de 46,5 mil depois de quatro defesas e marcou mín 24h em 46,1 mil · Smart Money: L/S 2,33 · OI 106,3 mil BTC em alta",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A linha perdida agora é o teto",
+          "body": "Suporte 46,1 mil (-0,4%) · Resistência 46,5 mil (+0,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-17h31",
       "date": "2026-12-14",
       "time": "17h31",
