@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-14",
+      "date": "2026-12-14",
+      "hook": "Panorama IA de 14 de dezembro",
+      "caption": "Dia de técnica contra macro. De um lado, agentes reescrevendo codebase do zero e uma campanha de malware que mira exatamente o agente que instala pacote. Do outro, a Anthropic entrando no Nasdaq 100, enfermeiros em aviso de greve e preço de computador em alta recorde.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-14",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-14",
+      "slides": [
+        {
+          "title": "Panorama IA de 14 de dezembro",
+          "body": "Dia de técnica contra macro. De um lado, agentes reescrevendo codebase do zero e uma campanha de malware que mira exatamente o agente que instala pacote. Do outro, a Anthropic entrando no Nasdaq 100, enfermeiros em aviso de greve e preço de computador em alta recorde."
+        },
+        {
+          "title": "Mais de 300 pacotes falsos mirando agentes de código",
+          "body": "A Air Security documentou a campanha AI Hulud: pacotes typosquat no npm e no PyPI feitos para enganar agentes de código no momento de instalar dependência. A campanha está viva, com variantes novas surgindo todo dia.",
+          "source": {
+            "label": "Air Security",
+            "url": "https://www.air.security/blog-posts/ai-hulud"
+          }
+        },
+        {
+          "title": "A IA gera uma internet pública nova a cada 15 dias",
+          "body": "Pesquisa da sid.ai comparou o volume de texto gerado por LLMs com o corpus público indexado da web: a saída dos modelos equivale a uma internet pública inteira a cada 15 dias.",
+          "source": {
+            "label": "sid.ai",
+            "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+          }
+        },
+        {
+          "title": "Nanolize: agentes reconstroem o codebase e cortam até 59%",
+          "body": "Método open-source do NVIDIA Labs reconstrói codebase inchado a partir dos requisitos, em vez de refatorar no lugar. Média de 45 a 59% de código a menos em 23 repositórios reescritos, com 1.318 checks fixos passando. No Detectron2, os agentes gastaram 36,5% menos tokens para entender o código.",
+          "source": {
+            "label": "The Decoder",
+            "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch"
+          }
+        },
+        {
+          "title": "Clout de Jensen Huang atrasou investigações de exportação",
+          "body": "Fontes de dentro do Commerce Department contaram à CBS que a relação do CEO da NVIDIA com o governo levou a agência a desacelerar investigações de controle de exportação envolvendo a China.",
+          "source": {
+            "label": "CBS News",
+            "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/"
+          }
+        },
+        {
+          "title": "Anthropic entra no Nasdaq 100; CoreWeave sai",
+          "body": "No rebalanceio anual do índice, a Anthropic entra na lista e a CoreWeave deixa, segundo a Bloomberg. A empresa tinha aberto IPO em novembro, a US$ 83 por ação.",
+          "source": {
+            "label": "AI Tools Recap",
+            "url": "https://www.aitoolsrecap.com/Blog/ai-news-december-13-2026"
+          }
+        },
+        {
+          "title": "Enfermeiros do Kaiser preparam greve por causa da IA",
+          "body": "Enfermeiros do Kaiser Permanente entraram em aviso de greve com a adoção de IA na assistência como pauta central, reporta a Fox40.",
+          "source": {
+            "label": "Fox40",
+            "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A técnica passou a mirar o próprio agente: malware no elo de instalação de dependência de um lado, método que reescreve código em vez de empilhar refatoração do outro. No macro, IA vira pauta de índice financeiro, de greve e de inflação de eletrônico."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-11",
       "date": "2026-12-11",
       "hook": "Skills e MCP em 11 de dezembro",
