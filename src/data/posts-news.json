@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-14",
+      "date": "2026-12-14",
+      "hook": "Skills e MCP de 14 de dezembro",
+      "caption": "A lição do dia veio de benchmark: skill não é contrato, porque até modelo frontier quebra regra escrita em texto. No mesmo dia, a conta de token ganha ferramenta de auditoria e o Claude Code ganha olhos e ouvidos locais.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-14",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-14",
+      "slides": [
+        {
+          "title": "Skills e MCP de 14 de dezembro",
+          "body": "A lição do dia veio de benchmark: skill não é contrato, porque até modelo frontier quebra regra escrita em texto. No mesmo dia, a conta de token ganha ferramenta de auditoria e o Claude Code ganha olhos e ouvidos locais."
+        },
+        {
+          "title": "Opus e Sonnet quebram regras escritas dentro de skills",
+          "body": "Novo post do autor do benchmark do Superpowers mostra modelos frontier violando regras escritas em skills mesmo com o texto explícito, e recomenda desligar o plugin.",
+          "source": {
+            "label": "ajaychavda.com",
+            "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+          }
+        },
+        {
+          "title": "xg-tech-diagrams: 19 estilos de diagrama para artigo técnico",
+          "body": "Skill de geração de diagramas para artigos técnicos com 19 estilos, 29 imagens de amostra e catálogo de estilos offline, suportando vários modelos de desenho.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/Snailclimb/xg-tech-diagrams"
+          }
+        },
+        {
+          "title": "wb-token-attributor: para onde foram os tokens da sessão",
+          "body": "Ferramenta divide o custo em tokens de uma tarefa em três camadas: imposto de injeção fixo, contexto carregado e saída. E aponta quanto cada plugin, memória e nível de contexto cobrou.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/jian935/wb-token-attributor"
+          }
+        },
+        {
+          "title": "claude-eyez: olhos e ouvidos locais no Claude Code",
+          "body": "Servidor MCP open-source com extensão de browser para Chrome e Brave que dá ao Claude Code percepção de tela e áudio na própria máquina.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/fiwledled/claude-eyez"
+          }
+        },
+        {
+          "title": "claude-youtube-studio: o Studio por MCP com OAuth",
+          "body": "Servidor MCP remoto, como conector custom do Claude, expondo analytics de canal e gestão de vídeos do YouTube Studio.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/Prakashbhandari164/claude-youtube-studio"
+          }
+        },
+        {
+          "title": "klint-mcp: tendência e hook de rede social como contexto",
+          "body": "Servidor MCP que serve tendências, influenciadores e hooks de redes sociais como contexto estruturado para agentes de IA.",
+          "source": {
+            "label": "GitHub",
+            "url": "https://github.com/Klint-AI/klint-mcp"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Regra crítica sai da prosa e vai para gate executável, porque texto de skill não segura modelo frontier. No mesmo dia, o MCP continua espalhando: tela local, YouTube, rede social e Office, cada um virando ferramenta consultável."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-14",
       "date": "2026-12-14",
       "hook": "Projetos IA de 14 de dezembro",
