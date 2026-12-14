@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-21h30",
+      "date": "2026-12-13",
+      "time": "21h30",
+      "hook": "A onda de venda das 20h parou em 47,6 mil e devolveu o preço ao centro do intervalo. Às 21h30 o Bitcoin opera a 47,9 mil dólares, quase no mesmo ponto de 24 horas atrás (+0,02%), agora com viés de alta.",
+      "caption": "Leitura das 21h30 em alta; preço de 47,9 mil dólares no meio da faixa de 24 horas (47,4 a 48,7 mil).\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-21h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-21h30",
+      "slides": [
+        {
+          "title": "Vaivém o dia todo, saldo quase zero",
+          "body": "Leitura das 21h30 em alta; preço de 47,9 mil dólares no meio da faixa de 24 horas (47,4 a 48,7 mil)."
+        },
+        {
+          "title": "US$ 47,9 mil",
+          "body": "Δ1h +0,38% · Δ24h +0,02% · vol 24h 736 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Retorno ao meio da faixa depois da rejeição em 47,6 mil · Smart Money: funding +0,001% + L/S 2,13",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Duas marcas mandaram no dia: 47,0 e 48,5 mil",
+          "body": "Marca de baixo a -1,9% · marca de cima a +1,3%",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-19h30",
       "date": "2026-12-13",
       "time": "19h30",
