@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-17h31",
+      "date": "2026-12-14",
+      "time": "17h31",
+      "hook": "O preço voltou quatro vezes em cinco horas à mínima das últimas 24 horas, 46,5 mil, e ela segue de pé. Só que cada repique para num degrau mais baixo. O dia acumula queda de 3,0%; a última hora, 0,3%.",
+      "caption": "Leitura das 17h31: 46,5 mil dólares, colado na mínima de 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-17h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-17h31",
+      "slides": [
+        {
+          "title": "A mínima aguenta, os topos descem",
+          "body": "Leitura das 17h31: 46,5 mil dólares, colado na mínima de 24 horas."
+        },
+        {
+          "title": "US$ 46,5 mil",
+          "body": "Δ1h -0,3% · Δ24h -3,0% · vol 24h 922 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Cada repique do dia parou mais baixo que o anterior (46,9 → 46,8 mil), com acumulado de -3% · Smart Money: funding +0,009% + L/S 2,32",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Quatro testes na mesma linha",
+          "body": "Suporte 46,5 mil (-0,1%) · Resistência 46,9 mil (+0,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-14h32",
       "date": "2026-12-14",
       "time": "14h32",
