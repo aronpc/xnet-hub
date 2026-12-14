@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-13-23h31",
+      "date": "2026-12-13",
+      "time": "23h31",
+      "hook": "A venda da noite não venceu o dia. Às 23h31 o Bitcoin opera em 47,6 mil dólares, o mesmo preço de uma hora atrás, e a leitura abandonou a baixa. Quem apostava contra segue pagando pela aposta, e a queda, essa não veio. O dia termina em clima de cautela, sem convicção para nenhum lado.",
+      "caption": "Leitura das 23h31 lateral; 47,6 mil dólares, na parte de baixo da faixa de 24 horas (47,1 a 48,7 mil).\n\nLeia: https://xbtc.aronpc.dev/#2026-12-13-23h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-13-23h31",
+      "slides": [
+        {
+          "title": "A baixa perdeu força; o preço nem saiu do lugar",
+          "body": "Leitura das 23h31 lateral; 47,6 mil dólares, na parte de baixo da faixa de 24 horas (47,1 a 48,7 mil)."
+        },
+        {
+          "title": "US$ 47,6 mil",
+          "body": "Δ1h +0,05% · Δ24h -0,49% · vol 24h 810 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Uma hora sem movimento e nenhum lado confirmado · Smart Money: funding -0,000% + L/S 2,09",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Nada de novo fora de 47,0 a 48,5 mil",
+          "body": "Borda de baixo a -1,3% · borda de cima a +1,8% · depois delas, 46,5 e 49,0 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-22h31",
       "date": "2026-12-13",
       "time": "22h31",
