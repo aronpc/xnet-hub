@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-03h32",
+      "date": "2026-12-14",
+      "time": "03h32",
+      "hook": "O preço encostou na mínima de 24 horas, 47,1 mil dólares, e voltou. Às 03h32 o Bitcoin negocia a 47,5 mil, em alta de 0,38% na hora, e a leitura volta ao neutro depois de uma hora apontando queda. No dia, ainda negativo em 2,21%.",
+      "caption": "Leitura das 03h32 neutra: 47,5 mil dólares, depois de segurar a mínima de 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-03h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-03h32",
+      "slides": [
+        {
+          "title": "De volta ao meio da faixa",
+          "body": "Leitura das 03h32 neutra: 47,5 mil dólares, depois de segurar a mínima de 24 horas."
+        },
+        {
+          "title": "US$ 47,5 mil",
+          "body": "Δ1h +0,38% · Δ24h -2,21% · vol 24h 810 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Mínima de 24h testada e segurada, preço de volta ao centro da faixa · Smart Money: funding +0,003% + L/S 2,20",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A faixa apertou para 47,0 a 48,0 mil",
+          "body": "Borda de baixo a -1,0% · borda de cima a +1,1% · níveis seguintes: 46,5 e 48,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura atualizada de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-00h31",
       "date": "2026-12-14",
       "time": "00h31",
