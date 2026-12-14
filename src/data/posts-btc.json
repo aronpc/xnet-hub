@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-08h34",
+      "date": "2026-12-14",
+      "time": "08h34",
+      "hook": "A pressão vendedora da madrugada deu uma trégua: há três leituras o Bitcoin fica em 46,9 mil dólares, sem cair abaixo de 46,8 mil e sem passar de 47,0 mil, um intervalo de apenas 200 pontos. Na última hora, +0,1%; no dia, -1,91%.",
+      "caption": "Leitura das 08h34: 46,9 mil dólares, na espera de uma direção.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-08h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-08h34",
+      "slides": [
+        {
+          "title": "Três horas no mesmo lugar",
+          "body": "Leitura das 08h34: 46,9 mil dólares, na espera de uma direção."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h +0,1% · Δ24h -1,91% · vol 24h 790 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço preso entre 46,8 e 47,0 mil, sem escolher lado · Smart Money: funding +0,005% + L/S 2,09",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A faixa estreitou para 46,8 a 47,0 mil",
+          "body": "Suporte 46,8 mil (-0,2%) · Resistência 47,0 mil (+0,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-06h32",
       "date": "2026-12-14",
       "time": "06h32",
