@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-04h32",
+      "date": "2026-12-14",
+      "time": "04h32",
+      "hook": "A recuperação das 03h durou pouco: às 04h32 o Bitcoin opera a 47,3 mil dólares, caindo 0,42% na hora, e a leitura volta a apontar queda. No dia, -1,84%.",
+      "caption": "Leitura das 04h32 em queda: 47,3 mil dólares, de novo no trecho mais baixo do intervalo do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-04h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-04h32",
+      "slides": [
+        {
+          "title": "O repique durou uma hora",
+          "body": "Leitura das 04h32 em queda: 47,3 mil dólares, de novo no trecho mais baixo do intervalo do dia."
+        },
+        {
+          "title": "US$ 47,3 mil",
+          "body": "Δ1h -0,42% · Δ24h -1,84% · vol 24h 792 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço colado na linha de baixo do intervalo de 24h, sem força pra se afastar · Smart Money: funding +0,003% + L/S 2,17",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "47,0 mil é o número da próxima hora",
+          "body": "Suporte 47,0 mil (-0,6%) · Resistência 48,0 mil (+1,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura nova a cada hora, direto do intraday."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-03h32",
       "date": "2026-12-14",
       "time": "03h32",
