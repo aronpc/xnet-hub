@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-06h32",
+      "date": "2026-12-14",
+      "time": "06h32",
+      "hook": "A mínima de 24 horas, que tinha aguentado o teste das 03h, cedeu na madrugada: entre 04h32 e 06h32 o preço passou de 47,3 para 46,9 mil dólares, grudado no fundo das últimas 24 horas, e o termômetro de sentimento marcou 6 de 100, a zona de medo extremo. Na última hora, -0,45%; no dia, -1,75%.",
+      "caption": "Leitura das 06h32 em queda: 46,9 mil dólares, no andar de baixo do intervalo de 24h (46,8 a 48,2 mil).\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-06h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-06h32",
+      "slides": [
+        {
+          "title": "Segurou às 03h, cedeu às 06h",
+          "body": "Leitura das 06h32 em queda: 46,9 mil dólares, no andar de baixo do intervalo de 24h (46,8 a 48,2 mil)."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h -0,45% · Δ24h -1,75% · vol 24h 828 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Mínimas do dia renovadas sem reação por enquanto · Smart Money: funding +0,003% + L/S 2,04",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "As bordas caíram: 46,5 e 48,0 mil",
+          "body": "Suporte 46,5 mil (-0,8%) · Resistência 48,0 mil (+2,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Cada hora tem leitura nova."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-04h32",
       "date": "2026-12-14",
       "time": "04h32",
