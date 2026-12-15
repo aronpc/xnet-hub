@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-21h32",
+      "date": "2026-12-15",
+      "time": "21h32",
+      "hook": "O dia de altas cada vez mais discretas terminou em queda. O preço perdeu os 45,3 mil nas últimas horas e encostou na linha dos 45 mil, o piso que segura o movimento. É esse piso que está em teste na leitura das 21h32.",
+      "caption": "Leitura das 21h32: o degrau de 45,3 mil cedeu e o preço encosta no fundo da faixa do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-21h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-21h32",
+      "slides": [
+        {
+          "title": "Quatro horas de topos mais baixos, e a queda chegou",
+          "body": "Leitura das 21h32: o degrau de 45,3 mil cedeu e o preço encosta no fundo da faixa do dia."
+        },
+        {
+          "title": "US$ 45.228",
+          "body": "Δ1h -0,27% · Δ24h -2,46% · vol 24h 1,99 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Tops da hora em queda há quatro leituras e o degrau de 45,3 mil cedeu · Smart Money: funding +0,0100% + L/S 2,46",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "O piso da faixa está em teste",
+          "body": "Suporte $45.018 (-0,5%) · Resistência $45.475 (+0,5%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Contratos abertos subindo na queda",
+          "body": "110 mil BTC em posições abertas, com mais apostas na alta do que na baixa (2,46, máxima do dia)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-17h32",
       "date": "2026-12-15",
       "time": "17h32",
