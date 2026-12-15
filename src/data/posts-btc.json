@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-00h32",
+      "date": "2026-12-15",
+      "time": "00h32",
+      "hook": "A trégua durou pouco. Depois de duas visitas às 45 mil durante a noite, o preço voltou a cair e agora opera a 45,3 mil, encostado na marca que vinha segurando o movimento. No dia, a queda soma 4,2%.",
+      "caption": "Leitura das 00h32: topos mais baixos e preço de volta perto das 45 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-00h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-00h32",
+      "slides": [
+        {
+          "title": "A queda aperta de novo",
+          "body": "Leitura das 00h32: topos mais baixos e preço de volta perto das 45 mil."
+        },
+        {
+          "title": "US$ 45.306",
+          "body": "Δ1h -0,6% · Δ24h -4,2% · vol 24h 1,13 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Topos e fechamentos em queda, preço colado na mínima da noite · Smart Money: funding +0,0007% + L/S 2,48",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Entre 45,0 e 45,7 mil",
+          "body": "Mínima da noite 45,0 mil (-0,6%) · Topo do repique 45,7 mil (+1,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-21h33",
       "date": "2026-12-14",
       "time": "21h33",
