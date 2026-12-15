@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-03h33",
+      "date": "2026-12-15",
+      "time": "03h33",
+      "hook": "A madrugada não deu trégua: 44,5 mil, que segurava o preço desde ontem, virou barreira, e o BTC fez novo mínimo do dia colado no redondo de 44 mil. São 7,2% de queda nas últimas 24 horas.",
+      "caption": "Leitura das 03h33: fechamentos em sequência (44,7 → 44,4 → 44,1 mil) e a primeira visita do dia ao redondo de 44 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-03h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-03h33",
+      "slides": [
+        {
+          "title": "O redondo de 44 mil em teste",
+          "body": "Leitura das 03h33: fechamentos em sequência (44,7 → 44,4 → 44,1 mil) e a primeira visita do dia ao redondo de 44 mil."
+        },
+        {
+          "title": "US$ 44.045",
+          "body": "Δ1h -1,15% · Δ24h -7,22% · vol 24h 1,39 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O gatilho de queda disparou e 44,5 mil virou teto · Smart Money: funding +0,0100% + L/S 2,57",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O próximo passo depende de 44 mil",
+          "body": "Suporte $44.000 (-0,1%) · Resistência $44.500 (+1,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-02h33",
       "date": "2026-12-15",
       "time": "02h33",
