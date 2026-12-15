@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-13h33",
+      "date": "2026-12-15",
+      "time": "13h33",
+      "hook": "Por volta do meio-dia o Bitcoin perdeu a região de 45 mil e desceu até a casa dos 44,6 mil. Daí em diante, parou: o preço oscila pouco na casa dos 44,9 mil e o total de contratos abertos segue encolhendo, sinal de posições sendo fechadas em vez de apostas novas. Na ponta, o comprador de varejo voltou mais cedo do que o costume.",
+      "caption": "Leitura das 13h33: preço preso entre 44,8 e 45,3 mil, sem pressa de escolher lado.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-13h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-13h33",
+      "slides": [
+        {
+          "title": "A queda encostou em 44,6 mil e parou",
+          "body": "Leitura das 13h33: preço preso entre 44,8 e 45,3 mil, sem pressa de escolher lado."
+        },
+        {
+          "title": "US$ 44.933",
+          "body": "Δ1h +0,11% · Δ24h -4,31% · vol 24h 1,91 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Queda executada até 44,6 mil e preço preso desde então · Smart Money: funding +0,0077% + L/S 2,39"
+        },
+        {
+          "title": "Fechar abaixo de 44,8 mil muda o tom",
+          "body": "Suporte $44.641 (-0,6%) · Resistência $45.292 (+0,8%)"
+        },
+        {
+          "title": "Contratos deixando a mesa",
+          "body": "Total aberto caiu para 108,1 mil BTC · razão long/short subiu de 2,32 para 2,39 · mín 43,7 mil · máx 46,9 mil no dia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-12h32",
       "date": "2026-12-15",
       "time": "12h32",
