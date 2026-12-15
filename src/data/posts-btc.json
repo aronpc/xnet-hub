@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-01h31",
+      "date": "2026-12-15",
+      "time": "01h31",
+      "hook": "Depois de uma noite inteira em cima dos 45 mil, o preço cedeu de madrugada. BTC a 44,8 mil, na menor cotação das últimas 24 horas. No dia, já são 5,3% de queda.",
+      "caption": "Leitura das 01h31: terceiro fechamento por hora seguido no vermelho e preço no menor nível do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-01h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-01h31",
+      "slides": [
+        {
+          "title": "A faixa de 45 mil cedeu",
+          "body": "Leitura das 01h31: terceiro fechamento por hora seguido no vermelho e preço no menor nível do dia."
+        },
+        {
+          "title": "US$ 44.754",
+          "body": "Δ1h -1,2% · Δ24h -5,3% · vol 24h 1,21 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço nas mínimas de 24h e nenhuma reação por perto · Smart Money: funding +0,0029% + L/S 2,54",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "44,5 mil é a linha da hora",
+          "body": "Suporte $44.578 (-0,4%) · Resistência $45.055 (+0,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-00h32",
       "date": "2026-12-15",
       "time": "00h32",
