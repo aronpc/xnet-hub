@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-20h31",
+      "date": "2026-12-14",
+      "time": "20h31",
+      "hook": "O dia já vinha de queda lenta; a noite acelerou. Foram 1,4% só na última hora, e a mínima de 24 horas desceu para 45 mil. O repique alcançou 45,6 mil e não passou daí. No dia, queda de 4,3%, com 1,1 bilhão de dólares negociados nas últimas 24 horas.",
+      "caption": "Leitura das 20h31: 45,6 mil dólares, com a mínima de 24 horas marcada em 45,0 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-20h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-20h31",
+      "slides": [
+        {
+          "title": "A reação parou em 45,6 mil",
+          "body": "Leitura das 20h31: 45,6 mil dólares, com a mínima de 24 horas marcada em 45,0 mil."
+        },
+        {
+          "title": "US$ 45,6 mil",
+          "body": "Δ1h -1,4% · Δ24h -4,3% · vol 24h 1,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Repique contido em 45,6 mil e queda de 4,3% no dia, em degraus · Smart Money: funding +0,004% + L/S 2,54",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "45 mil é o chão do momento",
+          "body": "Suporte 45,0 mil (-1,2%) · Resistência 46,1 mil (+1,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-18h32",
       "date": "2026-12-14",
       "time": "18h32",
