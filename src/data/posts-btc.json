@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-07h32",
+      "date": "2026-12-15",
+      "time": "07h32",
+      "hook": "Poucas horas depois de rondar 43,7 mil, o BTC voltou à casa dos 45 mil, e o medo do mercado segue cravado no extremo. A subida ainda tem endereço conhecido: contrato sendo encerrado, com o total em jogo encolhendo em vez de crescer.",
+      "caption": "Leitura das 07h32: quinto fechamento seguido no verde e o teto do dia agora é 45,4 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-07h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-07h32",
+      "slides": [
+        {
+          "title": "A recuperação encostou em 45,4 mil",
+          "body": "Leitura das 07h32: quinto fechamento seguido no verde e o teto do dia agora é 45,4 mil."
+        },
+        {
+          "title": "US$ 45.210",
+          "body": "Δ1h +1,30% · Δ24h -3,46% · vol 24h 1,67 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Cinco fechamentos 1h subindo e a marca de 45 mil caiu · Smart Money: funding +0,0075% + L/S 2,80"
+        },
+        {
+          "title": "O teste agora é a faixa de 45,3 a 45,7 mil",
+          "body": "Fechar acima de 45,4 mil abre espaço até 46,4 mil · Perder 44,9 mil devolve 44,4 mil à mesa"
+        },
+        {
+          "title": "Medo no extremo",
+          "body": "F&G em 5 enquanto o preço retoma o topo do dia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-06h34",
       "date": "2026-12-15",
       "time": "06h34",
