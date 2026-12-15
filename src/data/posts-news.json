@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-15",
+      "date": "2026-12-15",
+      "hook": "Skills e MCP de 15 de dezembro",
+      "caption": "O ecossistema de skills amadureceu em padrões: skill que negocia carro por e-mail, designer virando pacote versionado, revisão às cegas antes de publicar. E a cadeia de suprimentos do MCP levou o segundo golpe da semana, agora no canal oficial do Zotero.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-15",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-15",
+      "slides": [
+        {
+          "title": "Skills e MCP de 15 de dezembro",
+          "body": "O ecossistema de skills amadureceu em padrões: skill que negocia carro por e-mail, designer virando pacote versionado, revisão às cegas antes de publicar. E a cadeia de suprimentos do MCP levou o segundo golpe da semana, agora no canal oficial do Zotero."
+        },
+        {
+          "title": "Claude Code 2.1.347: guarda contra rm e skills na nuvem",
+          "body": "O update recusa apagar a pasta home, o disco inteiro ou diretório de sistema com rm, mesmo quando o comando vem dentro de script. Skills passam a ser servidas por MCP servers no Bedrock, Vertex e Foundry, e MCP tasks de longa duração chegam a forks, subagents e apps.",
+          "source": "github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+        },
+        {
+          "title": "Release oficial do Zotero MCP entregava malware",
+          "body": "A distribuição oficial do MCP server do Zotero foi comprometida num ataque de supply chain que entregava malware para Windows e macOS.",
+          "source": {
+            "label": "The Hacker News, 14 dez",
+            "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+          }
+        },
+        {
+          "title": "A skill que negocia seu carro por e-mail",
+          "body": "A car-negotiation-skill transforma a compra de carro em pesquisa mais e-mail para dúzias de concessionárias ao mesmo tempo: puxa incentivos de fábrica, mapeia estoque num raio largo e marca unidades encalhadas. Nasceu de uma compra real e foi generalizada para qualquer marca, modelo e trim.",
+          "source": "github.com/IdentityCop/car-negotiation-skill"
+        },
+        {
+          "title": "xhs-check: revisão às cegas antes de postar",
+          "body": "Skill para criadores do Xiaohongshu que checa vídeo, legendas e capa antes de publicar: OCR local, avaliação às cegas por IA e calibração pelo histórico do próprio canal, para evitar shadowban.",
+          "source": "github.com/oil-oil/xhs-check"
+        },
+        {
+          "title": "estilo-mongarde: estética de autor empacotada",
+          "body": "Skill em PT-BR do Claude Code com o estilo visual de Matheus Mongarde, do ZapFlow OS, para gerar interfaces na mesma identidade.",
+          "source": "github.com/xCONEx/estilo-mongarde"
+        },
+        {
+          "title": "paper-explainer: paper vira explainer narrado",
+          "body": "Plugin do Claude Code que transforma qualquer paper de pesquisa em explainer narrado e animado: leitura, roteiro, narração e animação encadeados num único skill.",
+          "source": "github.com/kamal20122012/paper-explainer"
+        },
+        {
+          "title": "linkedin-agent-skills: playbook de plataforma",
+          "body": "Skills em PT-BR que aplicam melhoria contínua à presença e à prospecção no LinkedIn para agentes de IA.",
+          "source": "github.com/humbertocortezia/linkedin-agent-skills"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skill virou unidade de valor: negocia carro, revisa post antes de publicar e carrega a estética de um autor, tudo versionado como pacote. Enquanto isso, o canal de distribuição do MCP sofreu ataque no release oficial, e pin de versão e conferência de hash viram higiene básica."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-15",
       "date": "2026-12-15",
       "hook": "Projetos IA de 15 de dezembro",
