@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-14-21h33",
+      "date": "2026-12-14",
+      "time": "21h33",
+      "hook": "O dia segue no vermelho, com queda de 4,5%, mas a última hora quase não mexeu: 45,7 mil, variação de 0,1%. A marca das 45 mil foi testada duas vezes nesta noite e seguiu de pé nas duas. A recuperação, por enquanto, para antes das 46,1 mil.",
+      "caption": "Leitura das 21h33: preço em 45,7 mil depois de duas defesas das 45 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-14-21h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-14-21h33",
+      "slides": [
+        {
+          "title": "45,7 mil, e a noite parou de cair",
+          "body": "Leitura das 21h33: preço em 45,7 mil depois de duas defesas das 45 mil."
+        },
+        {
+          "title": "US$ 45,7 mil",
+          "body": "Δ1h +0,1% · Δ24h -4,5% · vol 24h 1,1 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Hora flat depois do tombo; piso duplo em 45,0 mil e teto em 46,1 mil · Smart Money: funding +0,003% + L/S 2,58",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Duas defesas das 45 mil",
+          "body": "Piso 45,0 mil (-1,4%) · Teto 46,1 mil (+1,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-20h31",
       "date": "2026-12-14",
       "time": "20h31",
