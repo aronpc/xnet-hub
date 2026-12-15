@@ -2,6 +2,76 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-15",
+      "date": "2026-12-15",
+      "hook": "Panorama IA de 15 de dezembro",
+      "caption": "O computer use virou produto de massa: a OpenAI colocou o Skydive dentro do ChatGPT e a DeepSeek entregou recurso parecido em modelo aberto com pesos MIT. No mesmo dia, um contrato de 8,6 bilhões de dólares em CPU, provas matemáticas verificadas no MIT e malware no canal oficial de um MCP server.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-15",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-15",
+      "slides": [
+        {
+          "title": "Panorama IA de 15 de dezembro",
+          "body": "O computer use virou produto de massa: a OpenAI colocou o Skydive dentro do ChatGPT e a DeepSeek entregou recurso parecido em modelo aberto com pesos MIT. No mesmo dia, um contrato de 8,6 bilhões de dólares em CPU, provas matemáticas verificadas no MIT e malware no canal oficial de um MCP server."
+        },
+        {
+          "title": "Skydive: o ChatGPT passa a operar a tela",
+          "body": "A nova interface do ChatGPT desktop no macOS transforma palavras em ações: clica, digita e navega nos apps em tempo real, por voz ou texto, com anotações na tela. A OpenAI diz que roda mais de 10 vezes mais rápido que o computer use anterior, empurrado pela família GPT-6.",
+          "source": {
+            "label": "OpenAI, 14 dez",
+            "url": "https://openai.com/index/meet-skydive/"
+          }
+        },
+        {
+          "title": "DeepSeek V4.1-Flash: agente aberto com pesos MIT",
+          "body": "O refresh da linha Flash chama várias tools independentes numa única ida, ganha computer use no desktop, contexto de 1 milhão de tokens e pesos MIT publicados no Hugging Face.",
+          "source": "huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "title": "Cloudflare firma US$ 8,6 bi em CPU para cliente de IA",
+          "body": "Contrato de 7 anos com uma empresa americana de IA que não foi nomeada: US$ 7,9 bilhões em infra dedicada de CPU e mais de US$ 750 milhões em cloud services, conforme filing na SEC.",
+          "source": {
+            "label": "Reuters, 14 dez",
+            "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14"
+          }
+        },
+        {
+          "title": "Provas Lean do Anonymous Claude passam no MIT",
+          "body": "Andrew Sutherland, do MIT, verificou os 15 projetos Lean contra os 41 enunciados publicados por Alpöge: 41 provados de 41, com 100.327 módulos e 14.577.554 linhas de Lean aceitas pelo kernel usando só os 3 axiomas padrão. As provas chegaram obfuscadas de propósito, com timestamps assinados.",
+          "source": {
+            "label": "MIT, 14 dez",
+            "url": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+          }
+        },
+        {
+          "title": "OpenAI fecha novembro 42% abaixo da meta",
+          "body": "Segundo o WSJ, as vendas enterprise terminaram novembro 42% abaixo do alvo interno do quarto trimestre, e publicação ficou cerca de 20% abaixo. A receita anualizada está em US$ 50 bilhões, com corporate subindo 1% ao mês contra 6% do consumer.",
+          "source": {
+            "label": "WSJ, 11 dez",
+            "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+          }
+        },
+        {
+          "title": "Chainalysis compra a Gen Labs por ~US$ 100 milhões",
+          "body": "A Chainalysis adquiriu a israelense Gen Labs, que constrói infraestrutura de blockchain para pagamentos entre agentes de IA e tinha backing da a16z. Foram cerca de US$ 100 milhões em ações, segundo o Calcalist.",
+          "source": {
+            "label": "Calcalist, 14 dez",
+            "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx"
+          }
+        },
+        {
+          "title": "macOS 27.3 cria permissão que quebra automação",
+          "body": "Apps que controlam a interface via acessibilidade vão precisar de uma nova aprovação do usuário. A recall.ai detalhou a mudança: muita automação já instalada para de funcionar depois da atualização.",
+          "source": {
+            "label": "recall.ai, 15 dez",
+            "url": "https://www.recall.ai/blog/ax-app-access"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Computer use virou recurso de produto, no modelo fechado e no aberto na mesma semana. A conta do crescimento apareceu: OpenAI abaixo da meta, compute contratado em CPU e a plataforma criando atrito para o agente que toca a tela."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-14",
       "date": "2026-12-14",
       "hook": "Skills e MCP de 14 de dezembro",
