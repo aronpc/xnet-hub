@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-02h33",
+      "date": "2026-12-15",
+      "time": "02h33",
+      "hook": "A madrugada foi de queda, e o preço acabou passando por baixo de 44,5 mil, o menor valor em 24 horas. Não ficou lá: voltou na mesma hora. BTC a 44,6 mil, com 5,8% no vermelho no dia e muita gente apostando na queda bem embaixo.",
+      "caption": "Leitura das 02h33: o mínimo foi $44.462 e o fechamento da hora voltou acima de 44,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-02h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-02h33",
+      "slides": [
+        {
+          "title": "Passou por baixo e voltou",
+          "body": "Leitura das 02h33: o mínimo foi $44.462 e o fechamento da hora voltou acima de 44,5 mil."
+        },
+        {
+          "title": "US$ 44.559",
+          "body": "Δ1h -0,44% · Δ24h -5,79% · vol 24h 1,32 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Queda viva, mas o primeiro sinal de cansaço apareceu · Smart Money: funding +0,0081% + L/S 2,60",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Dois caminhos a partir daqui",
+          "body": "Suporte $44.462 (-0,2%) · Resistência $45.055 (+1,1%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-01h31",
       "date": "2026-12-15",
       "time": "01h31",
