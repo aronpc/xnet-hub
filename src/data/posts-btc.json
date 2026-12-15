@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-12h32",
+      "date": "2026-12-15",
+      "time": "12h32",
+      "hook": "A região de 45,1 mil segurava o preço de manhã e cedeu na sequência de queda. O BTC negocia agora na casa dos 44,9 mil, com perda de 4,8% no dia. O detalhe: o total de contratos abertos caiu junto com o preço, sinal de posições sendo fechadas, não de apostas novas contra o mercado.",
+      "caption": "Leitura das 12h32: o preço passou a negociar abaixo de 45,1 mil e já visitou a casa dos 44,6 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-12h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-12h32",
+      "slides": [
+        {
+          "title": "O chão de 45 mil cedeu",
+          "body": "Leitura das 12h32: o preço passou a negociar abaixo de 45,1 mil e já visitou a casa dos 44,6 mil."
+        },
+        {
+          "title": "US$ 44.882",
+          "body": "Δ1h -0,70% · Δ24h -4,79% · vol 24h 1,90 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Nível de 45,1 mil perdido e preço no fim da região · Smart Money: funding +0,0066% + L/S 2,32",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "44,6 mil decide a hora que vem",
+          "body": "Suporte $44.450 (-1,0%) · Resistência $45.100 (+0,5%)",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Menos contratos em jogo",
+          "body": "Total aberto encolheu para 108,3 mil BTC junto com o preço · mín 43,7 mil · máx 47,3 mil no dia · F&G em 5"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-11h33",
       "date": "2026-12-15",
       "time": "11h33",
