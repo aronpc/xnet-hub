@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-17h32",
+      "date": "2026-12-15",
+      "time": "17h32",
+      "hook": "A hora das 15 passou dos 45,8 mil e deu a impressão de uma tarde diferente. Não deu: nas três horas seguintes, cada tentativa de voltar lá parou mais baixo que a anterior, e o preço recua agora para os 45,3 mil. O impulso esfriou sem virar queda.",
+      "caption": "Leitura das 17h32: preço de volta aos 45,3 mil, com o movimento perdendo força a cada tentativa.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-17h32",
+      "slides": [
+        {
+          "title": "A subida da tarde não passou dos 45,8 mil",
+          "body": "Leitura das 17h32: preço de volta aos 45,3 mil, com o movimento perdendo força a cada tentativa."
+        },
+        {
+          "title": "US$ 45.350",
+          "body": "Δ1h -0,68% · Δ24h -2,62% · vol 24h 2,01 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Três horas seguidas sem fechar acima de 45,8 mil, cada tentativa parando mais baixo · Smart Money: funding +0,0100% + L/S 2,46",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "A hora se decide entre 45,0 e 45,9 mil",
+          "body": "Suporte $45.018 (-0,7%) · Resistência $45.864 (+1,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Sem pressa nova na mesa",
+          "body": "Total de contratos abertos parado nos 109,8 mil BTC · mín 43,7 mil · máx 46,9 mil no dia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-15h33",
       "date": "2026-12-15",
       "time": "15h33",
