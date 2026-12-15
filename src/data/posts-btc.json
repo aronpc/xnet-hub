@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-04h33",
+      "date": "2026-12-15",
+      "time": "04h33",
+      "hook": "44 mil cedeu de madrugada, o preço tocou 43,7 mil e a hora fechou de volta acima do redondo. Depois de 6,6% no vermelho no dia, a primeira reação apareceu.",
+      "caption": "Leitura das 04h33: o preço mergulhou ao menor valor do dia e fechou a hora de volta acima de 44 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-04h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-04h33",
+      "slides": [
+        {
+          "title": "O fundo do dia ficou para trás",
+          "body": "Leitura das 04h33: o preço mergulhou ao menor valor do dia e fechou a hora de volta acima de 44 mil."
+        },
+        {
+          "title": "US$ 44.152",
+          "body": "Δ1h +0,24% · Δ24h -6,63% · vol 24h 1,56 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Queda forte no dia, mas a região baixa foi testada e segurou · Smart Money: funding +0,0100% + L/S 2,48",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A recuperação encontra 44,5 mil",
+          "body": "Suporte $43.675 (-1,1%) · Resistência $44.500 (+0,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-03h33",
       "date": "2026-12-15",
       "time": "03h33",
