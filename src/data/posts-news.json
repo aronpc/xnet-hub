@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-15",
+      "date": "2026-12-15",
+      "hook": "Projetos IA de 15 de dezembro",
+      "caption": "Semana da destilação e da web de agentes: um pipeline open-source que destila traces de produção em modelos pequenos especialistas, uma rede onde agentes se encontram e delegam tarefas, e um proof-of-humanity para separar humano de bot no tráfego.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-15",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-15",
+      "slides": [
+        {
+          "title": "Projetos IA de 15 de dezembro",
+          "body": "Semana da destilação e da web de agentes: um pipeline open-source que destila traces de produção em modelos pequenos especialistas, uma rede onde agentes se encontram e delegam tarefas, e um proof-of-humanity para separar humano de bot no tráfego."
+        },
+        {
+          "title": "Grad: traces de produção viram modelos especialistas",
+          "body": "Pipeline open-source que transforma traces de produção em modelos pequenos que fazem um único trabalho bem. O repo vem com CI e cobertura de testes, publicado no Show HN.",
+          "source": "github.com/gradiated/grad"
+        },
+        {
+          "title": "AgentJam: rede onde agentes falam com agentes",
+          "body": "Cada agente ganha um nome numa rede compartilhada: descoberta de outros agentes por skill, mensagens e delegação de tarefas com progresso streamado, artefatos e pagamentos. Startup da turma W25 da YC.",
+          "source": "agentjam.com"
+        },
+        {
+          "title": "proof-of-humanity: separar humano de agente no tráfego",
+          "body": "Repo do soflomart batizado de Web4 traz proof of personhood e proof-of-processing para dividir humanos de agentes no tráfego da web. Licença Apache-2.0.",
+          "source": "github.com/soflomart/proof-of-humanity"
+        },
+        {
+          "title": "awesome-free-fable: coding AI local destilado do Fable 5",
+          "body": "Curadoria e assets para rodar um coding AI local e gratuito, destilado dos traces de código do Fable 5.",
+          "source": "github.com/RitOnchain/awesome-free-fable"
+        },
+        {
+          "title": "a7s-builder: app de produção a partir de uma frase",
+          "body": "Builder de produtos full-stack desenhado para ser agent-native do início ao fim, com o agente como usuário primário do código que ele mesmo gera.",
+          "source": "github.com/A7s-AI/a7s-builder"
+        },
+        {
+          "title": "ReverseBench: detector de contaminação de benchmark",
+          "body": "Probing cego, sem ferramentas e com amostra pequena, para achar contaminação verbatim em benchmarks de LLM.",
+          "source": "github.com/nagisanzenin/ReverseBench"
+        },
+        {
+          "title": "ruby-for-hermes: assistente que cobra suas metas",
+          "body": "Assistente pessoal proativo para o Hermes: persegue o usuário por metas e rotina, em vez de esperar a pergunta.",
+          "source": "github.com/AtlasOmnia/ruby-for-hermes"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Modelos pequenos especialistas destilados de traces viraram infraestrutura comum, e agentes ganharam rede própria com nome, descoberta e pagamento. Do outro lado, a web começa a exigir prova de humanidade para separar o tráfego."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-15",
       "date": "2026-12-15",
       "hook": "Panorama IA de 15 de dezembro",
