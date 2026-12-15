@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-11h33",
+      "date": "2026-12-15",
+      "time": "11h33",
+      "hook": "Na leitura anterior o BTC tinha acabado de passar dos 45,7 mil e tocava 46,1 mil. Uma hora depois, o movimento inteiro voltou atrás: o preço caiu para 45,2 mil, queda de 1,35% em uma hora, e o total de contratos abertos cresceu junto com a descida em vez de encolher, sinal de posições novas no caminho de baixo.",
+      "caption": "Leitura das 11h33: a rejeição em 46 mil se confirmou e o preço voltou para baixo de 45,7 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-11h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-11h33",
+      "slides": [
+        {
+          "title": "A alta da manhã foi devolvida",
+          "body": "Leitura das 11h33: a rejeição em 46 mil se confirmou e o preço voltou para baixo de 45,7 mil."
+        },
+        {
+          "title": "US$ 45.200",
+          "body": "Δ1h -1,35% · Δ24h -3,52% · vol 24h 1,89 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Sequência de alta interrompida e rejeição em 46 mil confirmada · Smart Money: funding +0,0048% + L/S 2,43",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Fechamento abaixo de 45,1 mil",
+          "body": "Região de 44,8 e 44,5 mil na sequência · Suporte $45.000 (-0,4%) · Resistência $45.700 (+1,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Contratos a mais na descida",
+          "body": "L/S caiu de 2,63 para 2,43 enquanto o total aberto subia para 108,7 mil BTC · mín 43,7 mil · máx 47,3 mil no dia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-10h31",
       "date": "2026-12-15",
       "time": "10h31",
