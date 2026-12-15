@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-06h34",
+      "date": "2026-12-15",
+      "time": "06h34",
+      "hook": "Pela primeira vez no dia o BTC negociou acima de 44,5 mil, com quatro leituras seguidas em alta. O detalhe: o movimento ainda é feito por quem estava contra, encerrando posição. Dinheiro novo só entra quando o volume de contratos voltar a subir.",
+      "caption": "Leitura das 06h34: quarto fechamento seguido no verde e o preço de volta à região de 44,6 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-06h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-06h34",
+      "slides": [
+        {
+          "title": "A volta passou de 44,5 mil",
+          "body": "Leitura das 06h34: quarto fechamento seguido no verde e o preço de volta à região de 44,6 mil."
+        },
+        {
+          "title": "US$ 44.629",
+          "body": "Δ1h +1,64% · Δ24h -4,73% · vol 24h 1,63 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Quatro fechamentos subindo e 44,5 mil cedeu · Smart Money: funding +0,0100% + L/S 2,76",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acima de 44,8 mil encosta nos 45 mil",
+          "body": "Suporte $44.000 (-1,4%) · Resistência $45.000 (+0,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora."
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-05h33",
       "date": "2026-12-15",
       "time": "05h33",
