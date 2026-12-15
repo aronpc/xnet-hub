@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-10h31",
+      "date": "2026-12-15",
+      "time": "10h31",
+      "hook": "O Bitcoin passou dos 45,7 mil, o limite que segurava a recuperação desde ontem, e chegou a 46,1 mil pela primeira vez no dia. Desta vez o total de contratos abertos subiu junto com o preço, coisa que não acontecia na sequência de alta.",
+      "caption": "Leitura das 10h31: sétima hora seguida fechando no azul, agora acima do limite que travava o preço.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-10h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-10h31",
+      "slides": [
+        {
+          "title": "O teto de 45,7 mil ficou para trás",
+          "body": "Leitura das 10h31: sétima hora seguida fechando no azul, agora acima do limite que travava o preço."
+        },
+        {
+          "title": "US$ 45.817",
+          "body": "Δ1h +0,69% · Δ24h -2,22% · vol 24h 1,75 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Sete horas seguidas no azul e o preço acima do antigo limite · Funding +0,0028% · L/S 2,63 · OI 108,4k BTC subindo",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "46,2 mil decide a próxima hora",
+          "body": "Suporte $45.700 (-0,3%) · Resistência $46.200 (+0,8%) · acima dela, a região de 46,4 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Movimento com dinheiro novo",
+          "body": "Mín 43,7 mil · máx 47,3 mil nas últimas 24h · contratos abertos subindo junto com o preço"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-09h32",
       "date": "2026-12-15",
       "time": "09h32",
