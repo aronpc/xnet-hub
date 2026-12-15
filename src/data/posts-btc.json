@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-15h33",
+      "date": "2026-12-15",
+      "time": "15h33",
+      "hook": "O dia inteiro fez topos cada vez mais baixos, e a hora das 15 quebrou essa sequência: o preço passou as referências da queda, tocou 45,9 mil e segue acima de 45,4 mil. Pela primeira vez no dia, o total de contratos abertos subiu junto com o preço, com dinheiro novo entrando em vez de só preço voltando.",
+      "caption": "Leitura das 15h33: preço acima de 45,4 mil, no maior patamar desde a manhã.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-15h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-15h33",
+      "slides": [
+        {
+          "title": "A tarde mudou de direção",
+          "body": "Leitura das 15h33: preço acima de 45,4 mil, no maior patamar desde a manhã."
+        },
+        {
+          "title": "US$ 45.477",
+          "body": "Δ1h +1,37% · Δ24h -2,45% · vol 24h 1,99 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Hora das 15 passou os topos anteriores do dia e segurou acima · Smart Money: funding +0,0100% + L/S 2,37",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Fechar acima de 45,9 mil amplia o espaço",
+          "body": "Suporte $45.222 (-0,6%) · Resistência $45.864 (+0,9%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Contratos voltaram a entrar",
+          "body": "Total aberto subiu para 108,8 mil BTC junto com o preço, algo que não acontecia hoje · mín 43,7 mil · máx 46,9 mil"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-13h33",
       "date": "2026-12-15",
       "time": "13h33",
