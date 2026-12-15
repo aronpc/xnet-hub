@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-09h32",
+      "date": "2026-12-15",
+      "time": "09h32",
+      "hook": "Sete leituras seguidas em alta levaram o BTC de volta ao ponto onde a queda começou, na porta dos 45,7 mil. E pela primeira vez no dia o total em jogo parou de encolher.",
+      "caption": "Leitura das 09h32: sete fechamentos seguidos no azul e o preço na porta de 45,7 mil, o topo da região de onde a queda saiu ontem.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-09h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-09h32",
+      "slides": [
+        {
+          "title": "De volta aonde a queda começou",
+          "body": "Leitura das 09h32: sete fechamentos seguidos no azul e o preço na porta de 45,7 mil, o topo da região de onde a queda saiu ontem."
+        },
+        {
+          "title": "US$ 45.504",
+          "body": "Δ1h +0,26% · Δ24h -2,85% · vol 24h 1,72 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Sétima alta consecutiva, preço no topo da zona de origem · Funding +0,0038% · L/S 2,50"
+        },
+        {
+          "title": "45,7 mil é a linha do dia",
+          "body": "Suporte $45.000 (-1,1%) · Resistência $45.700 (+0,4%) · acima dela, a região de 46 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Meio do caminho",
+          "body": "Mín 43,7 mil · máx 47,3 mil nas últimas 24h · o preço atual é quase o ponto exato entre os dois"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-07h32",
       "date": "2026-12-15",
       "time": "07h32",
