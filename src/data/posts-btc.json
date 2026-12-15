@@ -35,6 +35,40 @@
       ]
     },
     {
+      "id": "2026-12-15-19h32",
+      "date": "2026-12-15",
+      "time": "19h32",
+      "hook": "A queda cravou a linha dos 45 mil: tocou 45.045 na hora 19 e voltou na mesma hora. É a segunda visita do dia ao fundo da faixa, e as duas acabaram com o preço de volta na casa dos 45,3 mil. Dessa vez teve gente saindo no caminho, porque o total de contratos abertos caiu justamente na hora do toque.",
+      "caption": "Leitura das 19h32: segundo toque do dia no fundo da faixa, e o preço volta aos 45,3 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-19h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-19h32",
+      "slides": [
+        {
+          "title": "O teste aconteceu, e a faixa aguentou",
+          "body": "Leitura das 19h32: segundo toque do dia no fundo da faixa, e o preço volta aos 45,3 mil."
+        },
+        {
+          "title": "US$ 45.280",
+          "body": "Δ1h +0,11% · Δ24h -2,15% · vol 24h 1,91 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O fundo da faixa segurou duas visitas, mas os topos seguem descendo pela 5ª hora seguida · Smart Money: funding +0,0100% no teto (5ª leitura) + L/S 2,43",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Preço espremido entre 45,0 e 45,5 mil",
+          "body": "Suporte $45.018 (-0,6%) · Resistência $45.387 (+0,2%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Quem saiu, saiu no prejuízo",
+          "body": "Contratos abertos caíram de 110,0 para 109,5 mil BTC na hora do toque, uma saída forçada de quem estava comprado, não entrada nova.",
+          "source": "https://www.coinglass.com/Bitcoin"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-17h32",
       "date": "2026-12-15",
       "time": "17h32",
