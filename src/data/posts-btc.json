@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-13h31",
+      "date": "2026-12-16",
+      "time": "13h31",
+      "hook": "BTC a US$ 42.648 · a taxa de financiamento recuou pela primeira vez em 23 horas positivas seguidas: quem vinha pagando pra manter a posição comprada começou a desistir, com o preço a 0,1% do menor ponto do dia",
+      "caption": "Leitura das 13h31: quarto recuo seguido do dia, sem repique que dure.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-13h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-13h31",
+      "slides": [
+        {
+          "title": "Os teimosos começaram a soltar",
+          "body": "Leitura das 13h31: quarto recuo seguido do dia, sem repique que dure."
+        },
+        {
+          "title": "US$ 42.648",
+          "body": "Δ1h -1,00% · Δ24h -5,02% · vol 24h 1,37 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A taxa de financiamento caiu pela primeira vez no dia e o interesse aberto segue subindo na queda, 115,6 mil BTC · Smart Money: funding +0,0062% + L/S 2,96",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Entre 42,5 e 43 mil",
+          "body": "Abaixo do menor preço do dia (42,6 mil, -0,1%), a queda ganha espaço até 42 mil (-1,5%); retomar 43 mil (+0,8%) devolve o fôlego",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Dia de lavagem",
+          "body": "Queda de 5% em 24h e quatro recuos consecutivos: o dia virou limpeza de posições."
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-12h32",
       "date": "2026-12-16",
       "time": "12h32",
