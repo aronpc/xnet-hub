@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-00h34",
+      "date": "2026-12-16",
+      "time": "00h34",
+      "hook": "BTC a US$ 44.758 · quatro horas seguidas de recuperação, e a faixa dos 45 mil perdida ontem ficou a menos de 1%",
+      "caption": "Leitura das 00h34: repique subindo degrau por degrau, e a noite se decide na linha que cedeu ontem\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-00h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-00h34",
+      "slides": [
+        {
+          "title": "A recuperação encostou nos 45 mil",
+          "body": "Leitura das 00h34: repique subindo degrau por degrau, e a noite se decide na linha que cedeu ontem"
+        },
+        {
+          "title": "US$ 44.758",
+          "body": "Δ1h +0,45% · Δ24h -1,32% · vol 24h 1,92 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Quatro horas de repique e o teto de 44,8 mil já ficou para trás · Smart Money: funding +0,0053% + L/S 2,59"
+        },
+        {
+          "title": "45,0 mil decide a madrugada",
+          "body": "Suporte $44.127 (-1,4%) · Resistência $45.018 (+0,6%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Repique com passageiros",
+          "body": "Contratos abertos parados em 110,3 mil BTC e a razão comprados/vendidos em 2,59, a maior do dia: quem embarcou no repique assume a prova dos 45 mil"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-21h34",
       "date": "2026-12-15",
       "time": "21h34",
