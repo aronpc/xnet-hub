@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-16",
+      "date": "2026-12-16",
+      "hook": "Skills e MCP de 16 de dezembro",
+      "caption": "O browser entrou na API de agentes da Perplexity, um linter de SKILL.md cobra que toda regra cite a documentação oficial e a Siemens passou a distribuir servidor MCP dentro do produto. Também tem o ensaio do dia sobre loops de agentes e o custo escondido dos SDKs Go.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-16",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-16",
+      "slides": [
+        {
+          "title": "Skills e MCP de 16 de dezembro",
+          "body": "O browser entrou na API de agentes da Perplexity, um linter de SKILL.md cobra que toda regra cite a documentação oficial e a Siemens passou a distribuir servidor MCP dentro do produto. Também tem o ensaio do dia sobre loops de agentes e o custo escondido dos SDKs Go."
+        },
+        {
+          "title": "Browser dentro da Agent API",
+          "body": "A Perplexity anunciou o Browser in the Agent API: um browser gerenciado passa a fazer parte da API de agentes da empresa, sem o dev orquestrar Playwright próprio. Fez 91 pontos no Hacker News.",
+          "source": {
+            "label": "Perplexity, 15 dez",
+            "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+          }
+        },
+        {
+          "title": "skill-validator: linter de SKILL.md com fonte citada",
+          "body": "Linter open-source para SKILL.md de agentes, cobrindo Claude Code, Codex e Cursor. Cada regra cita a fonte oficial em que se baseia. Show HN com 34 pontos.",
+          "source": "github.com/skillland-io/skill-validator"
+        },
+        {
+          "title": "Principles of Loop Engineering",
+          "body": "Ensaio de Jonathan Nenn sistematiza como projetar os loops de execução, verificação e feedback que fazem um agente convergir em vez de divagar. Top não-notícia do Hacker News, com 542 pontos.",
+          "source": "jonathannen.com/principles-of-loop-engineering"
+        },
+        {
+          "title": "SDKs de agente inflam binário Go em 75 MB",
+          "body": "Post de engenharia mediu o custo real de importar os SDKs oficiais de agente da Anthropic e da OpenAI em Go: 75 MB a mais no binário. Fez 175 pontos no Hacker News.",
+          "source": "jo3-l.dev/posts/chonky-sdk"
+        },
+        {
+          "title": "Flint: gerenciador local-first das suas skills",
+          "body": "Projeto de 25 estrelas em 24 horas: centralizar, etiquetar, deduplicar e versionar skills de vários agentes num só lugar, local-first.",
+          "source": "github.com/ming1091/Flint"
+        },
+        {
+          "title": "Cursor absorve o padrão agent-skills",
+          "body": "Kit modular de configuração e skills que estende o editor Cursor com capacidades de agente prontas. Fez 32 estrelas em 24 horas.",
+          "source": "github.com/TalonSummonerCarve/cursor-ai-agent-skills"
+        },
+        {
+          "title": "Siemens embute MCP server no Polarion",
+          "body": "Servidor MCP oficial para o Polarion ALM, embutido nas versões 2612 e seguintes, conectando requirements e ALM a agentes de forma segura.",
+          "source": "github.com/siemens/polarion-mcp-server"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Escrever skill virou ofício com ferramenta própria: linter com regra citando doc, editor visual e gestão de ciclo de vida. O MCP entrou na fábrica pela mão da Siemens, e o custo real da camada de agente, dos SDKs de 75 MB ao browser gerenciado, começou a ser medido."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-16",
       "date": "2026-12-16",
       "hook": "Projetos IA de 16 de dezembro",
