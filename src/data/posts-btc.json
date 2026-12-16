@@ -35,6 +35,39 @@
       ]
     },
     {
+      "id": "2026-12-16-06h35",
+      "date": "2026-12-16",
+      "time": "06h35",
+      "hook": "BTC a US$ 43.866 · a alta da madrugada foi devolvida: o preço tocou 43,4 mil, anotou a mínima nova das últimas 24h e segue abaixo dos 44,3 mil",
+      "caption": "Leitura das 06h35: queda de 1,50% na hora e 2,09% nas 24 horas; às 01h33, o preço ainda passava dos 45 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-06h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-06h35",
+      "slides": [
+        {
+          "title": "De 45 mil a 43,4 mil em cinco horas",
+          "body": "Leitura das 06h35: queda de 1,50% na hora e 2,09% nas 24 horas; às 01h33, o preço ainda passava dos 45 mil"
+        },
+        {
+          "title": "US$ 43.866",
+          "body": "Δ1h -1,50% · Δ24h -2,09% · vol 24h 1,54 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A recuperação parou antes da faixa perdida · Smart Money: funding +0,0022% + L/S 2,60",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "O caminho de volta é 44,3 mil",
+          "body": "Suporte $43.411 (-1,0%) · Resistência $44.338 (+1,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Contratos na queda",
+          "body": "111,8 mil BTC em contratos em aberto, número que cresceu enquanto o preço caía: dinheiro novo entrando vendido"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-04h34",
       "date": "2026-12-16",
       "time": "04h34",
