@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-03h33",
+      "date": "2026-12-16",
+      "time": "03h33",
+      "hook": "BTC a US$ 44.418 · a recuperação da madrugada durou pouco: numa hora o preço caiu 1,3%, atravessou a região dos 45 mil e parou em cima da faixa de 44,3 mil, a mesma que já segurou a cotação seis vezes seguidas",
+      "caption": "Leitura das 03h33: o repique não conseguiu se firmar acima de 45 mil e a noite devolveu o ganho; o preço agora cola na região que segura o mercado desde ontem à noite\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-03h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-03h33",
+      "slides": [
+        {
+          "title": "A faixa de sempre, de novo em teste",
+          "body": "Leitura das 03h33: o repique não conseguiu se firmar acima de 45 mil e a noite devolveu o ganho; o preço agora cola na região que segura o mercado desde ontem à noite"
+        },
+        {
+          "title": "US$ 44.418",
+          "body": "Δ1h -1,32% · Δ24h +0,86% · vol 24h 1,63 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Repique perdeu força no topo de 44,8 mil e a queda atravessou a região dos 45 mil sem reação · Smart Money: funding +0,0025% + L/S 2,59",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "44,3 mil decide a próxima hora",
+          "body": "Suporte $44.338 (-0,2%) · Resistência $44.964 (+1,2%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Queda sem pressa, mas sem freio",
+          "body": "Contratos abertos parados em 110,4 mil BTC e quem comprou o repique segue dentro: é essa fila que a noite vem empurrando para fora, devagar"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-01h33",
       "date": "2026-12-16",
       "time": "01h33",
