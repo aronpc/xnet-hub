@@ -2,6 +2,40 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-12h32",
+      "date": "2026-12-16",
+      "time": "12h32",
+      "hook": "BTC a US$ 43.080 · o piso de 43 mil não resistiu: terceiro recuo consecutivo da sessão e o menor preço do dia agora é 42.940, com perda de 3,9% nas últimas 24h",
+      "caption": "Leitura das 12h32: a tentativa de volta acima de 43,4 mil durou menos de uma hora e o preço voltou pro fundo do dia.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-12h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-12h32",
+      "slides": [
+        {
+          "title": "A marca redonda cedeu",
+          "body": "Leitura das 12h32: a tentativa de volta acima de 43,4 mil durou menos de uma hora e o preço voltou pro fundo do dia."
+        },
+        {
+          "title": "US$ 43.080",
+          "body": "Δ1h -0,65% · Δ24h -3,94% · vol 24h 1,31 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Contratos abertos subindo 1,0 mil BTC durante a queda: quem opera grande segue posicionado na ponta vendedora · Smart Money: funding +0,0068% + L/S 2,87",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O dia se decide no fundo de 42,9 mil",
+          "body": "Abaixo dele, o recuo estica pra 42,5 mil (-1,3%); acima do topo da vela de 43,4 mil (+0,8%), a pressão alivia",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Quem compra agora pega o fundo de ontem",
+          "body": "A razão compra/venda voltou a subir (2,84 pra 2,87) enquanto o preço cravava novos fundos: conta pequena entrando onde conta grande sai",
+          "source": "https://www.coinglass.com/bitcoin"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-11h33",
       "date": "2026-12-16",
       "time": "11h33",
