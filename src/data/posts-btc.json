@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-16h32",
+      "date": "2026-12-16",
+      "time": "16h32",
+      "hook": "BTC em US$ 43.534 · a queda parou nos 42,5 mil e o preço voltou à casa dos 43 mil pela primeira vez desde as 11h",
+      "caption": "Leitura das 16h32: quase 2% na hora, e o interesse aberto caiu em vez de subir.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-16h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-16h32",
+      "slides": [
+        {
+          "title": "A recuperação tem um senão",
+          "body": "Leitura das 16h32: quase 2% na hora, e o interesse aberto caiu em vez de subir."
+        },
+        {
+          "title": "US$ 43.534",
+          "body": "Δ1h +1,97% · Δ24h -4,64% · vol 24h 1,48 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço subiu quase 2% com interesse aberto caindo: quem estava contra o mercado saiu, comprador novo não entrou · Smart Money: funding +0,0073% + L/S 3,33",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "43,9 mil é o próximo degrau",
+          "body": "Acima de 43.900 (+0,8%) o repique ganha espaço até 44.200 (+1,5%); abaixo de 43.300 (-0,5%) volta o reteste da mínima do dia em 42.507 (-2,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 16h32 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-15h33",
       "date": "2026-12-16",
       "time": "15h33",
