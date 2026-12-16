@@ -2,6 +2,64 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-16",
+      "date": "2026-12-16",
+      "hook": "Projetos IA de 16 de dezembro",
+      "caption": "O openpilot chegou ao 1.0 depois de dez anos e virou a maior história open-source do dia. O computer use do Skydive ganhou alternativas abertas em menos de 24 horas. E a segurança de identidades não-humanas virou unicórnio.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-16",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-16",
+      "slides": [
+        {
+          "title": "Projetos IA de 16 de dezembro",
+          "body": "O openpilot chegou ao 1.0 depois de dez anos e virou a maior história open-source do dia. O computer use do Skydive ganhou alternativas abertas em menos de 24 horas. E a segurança de identidades não-humanas virou unicórnio."
+        },
+        {
+          "title": "openpilot 1.0: dez anos até o ponto",
+          "body": "A comma.ai lançou o 1.0: pela primeira vez, direção, aceleração e freio saem de um único modelo end-to-end treinado com 10 milhões de minutos de direção humana. São 335 carros suportados de 26 marcas, 102 releases, 64 mil estrelas no GitHub e mais de 420 milhões de milhas dirigidas.",
+          "source": {
+            "label": "comma.ai, 15 dez",
+            "url": "https://blog.comma.ai/openpilot1.0/"
+          }
+        },
+        {
+          "title": "Skydive ganhou clones abertos em 24 horas",
+          "body": "Menos de um dia após o lançamento da OpenAI, já existem DeskDive (16 MB em Rust, Show HN com 23 pontos), open-skydive (20 estrelas), spacedive (18) e freefall-windows. Computer use e voz, open-source, para macOS e Windows, agnósticos de modelo.",
+          "source": "github.com/lymvista/DeskDive"
+        },
+        {
+          "title": "Doppel vale US$ 1,25 bi protegendo agentes",
+          "body": "Rodada Série C de US$ 150 milhões avaliando a Doppel em US$ 1,25 bilhão. O produto protege tanto humanos quanto agentes de IA contra phishing.",
+          "source": {
+            "label": "SiliconAngle, 15 dez",
+            "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/"
+          }
+        },
+        {
+          "title": "awesome-ai-infographics: peças prontas para o agente montar",
+          "body": "Coleção de componentes de visualização, gráficos, infográficos e dashboards, prontos para agentes de IA montarem decks. Fez 79 estrelas nas primeiras 24 horas.",
+          "source": "github.com/gongnyang/awesome-ai-infographics"
+        },
+        {
+          "title": "firelang: linguagem desenhada para código de agente",
+          "body": "Linguagem que nasce para evoluir: valida contratos, compila para código nativo e foi projetada para agentes de IA escreverem e refatorarem. Fez 26 estrelas em 24 horas.",
+          "source": "github.com/justrach/firelang"
+        },
+        {
+          "title": "WidgetCanvas: qualquer agente gera widget do Windows 11",
+          "body": "Projeto do Scott Hanselman: gere widgets do Windows 11 via Adaptive Cards com qualquer agente de IA, com preview, flutuar na área de trabalho e fixar.",
+          "source": "github.com/shanselman/WidgetCanvas"
+        },
+        {
+          "title": "stock-research: skills de análise de ações em open-source",
+          "body": "Pack de agent skills open-source para análise de ações, pesquisa de opções e pesquisa financeira. Fez 11 estrelas em 24 horas.",
+          "source": "github.com/bharinosha/stock-research"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A vantagem proprietária de um recurso como o Skydive dura horas. O 1.0 do openpilot mostra o outro lado: dez anos de projeto open-source até produto maduro. No meio, dinheiro indo para quem protege agente e para quem dá ao agente peças prontas de apresentar e analisar."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-16",
       "date": "2026-12-16",
       "hook": "Panorama IA de 16 de dezembro",
