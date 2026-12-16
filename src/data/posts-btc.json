@@ -2,6 +2,40 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-11h33",
+      "date": "2026-12-16",
+      "time": "11h33",
+      "hook": "BTC a US$ 43.361 · depois de perder 43,9 mil, a sessão cravou 43,3 mil como menor preço do dia e o preço segue colado nele, com recuo de 4,1% nas últimas 24h",
+      "caption": "Leitura das 11h33: segunda perna de queda da manhã e nenhuma reação de compra até aqui.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-11h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-11h33",
+      "slides": [
+        {
+          "title": "O chão do dia desceu outro degrau",
+          "body": "Leitura das 11h33: segunda perna de queda da manhã e nenhuma reação de compra até aqui."
+        },
+        {
+          "title": "US$ 43.361",
+          "body": "Δ1h -1,19% · Δ24h -4,12% · vol 24h 1,28 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Menor preço do dia com contratos abertos em alta, sinal de dinheiro novo na ponta vendedora · Smart Money: funding +0,0064% + L/S 2,84",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A sessão agora se decide em 43,4 mil",
+          "body": "Suporte $43.268 (-0,2%) · Resistência $43.411 (+0,1%) · abaixo disso o recuo estica pra 43,0 mil; acima, a queda trava",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "A razão comprador/vendedor caiu pela primeira vez hoje",
+          "body": "Caiu de 2,97 para 2,84, a primeira queda depois de quatro leituras em alta; parte de quem comprou a alta começou a sair",
+          "source": "https://www.coinglass.com/bitcoin"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-10h32",
       "date": "2026-12-16",
       "time": "10h32",
