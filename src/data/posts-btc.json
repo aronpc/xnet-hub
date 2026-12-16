@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-09h32",
+      "date": "2026-12-16",
+      "time": "09h32",
+      "hook": "BTC a US$ 44.063 · pela terceira vez o preço chegou à marca de 44,3 mil e voltou, agora a cinco dólares dela; o dia acumula queda de 3,3% e o medo marcou 6 de 100",
+      "caption": "Leitura das 09h32: o repique da manhã parou antes do topo imediato e devolveu o preço pra faixa perdida há poucas horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-09h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-09h32",
+      "slides": [
+        {
+          "title": "Pânico lá fora, fila de compra aqui",
+          "body": "Leitura das 09h32: o repique da manhã parou antes do topo imediato e devolveu o preço pra faixa perdida há poucas horas"
+        },
+        {
+          "title": "US$ 44.063",
+          "body": "Δ1h +0,12% · Δ24h -3,31% · vol 24h 1,45 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Estrutura de queda intacta depois da terceira recusa no topo imediato · Smart Money: funding +0,0075% + L/S 2,93",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "O dia decide entre 43,9 e 44,3 mil",
+          "body": "Suporte $43.924 (-0,3%) · Resistência $44.338 (+0,6%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Gente nova, dinheiro nenhum",
+          "body": "Razão entre compradores e vendedores em 2,93, o maior do dia pela terceira hora seguida. Contratos abertos parados em 113,2 mil BTC: quem compra o repique é multidão"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-08h34",
       "date": "2026-12-16",
       "time": "08h34",
