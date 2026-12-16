@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-14h35",
+      "date": "2026-12-16",
+      "time": "14h35",
+      "hook": "BTC a US$ 42.864 · depois de cinco quedas seguidas desde as 9h, o preço fechou em alta pela primeira vez no dia, mas o repique parou nos 43 mil",
+      "caption": "Leitura das 14h35: o mercado parou de cair, mas ainda não começou a subir de verdade.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-14h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-14h35",
+      "slides": [
+        {
+          "title": "O dia parou de cair",
+          "body": "Leitura das 14h35: o mercado parou de cair, mas ainda não começou a subir de verdade."
+        },
+        {
+          "title": "US$ 42.864",
+          "body": "Δ1h +0,51% · Δ24h -4,44% · vol 24h 1,48 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Cinco quedas seguidas pararam e o repique não passou de 43 mil · Smart Money: funding +0,0068% + L/S 3,11 (recorde da série)"
+        },
+        {
+          "title": "43 mil decide o próximo passo",
+          "body": "Segurar 43.000 (+0,3%) fortalece a recuperação até 43.268 (+0,9%); perder 42.839 leva de volta ao reteste de 42.547 (-0,7%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 14h35 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-13h31",
       "date": "2026-12-16",
       "time": "13h31",
