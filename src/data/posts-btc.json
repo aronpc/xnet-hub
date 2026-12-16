@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-15h33",
+      "date": "2026-12-16",
+      "time": "15h33",
+      "hook": "BTC em US$ 42.695 · a vela das 14h passou de 43 mil e voltou na mesma hora; na sequência o dia fez mínimo novo, 42.507, numa queda de 6% nas 24 horas",
+      "caption": "Leitura das 15h33: segunda tentativa de alta interrompida na mesma porta.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-15h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-15h33",
+      "slides": [
+        {
+          "title": "43 mil não deixou passar",
+          "body": "Leitura das 15h33: segunda tentativa de alta interrompida na mesma porta."
+        },
+        {
+          "title": "US$ 42.695",
+          "body": "Δ1h -0,39% · Δ24h -6,06% · vol 24h 1,45 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Mínima nova do dia e segunda recusa em 43 mil · Smart Money: funding +0,0071% + L/S 3,21, o mais alto da série"
+        },
+        {
+          "title": "O dia agora é o 42,5 mil",
+          "body": "Perder 42.507 (-0,4%) abre 42.500 (-0,5%) e 42.000 (-1,6%); firmar 43.000 (+0,7%) devolve 43.268 (+1,3%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 15h33 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-14h35",
       "date": "2026-12-16",
       "time": "14h35",
