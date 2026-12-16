@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-15-21h34",
+      "date": "2026-12-15",
+      "time": "21h34",
+      "hook": "A queda parou na casa dos 44,1 mil, primeira pausa desde a quebra dos 45 mil. O preço voltou a 44,4 mil, mas a volta veio de compras pequenas: os contratos abertos caíram para 109,1 mil BTC e o custo de manter posição comprada segue no ponto mais alto do dia pela sétima hora seguida. São quase 3% de recuo nas últimas 24 horas.",
+      "caption": "Leitura das 21h34: o recuo travou em 44,1 mil e o preço opera a 44,4 mil, ainda abaixo dos 45 mil perdidos na hora 20.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-15-21h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-15-21h34",
+      "slides": [
+        {
+          "title": "A primeira pausa depois da quebra",
+          "body": "Leitura das 21h34: o recuo travou em 44,1 mil e o preço opera a 44,4 mil, ainda abaixo dos 45 mil perdidos na hora 20."
+        },
+        {
+          "title": "US$ 44.399",
+          "body": "Δ1h -0,07% · Δ24h -2,79% · vol 24h 1,88 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Queda travou em 44,1 mil e a volta ainda não passou dos 45 mil · Smart Money: funding +0,0100% + L/S 2,51",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "44,1 contra 45,0 mil",
+          "body": "Suporte $44.127 (-0,6%) · Resistência $45.018 (+1,4%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Compras pequenas na volta",
+          "body": "Contratos abertos caíram de 109,9 para 109,1 mil BTC e a razão comprados/vendidos subiu a 2,51: posição menor se fechando, não dinheiro novo entrando."
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-21h32",
       "date": "2026-12-15",
       "time": "21h32",
