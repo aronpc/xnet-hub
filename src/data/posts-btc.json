@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-01h33",
+      "date": "2026-12-16",
+      "time": "01h33",
+      "hook": "BTC a US$ 45.059 · depois de cinco horas subindo devagar, o preço voltou para cima da linha de 45 mil que cedeu ontem às 19h e segue lá pela primeira vez desde a queda",
+      "caption": "Leitura das 01h33: o repique atravessou a região perdida e chegou a 45,2 mil; agora negocia por dentro dela, não por baixo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-01h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-01h33",
+      "slides": [
+        {
+          "title": "A linha perdida foi retomada",
+          "body": "Leitura das 01h33: o repique atravessou a região perdida e chegou a 45,2 mil; agora negocia por dentro dela, não por baixo"
+        },
+        {
+          "title": "US$ 45.059",
+          "body": "Δ1h +0,67% · Δ24h +0,74% · vol 24h 1,78 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço dentro da zona 45.018 a 45.097, com pico a 45.240 · Smart Money: funding +0,0059% + L/S 2,53",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Agora é segurar a região",
+          "body": "Suporte $45.018 (-0,1%) · Resistência $45.097 (+0,1%) · fechar acima abre caminho a $45.336 (+0,6%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Menos gente embarcada",
+          "body": "Contratos abertos parados em 110,2 mil BTC e a razão comprados/vendidos caiu de 2,68 para 2,53: parte de quem tinha comprado o repique saiu na primeira hora de recuperação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-00h34",
       "date": "2026-12-16",
       "time": "00h34",
