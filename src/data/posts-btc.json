@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-10h32",
+      "date": "2026-12-16",
+      "time": "10h32",
+      "hook": "BTC a US$ 43.884 · a ida a 44,4 mil durou meia hora e desmontou na volta: o preço perdeu a marca de 43,9 mil que segurava o dia e opera abaixo dela pela primeira vez na sessão, com 4,1% de queda nas últimas 24h",
+      "caption": "Leitura das 10h32: a passagem acima de 44,3 mil não segurou nem uma hora e o chão de 43,9 mil cedeu na sequência\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-10h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-10h32",
+      "slides": [
+        {
+          "title": "Quem comprou a subida ficou pra trás",
+          "body": "Leitura das 10h32: a passagem acima de 44,3 mil não segurou nem uma hora e o chão de 43,9 mil cedeu na sequência"
+        },
+        {
+          "title": "US$ 43.884",
+          "body": "Δ1h -0,41% · Δ24h -4,08% · vol 24h 1,43 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Primeira hora do dia abaixo de 43,9 mil depois da falsa ida a 44,4 mil · Smart Money: funding +0,0058% + L/S 2,97",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "Tudo agora entre 43,4 e 44,2 mil",
+          "body": "Suporte $43.411 (-1,1%) · Resistência $44.127 a $44.167 (+0,6%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Compra sem dinheiro novo",
+          "body": "Razão comprador/vendedor em 2,97, a maior do dia, com contratos abertos parados em 113,5 mil BTC"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-09h32",
       "date": "2026-12-16",
       "time": "09h32",
