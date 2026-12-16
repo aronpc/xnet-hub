@@ -2,6 +2,73 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-16",
+      "date": "2026-12-16",
+      "hook": "Panorama IA de 16 de dezembro",
+      "caption": "A decisão virou primitiva de API: o Google lançou um modelo que devolve probabilidade em vez de texto. A Anthropic abriu os números internos e mantinha 43 mil agentes simultâneos para 5.300 funcionários. E o debate sobre pesos abertos chegou ao Congresso americano, com projeto querendo bloquear download.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-16",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-16",
+      "slides": [
+        {
+          "title": "Panorama IA de 16 de dezembro",
+          "body": "A decisão virou primitiva de API: o Google lançou um modelo que devolve probabilidade em vez de texto. A Anthropic abriu os números internos e mantinha 43 mil agentes simultâneos para 5.300 funcionários. E o debate sobre pesos abertos chegou ao Congresso americano, com projeto querendo bloquear download."
+        },
+        {
+          "title": "Gemini Decision 2 devolve decisão, não texto",
+          "body": "Novo membro da linha Gemini: recebe texto, imagem, áudio, vídeo ou PDF com perguntas fixas e devolve probabilidade por opção em um passo. Empatou no topo do Artificial Analysis Decision Index com 79 pontos, latência de 120 a 170 ms e contexto de 256K.",
+          "source": {
+            "label": "Google, 15 dez",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          }
+        },
+        {
+          "title": "OpenAI alega ter resolvido a Conjectura de Beal",
+          "body": "Preprint de 14 de dezembro no repositório oficial openai/math, \"Beal's conjecture and primes of order three\", conecta a conjectura de 1997 a primos de ordem três. Gerou duas threads no Hacker News, com 90 e 166 pontos.",
+          "source": "github.com/openai/math"
+        },
+        {
+          "title": "43 mil agentes rodando contra 5.300 funcionários",
+          "body": "O Instituto Anthropic publicou dados internos: em outubro, a plataforma de agentes mais usada mantinha cerca de 43 mil agentes simultâneos, contra 30 mil em agosto, para 5.300 funcionários. O trabalho que tomaria uma semana-pessoa saltou de 4% em março para cerca de 70% da saída em outubro. O agente mediano de código mergeia a primeira mudança três dias após lançado.",
+          "source": {
+            "label": "Anthropic Institute, 15 dez",
+            "url": "https://www.anthropic.com/institute/scaling-agents"
+          }
+        },
+        {
+          "title": "Pesos abertos sob ataque no Congresso americano",
+          "body": "Projetos bipartidários Safe e Trace propõem responsabilidade civil rígida para desenvolvedores de IA, bloqueio de download de pesos abertos e verificação de identidade estilo bancária no Hugging Face. No mesmo dia, a Open Intelligence Foundation respondeu com carta aberta e petição pública: \"Knowledge is not contraband. Code is expression.\"",
+          "source": {
+            "label": "Tom's Hardware, 15 dez",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface"
+          }
+        },
+        {
+          "title": "Exploit ao vivo e pentest autônomo no crime",
+          "body": "A OpenAI mostrou um modelo de raciocínio programando a máquina-alvo durante um exploit de corrupção de heap em execução, com composição de primitivas apontada como fronteira. No dia seguinte, a Krebs on Security reportou que ferramentas como o ARTEX foram forkadas em dezenas de variantes criminosas, encadeando misconfigurações e credenciais expostas via LLMs, sobretudo de provedores chineses.",
+          "source": {
+            "label": "Krebs on Security, 16 dez",
+            "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+          }
+        },
+        {
+          "title": "Lyria 4: geração de música vira co-produção",
+          "body": "O novo modelo do DeepMind analisa o áudio, quebra a track em seções com timestamp (instrumentos, transições, BPM, estilo, letras) e monta um \"song plan\" antes de gerar. Renderiza a 48kHz até 5 minutos, com seções rerenderizáveis no lugar e stems extraíveis e trocáveis.",
+          "source": {
+            "label": "Google DeepMind, 15 dez",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+          }
+        },
+        {
+          "title": "O blog do Go abre o jogo sobre contribuições de LLM",
+          "body": "Post oficial do blog da linguagem analisa como as contribuições geradas ou assistidas por LLM estão mudando o volume, a qualidade e o processo de review do projeto upstream.",
+          "source": "go.dev/blog/llm-era"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Decisão virou primitiva de API com preço de centavos, a escala de agentes dentro de uma empresa ganhou números públicos e a regulação de pesos abertos deixou de ser hipótese. Do outro lado, o pentest autônomo já opera no crime sem pedir sofisticação ao operador."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-15",
       "date": "2026-12-15",
       "hook": "Skills e MCP de 15 de dezembro",
