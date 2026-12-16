@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-04h34",
+      "date": "2026-12-16",
+      "time": "04h34",
+      "hook": "BTC a US$ 44.194 · a zona de 44,3 mil aguentou seis investidas desde ontem e cedeu na sétima: queda rápida a 43,9 mil e o preço de volta à porta do degrau, agora por baixo dele",
+      "caption": "Leitura das 04h34: a perda deixou o preço operando na borda de baixo do antigo degrau, com o índice de clima do mercado em 6 de 100\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-04h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-04h34",
+      "slides": [
+        {
+          "title": "A sétima vez foi diferente",
+          "body": "Leitura das 04h34: a perda deixou o preço operando na borda de baixo do antigo degrau, com o índice de clima do mercado em 6 de 100"
+        },
+        {
+          "title": "US$ 44.194",
+          "body": "Δ1h -0,50% · Δ24h -0,06% · vol 24h 1,57 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O degrau de 44,3 mil foi atravessado e a reação parou antes de recuperá-lo · Smart Money: funding +0,0020% + L/S 2,68",
+          "source": "https://www.coinglass.com/Bitcoin"
+        },
+        {
+          "title": "A próxima linha é 44,1 mil",
+          "body": "Defesa $44.127 a $44.167 (-0,2%) · nível perdido $44.338 (+0,3%); acima dele, o reteste de $44.964 (+1,7%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Contratos novos na queda",
+          "body": "111,2 mil BTC em aberto, 0,8 mil a mais com o preço caindo; o prêmio pra segurar posição comprada encolhe a +0,0020% e caminha pro zero"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-03h33",
       "date": "2026-12-16",
       "time": "03h33",
