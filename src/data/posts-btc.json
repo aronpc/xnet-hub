@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-19h32",
+      "date": "2026-12-17",
+      "time": "19h32",
+      "hook": "BTC a US$ 45.567 passou o fim de tarde preso entre 45,8 e 46,2 mil. Na noite desta quinta a faixa cedeu para baixo: em uma hora o preço perdeu quase 1% e parou na casa dos 45,5 mil.",
+      "caption": "Leitura das 19h32: depois de horas dentro da mesma faixa, o movimento saiu por baixo e terminou a hora encostado na região de 45,4 a 45,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-19h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-19h32",
+      "slides": [
+        {
+          "title": "Saiu da faixa por baixo e parou em 45,5 mil",
+          "body": "Leitura das 19h32: depois de horas dentro da mesma faixa, o movimento saiu por baixo e terminou a hora encostado na região de 45,4 a 45,5 mil."
+        },
+        {
+          "title": "US$ 45.567",
+          "body": "Δ1h −0,92% · Δ24h +3,47% · vol 24h 1,24 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A vela das 19h fechou colada no mínimo da hora, sem recuperação · Smart Money: funding +0,0037% + L/S 2,19",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A hora passa pela zona de 45,4 mil",
+          "body": "Segurando 45.429 a 45.500 (−0,2%), os primeiros números são 45.811 (+0,5%) e 45.890 (+0,7%) · Abaixo de 45.429 (−0,3%), 45.000 (−1,2%) entra na conversa",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 19h32 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-17h32",
       "date": "2026-12-17",
       "time": "17h32",
