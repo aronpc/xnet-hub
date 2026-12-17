@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-06h44",
+      "date": "2026-12-17",
+      "time": "06h44",
+      "hook": "BTC em US$ 45.043 · a queda das 5h furou o chão da madrugada, não durou uma hora e o preço já devolveu tudo",
+      "caption": "Leitura das 06h44: o preço caiu abaixo da sequência de mínimas da madrugada e fechou de volta acima dela uma hora depois\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-06h44",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-06h44",
+      "slides": [
+        {
+          "title": "O buraco da madrugada já foi tapado",
+          "body": "Leitura das 06h44: o preço caiu abaixo da sequência de mínimas da madrugada e fechou de volta acima dela uma hora depois"
+        },
+        {
+          "title": "US$ 45.043",
+          "body": "Δ1h -0,27% · Δ24h +2,86% · vol 24h 1,45 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A queda ensaiada virou armadilha e o preço refez a perda na mesma hora · Smart Money: funding +0,0069% + L/S 2,52",
+          "source": "https://www.coinglass.com/Funding"
+        },
+        {
+          "title": "45,4 mil segue intocado",
+          "body": "Máximo de 24h a 0,7% do preço · Suporte $44.795 (-0,6%) · Resistência $45.363 (+0,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 06h44 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-04h33",
       "date": "2026-12-17",
       "time": "04h33",
