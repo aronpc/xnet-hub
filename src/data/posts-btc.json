@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-10h34",
+      "date": "2026-12-17",
+      "time": "10h34",
+      "hook": "BTC em US$ 45.506 · depois de três horas encostando no teto do dia, o preço deu um passo atrás e levou parte do otimismo junto: é a terceira hora seguida de apetite menor",
+      "caption": "Leitura das 10h34: recuo de 0,7% sob o topo de 24h, com os contratos em aberto caindo junto do preço, o desenho clássico de dinheiro saindo devagar\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-10h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-10h34",
+      "slides": [
+        {
+          "title": "Pausa pra digerir o impulso",
+          "body": "Leitura das 10h34: recuo de 0,7% sob o topo de 24h, com os contratos em aberto caindo junto do preço, o desenho clássico de dinheiro saindo devagar"
+        },
+        {
+          "title": "US$ 45.506",
+          "body": "Δ1h -0,71% · Δ24h +4,74% · vol 24h 1,52 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Consolidação entre US$ 45,4 mil e US$ 45,9 mil decide o próximo passo · Smart Money: funding +0,0085% + L/S 2,30",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Rumo definido na faixa de 45,4 a 46 mil",
+          "body": "Suporte US$ 45.429 (-0,2%) · Resistência US$ 46.000 (+1,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 10h34 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-08h35",
       "date": "2026-12-17",
       "time": "08h35",
