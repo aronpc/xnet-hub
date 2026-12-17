@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-16-23h32",
+      "date": "2026-12-16",
+      "time": "23h32",
+      "hook": "BTC em US$ 44.796 · a passagem acima do topo durou uma hora",
+      "caption": "Leitura das 23h32: atravessou o topo do canal, tocou 45,3 mil e fechou outra vez abaixo dele · a janela de 24h segue no positivo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-16-23h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-16-23h32",
+      "slides": [
+        {
+          "title": "Passou, espetou e voltou",
+          "body": "Leitura das 23h32: atravessou o topo do canal, tocou 45,3 mil e fechou outra vez abaixo dele · a janela de 24h segue no positivo"
+        },
+        {
+          "title": "US$ 44.796",
+          "body": "Δ1h +0,32% · Δ24h +0,59% · vol 24h 1,54 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A hora acima não atraiu posição nova: contratos abertos caem pela 2ª hora seguida · Smart Money: funding +0,0036% + L/S 3,10",
+          "source": "https://www.coinglass.com/Funding"
+        },
+        {
+          "title": "44,9 mil decide a noite",
+          "body": "Acima de 44,9 mil, o próximo número é o topo de 45,3 mil · Suporte $44.303 (-1,1%) · Resistência $44.898 (+0,2%)"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 23h32 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-22h33",
       "date": "2026-12-16",
       "time": "22h33",
