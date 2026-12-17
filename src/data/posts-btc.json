@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-14h32",
+      "date": "2026-12-17",
+      "time": "14h32",
+      "hook": "BTC a US$ 46.241 passou pelo teto que segurou o preço a manhã toda: alta de 1,41% na hora, dia acumulando +6,5%, e o sentimento do mercado ainda no fundo da escala",
+      "caption": "Leitura das 14h32: o preço está acima de qualquer fechamento das últimas 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-14h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-14h32",
+      "slides": [
+        {
+          "title": "O teto cedeu",
+          "body": "Leitura das 14h32: o preço está acima de qualquer fechamento das últimas 24 horas"
+        },
+        {
+          "title": "US$ 46.241",
+          "body": "Δ1h +1,41% · Δ24h +6,54% · vol 24h 1,35 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "O topo das 24 horas foi superado e o dia acumula +6,5% com o termômetro de sentimento em 8, mínimo da escala: preço sobe sem euforia · Smart Money: funding +0,0050% + L/S 2,34",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O teste é segurar os 46,3 mil",
+          "body": "Seguir acima de 46,4 mil (+0,4%) encaminha aos redondos de 46,5 mil e 46,8 mil · Recuar de 46,3 mil (−0,1%) devolve os 45,9 mil (−0,8%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 14h32 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-13h33",
       "date": "2026-12-17",
       "time": "13h33",
