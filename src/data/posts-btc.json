@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-15h32",
+      "date": "2026-12-17",
+      "time": "15h32",
+      "hook": "BTC a US$ 46.202 tentou pela segunda vez seguida a zona mais alta das últimas 24 horas e, de novo, não ficou: o dia ainda preserva alta de 5,5%",
+      "caption": "Leitura das 15h32: dois toques no mesmo ponto em duas horas e nenhum deles segurou\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-15h32",
+      "slides": [
+        {
+          "title": "A zona alta não deixou entrar",
+          "body": "Leitura das 15h32: dois toques no mesmo ponto em duas horas e nenhum deles segurou"
+        },
+        {
+          "title": "US$ 46.202",
+          "body": "Δ1h −0,08% · Δ24h +5,51% · vol 24h 1,31 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Depois de +5,5% no dia, o preço passou a oscilar entre 46,1 e 46,5 mil · Smart Money: funding +0,0041% + L/S 2,25",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Para cima, 46,8 mil; para baixo, 45,9 mil",
+          "body": "Acima de 46,5 mil (+0,6%), o próximo número é 46,8 mil · Abaixo de 46,1 mil (−0,2%), 45,9 mil (−0,7%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 15h32 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-14h32",
       "date": "2026-12-17",
       "time": "14h32",
