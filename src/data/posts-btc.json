@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-04h33",
+      "date": "2026-12-17",
+      "time": "04h33",
+      "hook": "BTC em US$ 45.233 · depois de seis velas paradas no mesmo lugar, o preço saiu pra cima com algo novo: os contratos em aberto voltaram a crescer junto com ele",
+      "caption": "Leitura das 04h33: a vela das 4h passou pelos toques de topo da madrugada e o interesse em aberto voltou a subir junto do preço, o que faltava nas tentativas de ontem\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-04h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-04h33",
+      "slides": [
+        {
+          "title": "A subida chegou com companhia",
+          "body": "Leitura das 04h33: a vela das 4h passou pelos toques de topo da madrugada e o interesse em aberto voltou a subir junto do preço, o que faltava nas tentativas de ontem"
+        },
+        {
+          "title": "US$ 45.233",
+          "body": "Δ1h +0,54% · Δ24h +2,47% · vol 24h 1,47 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Saiu da indecisão das últimas horas com máximas e mínimas subindo em sequência · Smart Money: funding +0,0080% + L/S 2,65",
+          "source": "https://www.coinglass.com/Funding"
+        },
+        {
+          "title": "Só falta o topo de 45,4 mil",
+          "body": "É o máximo de 24h, a 0,3% do preço atual · Suporte $45.073 (-0,4%) · Resistência $45.363 (+0,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 04h33 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-01h33",
       "date": "2026-12-17",
       "time": "01h33",
