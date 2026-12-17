@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-16h32",
+      "date": "2026-12-17",
+      "time": "16h32",
+      "hook": "Depois de duas tentativas frustradas na zona alta, quem cedeu foi a parte de baixo: BTC a US$ 45.947 deixou a faixa dos 46 mil, mas segue em alta de 4,8% no dia",
+      "caption": "Leitura das 16h32: a vela das 16h deixou a faixa dos 46 mil e o preço passou a oscilar na área de 45,9 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-16h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-16h32",
+      "slides": [
+        {
+          "title": "A tarde cobrou parte de volta",
+          "body": "Leitura das 16h32: a vela das 16h deixou a faixa dos 46 mil e o preço passou a oscilar na área de 45,9 mil"
+        },
+        {
+          "title": "US$ 45.947",
+          "body": "Δ1h −0,55% · Δ24h +4,82% · vol 24h 1,28 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Duas recusas na zona alta e, na sequência, a perda dos 46,1 mil mudaram o humor da tarde · Smart Money: funding +0,0041% + L/S 2,21",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A tarde passa por 46,1 mil",
+          "body": "Acima de 46,1 mil (+0,4%), a faixa do topo volta ao jogo · Abaixo de 45,9 mil (−0,1%), a próxima região é 45,5 mil (−1,0%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 16h32 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-15h32",
       "date": "2026-12-17",
       "time": "15h32",
