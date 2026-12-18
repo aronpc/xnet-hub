@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-00h33",
+      "date": "2026-12-18",
+      "time": "00h33",
+      "hook": "Logo depois da meia-noite o preço tocou 44.343, o menor das últimas 24 horas, e a queda parou ali. A primeira vela do dia fechou em alta e o BTC opera a 44.640, ainda abaixo dos 45 mil que caíram na noite passada.",
+      "caption": "O preço segue preso entre a mínima de 24h e os 45 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-00h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-00h33",
+      "slides": [
+        {
+          "title": "A queda esbarrou no menor preço do dia",
+          "body": "O preço segue preso entre a mínima de 24h e os 45 mil"
+        },
+        {
+          "title": "US$ 44.640",
+          "body": "Δ1h +0,25% · Δ24h -0,84% · vol 1,31 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Vela 00h rebate sobre a mínima e não devolve · Smart Money: funding 0,00% + L/S 2,33 · F&G 8",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Entre 44,3 mil e os 45 mil",
+          "body": "Suporte 44.343 (-0,7%) · Resistência 45.000 (+0,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "O intraday não dorme",
+          "body": "BTC intraday em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-23h33",
       "date": "2026-12-17",
       "time": "23h33",
