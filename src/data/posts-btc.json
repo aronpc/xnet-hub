@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-12h31",
+      "date": "2026-12-18",
+      "time": "12h31",
+      "hook": "Depois de um dia inteiro caindo, o preço acordou: +1,8% em uma hora devolveu o BTC a 45,1 mil, acima da marca de 44,8 que limitava a recuperação a manhã toda.",
+      "caption": "Primeira leitura de alta do dia depois de uma manhã inteira em queda\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-12h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-12h31",
+      "slides": [
+        {
+          "title": "A hora da virada",
+          "body": "Primeira leitura de alta do dia depois de uma manhã inteira em queda"
+        },
+        {
+          "title": "US$ 45.085",
+          "body": "Δ1h +1,8% · Δ24h -0,5% · vol 1,22 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "O preço atravessou 44,8 mil e saiu da parte de baixo da zona de 24h (43,8 a 46,5 mil) · Smart Money: funding +0,0057% + L/S 2,74 (73% longs)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "45,5 mil no radar",
+          "body": "Ultrapassar estica a recuperação até 46,2 a 46,5 mil; recuar a 44,8 mil devolve o preço à parte baixa do dia",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Sempre uma leitura nova",
+          "body": "O intraday atualiza de hora em hora em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-11h34",
       "date": "2026-12-18",
       "time": "11h34",
