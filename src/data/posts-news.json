@@ -2,6 +2,64 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-17",
+      "date": "2026-12-17",
+      "hook": "Skills e MCP · 17 de dezembro",
+      "caption": "A Anthropic fechou os dois gaps de produção dos agentes gerenciados, o Google adotou o runtime Claude na CLI dele, e o formato skill se espalhou de nicho pesado a freela brasileiro. Sete destaques.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-17",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-17",
+      "slides": [
+        {
+          "title": "Skills e MCP · 17 de dezembro",
+          "body": "A Anthropic fechou os dois gaps de produção dos agentes gerenciados, o Google adotou o runtime Claude na CLI dele, e o formato skill se espalhou de nicho pesado a freela brasileiro. Sete destaques."
+        },
+        {
+          "title": "Anthropic adiciona tracing e compaction",
+          "body": "A Claude Developer Platform ganhou rastreamento de API pra chamadas a modelos conselheiros e compaction automática nos Managed Agents, com uso de modelo e token por requisição exposto.",
+          "source": {
+            "label": "Releasebot · 16 dez",
+            "url": "https://releasebot.io/updates/anthropic"
+          }
+        },
+        {
+          "title": "Agents CLI do Google roda o Claude Agent SDK",
+          "body": "A CLI de agentes do Google Cloud passa a executar grafos LangGraph, agentes do Claude Agent SDK e hooks customizados, tudo no mesmo binário.",
+          "source": {
+            "label": "Google Cloud · 16 dez",
+            "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli"
+          }
+        },
+        {
+          "title": "Skill que escreve por você no Hinge",
+          "body": "Skill pra Claude Code e Codex que redige comentários e respostas no app de dating Hinge na sua voz, treinada no seu estilo pessoal de escrita.",
+          "source": "github.com/deonmenezes/hinge-skillAll"
+        },
+        {
+          "title": "Um time inteiro de BIM virou skills",
+          "body": "Um time de engenharia BIM, de modelagem de edifícios, destilou o conhecimento operacional em skills pra agentes de IA. Grátis e open source.",
+          "source": "github.com/chuongmep/bim-skills"
+        },
+        {
+          "title": "God's Eye: skill que audita e corrige UI",
+          "body": "Skill que audita uma interface existente, lista os problemas de design e aplica as correções por conta própria. Lançou no Show HN hoje.",
+          "source": "github.com/carlosphyll/gods-eye-in-design"
+        },
+        {
+          "title": "Rewrite it in Rust, agora como skill",
+          "body": "Skill, plugin de Claude Code e CLI que migra automaticamente qualquer código pra Rust. O clássico comentário 'have you considered rewriting it in Rust?' empacotado.",
+          "source": "github.com/luckberonne/rewrite-it-in-rust"
+        },
+        {
+          "title": "vitrine-skill: site premium por entrevista",
+          "body": "Skill em português pra Claude Code e Codex criar sites premium: entrevista o cliente, planeja e constrói com efeitos de rolagem e acabamento de agência.",
+          "source": "github.com/giovani-junior-dev/vitrine-skill"
+        },
+        {
+          "title": "A plataforma cresce e o formato se espalha",
+          "body": "A Anthropic fechou observabilidade e memória longa na própria API, e o Google adotou o runtime Claude na CLI dele. Enquanto isso, o formato skill alcançou de time de engenharia de prédios a app de dating e freela brasileiro. Pra testar: God's Eye como par das auditorias de tela."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-17",
       "date": "2026-12-17",
       "hook": "Projetos · 17 de dezembro",
