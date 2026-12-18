@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-11h34",
+      "date": "2026-12-18",
+      "time": "11h34",
+      "hook": "O fundo do dia, em 43,9 mil, foi testado há uma hora. Dali saiu a resposta: +0,7%, de volta a 44,3 mil. O dia segue em queda (-2,1%), e o sentimento continua em medo extremo.",
+      "caption": "Repique de +0,7% a partir da mínima · dia segue negativo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-11h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-11h34",
+      "slides": [
+        {
+          "title": "O fundo respondeu",
+          "body": "Repique de +0,7% a partir da mínima · dia segue negativo"
+        },
+        {
+          "title": "US$ 44.304",
+          "body": "Δ1h +0,7% · Δ24h -2,1% · vol 1,14 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique saiu do fundo, mas o preço segue no terço inferior da faixa de 24h, entre 43,8 e 46,5 mil · Smart Money: funding +0,0063% + L/S 2,60 (72% longs)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Faixa estreita: 43,8 a 44,8 mil",
+          "body": "Base da faixa: $43,8k (-1,1%) · teto próximo: $44,8k (+1,1%) · passar o teto estica a recuperação; ceder a base devolve a pressão",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Leitura fresca a cada hora",
+          "body": "O intraday atualiza em tempo real em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-10h34",
       "date": "2026-12-18",
       "time": "10h34",
