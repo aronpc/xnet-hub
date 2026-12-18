@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-21h35",
+      "date": "2026-12-17",
+      "time": "21h35",
+      "hook": "O BTC perdeu 45 mil na queda das 20h e chegou a US$ 44.527. Emendou daí uma recuperação de quase 2%, voltou a US$ 45.426 e agora encosta na região de 45,4 a 45,5 mil, por onde a queda começou.",
+      "caption": "O preço volta colado ao ponto em que a queda das 20h começou\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-21h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-21h35",
+      "slides": [
+        {
+          "title": "Reversão em V devolve o tombo da hora",
+          "body": "O preço volta colado ao ponto em que a queda das 20h começou"
+        },
+        {
+          "title": "US$ 45.426",
+          "body": "Δ1h +0,65% · Δ24h +0,85% · vol 1,28 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique de ~2% desde o fundo, vela de alta na 21h · Smart Money: funding +0,0047% + L/S 2,28",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A hora passa por segurar 45,5 mil",
+          "body": "Acima, alívio até 45,8 mil (+0,8%) · rejeição leva de volta ao teste de 45 mil (-0,9%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Leitura de hora em hora",
+          "body": "BTC intraday em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-20h32",
       "date": "2026-12-17",
       "time": "20h32",
