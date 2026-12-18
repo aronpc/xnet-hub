@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-20h32",
+      "date": "2026-12-17",
+      "time": "20h32",
+      "hook": "De 4,8% de alta no meio da tarde para 1,7% agora, com BTC a US$ 45.132. Na hora das 20, o preço atravessou a região de 45,4 a 45,5 mil de uma vez, sem reação de compra, e o movimento para baixo segue.",
+      "caption": "Leitura das 20h32: o preço deixou para trás a região que o segurava no fim da tarde e parou na casa dos 45,1 mil, a 0,3% dos 45 mil redondos.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-20h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-20h32",
+      "slides": [
+        {
+          "title": "Segunda hora seguida no vermelho",
+          "body": "Leitura das 20h32: o preço deixou para trás a região que o segurava no fim da tarde e parou na casa dos 45,1 mil, a 0,3% dos 45 mil redondos."
+        },
+        {
+          "title": "US$ 45.132",
+          "body": "Δ1h −0,95% · Δ24h +1,71% · vol 24h 1,24 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A região de 45,4 a 45,5 mil foi atravessada sem resposta de compra e virou teto da hora · Smart Money: funding +0,0038% + L/S 2,16, recuando leitura após leitura",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "45 mil é o número da noite",
+          "body": "Acima de 45.000 (−0,3%), a região perdida em 45.429 a 45.500 (+0,7%) ainda pode ser retomada, com 45.811 (+1,5%) na sequência · Abaixo de 45.000, o mínimo de 24h é 43.869 (−2,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura das 20h32 · o intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-19h32",
       "date": "2026-12-17",
       "time": "19h32",
