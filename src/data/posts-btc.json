@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-17-23h33",
+      "date": "2026-12-17",
+      "time": "23h33",
+      "hook": "Perto da meia-noite o BTC deixou passar os 45 mil e tocou 44.406, menor preço das últimas 24 horas. Já opera a 44.530. O que derrubou o preço foram posições compradas sendo fechadas à força, e o termômetro de medo do mercado marcou 8, em medo extremo.",
+      "caption": "Depois do toque em 44.406, o preço segue perto do menor nível do dia\n\nLeia: https://xbtc.aronpc.dev/#2026-12-17-23h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-17-23h33",
+      "slides": [
+        {
+          "title": "A recuperação da noite não passou das 23h",
+          "body": "Depois do toque em 44.406, o preço segue perto do menor nível do dia"
+        },
+        {
+          "title": "US$ 44.530",
+          "body": "Δ1h -2,01% · Δ24h -1,28% · vol 1,31 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Vela das 23h derrubou 45 mil com liquidação · Smart Money: funding ~0,00% + L/S 2,26 · F&G 8 (medo extremo)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "44,4 mil é a linha da hora",
+          "body": "Suporte 44.406 (-0,3%) · Resistência 45.000 (+1,1%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "O dia recomeça a cada hora",
+          "body": "BTC intraday em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-21h35",
       "date": "2026-12-17",
       "time": "21h35",
