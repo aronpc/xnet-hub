@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-07h32",
+      "date": "2026-12-18",
+      "time": "07h32",
+      "hook": "A recuperação da madrugada durou uma hora. Na vela das 7 o preço passou por baixo de 44,5 mil, superou a mínima de 24h e parou em 44.206, o menor valor do dia até aqui. Fechou em 44,3 mil, sem força, e o medo chegou a 10 na escala de 0 a 100, o piso da régua.",
+      "caption": "Queda retomada na hora 7 · 44.206 é o menor preço do dia · medo em 10, o mínimo da escala\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-07h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-07h32",
+      "slides": [
+        {
+          "title": "A recuperação durou uma hora",
+          "body": "Queda retomada na hora 7 · 44.206 é o menor preço do dia · medo em 10, o mínimo da escala"
+        },
+        {
+          "title": "US$ 44.333",
+          "body": "Δ1h -0,95% · Δ24h -3,12% · vol 1,24 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Quebra de 44,5 mil com vela fraca e capital novo entrando na venda · Smart Money: funding +0,0046% + L/S 2,35",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "44,2 mil segura a hora",
+          "body": "Abaixo dele vem 44 mil (-0,8%) · acima de 44.543 (+0,5%), alívio até 44.760 e 45 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "O intraday não dorme",
+          "body": "Leitura fresca a cada hora em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-06h33",
       "date": "2026-12-18",
       "time": "06h33",
