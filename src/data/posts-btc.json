@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-05h33",
+      "date": "2026-12-18",
+      "time": "05h33",
+      "hook": "Depois de cinco horas colado em 44,7 mil sem decidir nada, o mercado escolheu um lado. O piso da caixa cedeu e o BTC opera a 44.649. O detalhe: o interesse aberto cresceu junto com a queda, sinal de dinheiro novo entrando vendendo, e não de gente apenas saindo.",
+      "caption": "Cinco horas de compressão terminaram em venda e o preço perdeu a faixa dos 44,7 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-05h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-05h33",
+      "slides": [
+        {
+          "title": "A espera acabou para baixo",
+          "body": "Cinco horas de compressão terminaram em venda e o preço perdeu a faixa dos 44,7 mil"
+        },
+        {
+          "title": "US$ 44.649",
+          "body": "Δ1h -0,48% · Δ24h -0,70% · vol 1,29 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Lows ascendentes quebrados na hora 05 · Smart Money: funding -0,0009% + L/S 2,36 · OI subindo junto com a queda",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "44,3 mil abaixo · 44,9 mil acima",
+          "body": "Mínima de 24h em 44.343 (-0,7%) · topo antigo em 44.916 (+0,6%) e 45 mil logo na sequência",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "O intraday não dorme",
+          "body": "BTC intraday em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-00h33",
       "date": "2026-12-18",
       "time": "00h33",
