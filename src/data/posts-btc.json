@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-13h30",
+      "date": "2026-12-18",
+      "time": "13h30",
+      "hook": "Há duas horas o BTC ainda lutava para sair de 44,8 mil. Agora negocia a 45,7 mil, e o volume de contratos em aberto caiu de 115,4 para 115 mil BTC no caminho: a subida saiu mais de posições sendo fechadas do que de dinheiro novo.",
+      "caption": "Terceira hora seguida de recuperação, agora num degrau mais alto do dia\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-13h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-13h30",
+      "slides": [
+        {
+          "title": "A subida sem dinheiro novo",
+          "body": "Terceira hora seguida de recuperação, agora num degrau mais alto do dia"
+        },
+        {
+          "title": "US$ 45,7 mil",
+          "body": "Δ1h +1,2% · Δ24h +0,2% · vol 1,27 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "45,5 mil deixou de ser teto e virou chão; a marca seguinte é 46,2 mil · Smart Money: funding +0,0050% + L/S 2,70 (73% longs)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "46,2 mil é o topo das velas de 1h",
+          "body": "Acima disso, a faixa alta do dia vai até 46,5 mil; de volta a 45,5 mil (-0,3%), a leitura esfria e o piso seguinte é 44,8 mil · Resistência 46,2 mil (+1,2%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Sempre uma leitura nova",
+          "body": "O intraday atualiza de hora em hora em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-12h31",
       "date": "2026-12-18",
       "time": "12h31",
