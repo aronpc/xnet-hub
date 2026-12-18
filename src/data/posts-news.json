@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-17",
+      "date": "2026-12-17",
+      "hook": "IA · 17 de dezembro",
+      "caption": "O Google dominou o dia: modelo de ciberdefesa, voz com vídeo em tempo real e um acordo bilionário com a FTC. No mercado, o dinheiro do fim de ano segue pra camada enterprise de agentes. Sete destaques de hoje.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-17",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-17",
+      "slides": [
+        {
+          "title": "IA · 17 de dezembro",
+          "body": "O Google dominou o dia: modelo de ciberdefesa, voz com vídeo em tempo real e um acordo bilionário com a FTC. No mercado, o dinheiro do fim de ano segue pra camada enterprise de agentes. Sete destaques de hoje."
+        },
+        {
+          "title": "Gemini Titanium, o modelo que caça zero-days",
+          "body": "O Google lançou um Gemini dedicado a achar vulnerabilidades, testar exploits, corrigir e fazer red teaming. Num programa de teste de dois dias, achou mais de 100 zero-days críticos e 140 falhas desconhecidas no Chromium, cerca de cinco vezes mais achados verificados que os concorrentes. Lidera o ExploitBench PLUS com 63,5%.",
+          "source": {
+            "label": "Google · 16 dez",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+          }
+        },
+        {
+          "title": "Databricks vale US$ 236 bi",
+          "body": "Rodada estratégica de US$ 4 bilhões liderada pela TPG, com Clearlake e J.P. Morgan. O valuation saltou 24% sobre os US$ 190 bi de agosto, e o run-rate de receita passou dos US$ 8 bilhões, crescendo 70% ao ano. A empresa disse que não vai a IPO agora.",
+          "source": {
+            "label": "Reuters · 16 dez",
+            "url": "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/"
+          }
+        },
+        {
+          "title": "Replit compra a Cline a US$ 6,5 mi por cabeça",
+          "body": "Aquisição em ações avaliada em cerca de US$ 110 milhões. A Cline tem 17 engenheiros e pesquisadores, e 6,2 milhões de instalações do agente de código open source no VS Code. A Replit, avaliada em US$ 9 bilhões, prometeu manter o código aberto e quer vender agentes que rodam na infra do cliente.",
+          "source": {
+            "label": "The Information · 16 dez",
+            "url": "https://www.theinformation.com/newsletters/ai-agenda/replit-buys-small-coding-rival-paying-6-5-million-per-employee"
+          }
+        },
+        {
+          "title": "Gemini Live 1 fala, ouve e vê ao mesmo tempo",
+          "body": "Nova família do Google para conversas em tempo real full-duplex com áudio e vídeo: o modelo ouve, fala e vê em simultâneo, sem alternância de turnos. Saiu no mesmo dia que o Titanium.",
+          "source": {
+            "label": "Google · 16 dez",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+          }
+        },
+        {
+          "title": "Nemotron 3.5 Decision: decisão barata de agente",
+          "body": "Primeiro modelo de decisão da NVIDIA, open weights, 8 bilhões de parâmetros. Ele escolhe rápido entre opções pré-definidas nos passos de um agente, em dois modos de operação. A NVIDIA estima que 1 em cada 5 decisões de agente é simples o bastante pra delegar a ele.",
+          "source": {
+            "label": "NVIDIA · 15 dez",
+            "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+          }
+        },
+        {
+          "title": "Mais sites abrem a porta pros agentes do ChatGPT",
+          "body": "A OpenAI disse que um número crescente de sites passou a conceder acesso programático aos agentes do ChatGPT, em vez de bloqueá-los como bot.",
+          "source": {
+            "label": "Bloomberg · 16 dez",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents"
+          }
+        },
+        {
+          "title": "OpenAI esbarra nos bancos e ensaia IPO",
+          "body": "Bancos resistem a conceder crédito adicional, diz a Reuters. Executivos discutem IPO para a primavera, diz The Information. Contexto: novembro fechou 42% abaixo da meta de receita de produto.",
+          "source": {
+            "label": "Reuters · 16 dez",
+            "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
+          }
+        },
+        {
+          "title": "Google domina o dia, dinheiro segue pro enterprise",
+          "body": "O Google lançou três coisas de uma vez, Titanium, Live Duplex e acordo com a FTC, e segue cercado por regulação. As captações do fim de ano, de Databricks a Ramp, apontam na mesma direção: agentes empresariais. O item pra testar já é o Nemotron 3.5 Decision, que roda local e não custa por chamada."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-16",
       "date": "2026-12-16",
       "hook": "Skills e MCP de 16 de dezembro",
