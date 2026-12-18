@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-10h34",
+      "date": "2026-12-18",
+      "time": "10h34",
+      "hook": "O aviso da manhã se cumpriu: 44,2 mil não segurou. O preço passou por baixo de 44 mil pela primeira vez no dia, renovou a mínima em 43.878 e voltou colado à linha. E a queda segue alimentada: pela segunda hora seguida o interesse aberto cresce junto com o preço em queda. Entraram contratos novos na venda, e não apenas gente fechando posição.",
+      "caption": "Mínima do dia renovada em 43.878 · preço de volta à linha dos 44 mil · segunda hora de contratos novos na queda\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-10h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-10h34",
+      "slides": [
+        {
+          "title": "A queda ganhou reforço novo",
+          "body": "Mínima do dia renovada em 43.878 · preço de volta à linha dos 44 mil · segunda hora de contratos novos na queda"
+        },
+        {
+          "title": "US$ 44.004",
+          "body": "Δ1h -0,95% · Δ24h -4,35% · vol 1,21 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Topos descendo desde ontem: 44.916, 44.716, 44.598 · interesse aberto crescendo junto com a queda · Smart Money: funding +0,0077% + L/S 2,40",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A hora decide nos 44 mil",
+          "body": "Fechar abaixo de 44 mil aponta 43.878 (-0,3%) e extensão a 43,5 mil · recuperar 44.322 (+0,7%) e 44.598 (+1,3%) devolve 44.716 e 45 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "O intraday não dorme",
+          "body": "Leitura fresca a cada hora em xbtc.aronpc.dev"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-07h32",
       "date": "2026-12-18",
       "time": "07h32",
