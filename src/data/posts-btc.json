@@ -2,6 +2,40 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-14h31",
+      "date": "2026-12-18",
+      "time": "14h31",
+      "hook": "O repique da tarde durou pouco. Uma hora depois de passar de 45,7 mil, o BTC já negocia a 45,3 mil: a marca de 45,5 mil, superada na primeira hora da recuperação, voltou a segurar o preço por cima. O dia volta ao vermelho, com queda de 2,0%.",
+      "caption": "Ganho da tarde foi devolvido e o preço voltou à faixa da manhã\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-14h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-14h31",
+      "slides": [
+        {
+          "title": "O repique durou uma hora",
+          "body": "Ganho da tarde foi devolvido e o preço voltou à faixa da manhã"
+        },
+        {
+          "title": "US$ 45,3 mil",
+          "body": "Δ1h -0,8% · Δ24h -2,0% · vol 1,25 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A recuperação estancou abaixo de 45,5 mil e o preço voltou a cair · Smart Money: funding +0,0024% + L/S 2,63 (72,5% longs)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "45,0 mil decide a próxima hora",
+          "body": "Suporte 45,0 mil (-0,6%) · Resistência 45,5 mil (+0,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Contratos em aberto voltaram a subir",
+          "body": "OI foi de 115,0 para 115,5 mil BTC nesta leitura",
+          "source": "https://www.coinglass.com/OpenInterest"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-13h30",
       "date": "2026-12-18",
       "time": "13h30",
