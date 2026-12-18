@@ -2,6 +2,53 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-17",
+      "date": "2026-12-17",
+      "hook": "Projetos · 17 de dezembro",
+      "caption": "Dia de agentes construindo mundo: motor de física 3D, MMO em Unreal e filme procedural por código. E o buraco mais óbvio de segurança da era de agentes virou produto aberto. Seis destaques.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-17",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-17",
+      "slides": [
+        {
+          "title": "Projetos · 17 de dezembro",
+          "body": "Dia de agentes construindo mundo: motor de física 3D, MMO em Unreal e filme procedural por código. E o buraco mais óbvio de segurança da era de agentes virou produto aberto. Seis destaques."
+        },
+        {
+          "title": "AI-IAM: identidade pra humanos e agentes",
+          "body": "Repo de ontem que explodiu: governança enterprise de identidade pra agentes de IA, com OIDC, JWT, token exchange e um gateway de RBAC que unifica as permissões de pessoas e agentes, inclusive chaves do tipo sk_live.",
+          "source": "github.com/huizhi-ai/AI-IAM"
+        },
+        {
+          "title": "physika: física de verdade pros agentes",
+          "body": "Biblioteca aberta de física pra agentes de IA: corpos rígidos, fratura e destruição integrados ao Blender, até 15 vezes mais rápida que o pipeline tradicional de simulação.",
+          "source": "github.com/voyager-so/physika"
+        },
+        {
+          "title": "MMO em Unreal 5.9 construído por agentes",
+          "body": "World of Oldcraft: The Broken Sky é um MMO online de mundo aberto, jogável, desenvolvido por agentes de IA sobre Unreal Engine 5.9. O repo documenta o processo inteiro.",
+          "source": "github.com/witnesstodark/broken-sky"
+        },
+        {
+          "title": "Manhattan em 8K, feita por código no Blender",
+          "body": "Um filme de 10 segundos em 8K de Manhattan, construído inteiramente com código no Blender. Vem com fonte, tutorial e pipeline completos.",
+          "source": "github.com/Prithvi-Web/cinematic-city-blender"
+        },
+        {
+          "title": "lowb: radar de preços de assinatura de IA",
+          "body": "Monitor aberto que agrega mais de 1.400 sites de revenda e intermediação e 39.500 ofertas, comparando em tempo real o preço de ChatGPT Plus e Pro, Claude, Gemini e afins fora do site oficial.",
+          "source": "github.com/xuliang2024/lowb"
+        },
+        {
+          "title": "TokenGotchi: seu agente de código é um bichinho",
+          "body": "Pet virtual de macOS em que os bichos são os seus agentes de código: você alimenta com tokens, conversa e deixa eles colaborarem entre si.",
+          "source": "github.com/RosanaL/TokenGotchi"
+        },
+        {
+          "title": "Agentes passaram a construir o mundo",
+          "body": "O dia mostra agentes saindo da tela: física 3D, MMO em Unreal, filme procedural. E o buraco de identidade virou produto aberto no AI-IAM. O item prático é o lowb, termômetro grátis do preço real de assinatura antes de renovar."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-17",
       "date": "2026-12-17",
       "hook": "IA · 17 de dezembro",
