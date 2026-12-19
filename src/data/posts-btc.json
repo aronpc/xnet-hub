@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-06h34",
+      "date": "2026-12-19",
+      "time": "06h34",
+      "hook": "O começo da manhã levou o Bitcoin à máxima do dia, US$ 47.478. A visita durou pouco: o preço voltou aos 47,0 mil, de novo dentro do trecho onde o mercado se arrasta desde ontem à noite. O clima também mudou. Os contratos em aberto caíram pela primeira vez em quatro leituras; quem empurrou a tentativa está recolhendo em vez de reforçar. O saldo do dia segue positivo, com ganho de 5,3% sobre 24 horas.",
+      "caption": "Toque na máxima do dia, US$ 47.478, devolvido na sequência · preço de volta aos 47,0 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-06h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-06h34",
+      "slides": [
+        {
+          "title": "47,5 mil foi só uma visita",
+          "body": "Toque na máxima do dia, US$ 47.478, devolvido na sequência · preço de volta aos 47,0 mil"
+        },
+        {
+          "title": "US$ 47,0 mil",
+          "body": "Δ1h -0,4% · Δ24h +5,3% · vol US$ 1,27 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Investida sem confirmação virou recuo: contratos em aberto caem pela 1ª vez em 4 leituras · Smart Money: funding +0,0072% + L/S 2,21",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O dia se decide entre 46,8 e 47,5 mil",
+          "body": "Chão do trecho $46,8k (-0,3%) · topo $47,5k (+1,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-05h32",
       "date": "2026-12-19",
       "time": "05h32",
