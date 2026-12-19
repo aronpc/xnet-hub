@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-15h32",
+      "date": "2026-12-19",
+      "time": "15h32",
+      "hook": "A maior queda de uma hora do dia ficou sem continuação: a vela das 15h fechou apertada dentro da anterior, com um quarto do volume negociado, e o preço segue perto de 46,8 mil dólares. Quem vendeu os 47 mil não voltou a empurrar; quem compra também não.",
+      "caption": "Na hora seguinte ao tombo, mudaram de mão só 221 BTC, quatro vezes menos\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-15h32",
+      "slides": [
+        {
+          "title": "O tombo das 14h parou aí",
+          "body": "Na hora seguinte ao tombo, mudaram de mão só 221 BTC, quatro vezes menos"
+        },
+        {
+          "title": "US$ 46.759",
+          "body": "Δ1h +0,17% · Δ24h +2,1% · vol US$ 0,94 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Depois do tombo, o preço ficou no meio do trecho de 46,6 a 47,0 mil, sem dono · Smart money: funding +0,009% + L/S 1,86",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Segurar ou devolver",
+          "body": "Mínima da queda $46,6k (-0,4%) · $47,0k como limite por cima (+0,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-14h31",
       "date": "2026-12-19",
       "time": "14h31",
