@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-18-15h31",
+      "date": "2026-12-18",
+      "time": "15h31",
+      "hook": "Uma hora depois de cair a 45,3 mil, o BTC mudou de direção: passou de novo por cima dos 45,5 mil e negocia a 45,9 mil, colado no topo do dia. A hora fecha em alta de 1,3% e o viés volta ao positivo.",
+      "caption": "Preço subiu de volta à casa dos 45,9 mil, perto do topo do dia\n\nLeia: https://xbtc.aronpc.dev/#2026-12-18-15h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-18-15h31",
+      "slides": [
+        {
+          "title": "Bastou uma hora pra virar a tarde",
+          "body": "Preço subiu de volta à casa dos 45,9 mil, perto do topo do dia"
+        },
+        {
+          "title": "US$ 45,9 mil",
+          "body": "Δ1h +1,3% · Δ24h -0,7% · vol 1,24 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Cinco velas de 1h seguidas no verde, preço encostando no topo do dia · Smart Money: funding +0,0032% + L/S 2,58 (72,1% longs)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O topo do dia é o próximo teste",
+          "body": "Suporte $45,5k (-0,8%) · Resistência $46,2k (+0,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-14h31",
       "date": "2026-12-18",
       "time": "14h31",
