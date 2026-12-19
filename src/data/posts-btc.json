@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-10h30",
+      "date": "2026-12-19",
+      "time": "10h30",
+      "hook": "O Bitcoin soma 7,5% nas últimas 24 horas e voltou a rondar os 47,5 mil dólares, o teto do dia. O ânimo não acompanhou: o índice de medo e ganância marcou 12 nesta manhã, faixa de medo extremo. Preço em alta e clima de cautela na mesma manhã.",
+      "caption": "Rali de 24h (+7,5%) com o preço de volta à porta dos US$ 47.478, o topo do dia\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-10h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-10h30",
+      "slides": [
+        {
+          "title": "Alta sem torcida",
+          "body": "Rali de 24h (+7,5%) com o preço de volta à porta dos US$ 47.478, o topo do dia"
+        },
+        {
+          "title": "US$ 47.232",
+          "body": "Δ1h +0,12% · Δ24h +7,46% · vol US$ 1,18 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Movimento de 24h segue inteiro, preço colado no topo do intervalo · Smart Money: funding +0,007% + L/S 1,94",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O empurrão acima dos 47,5 mil",
+          "body": "Suporte $47,0k (-0,5%) · Resistência $47,5k (+0,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-06h34",
       "date": "2026-12-19",
       "time": "06h34",
