@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-19h31",
+      "date": "2026-12-19",
+      "time": "19h31",
+      "hook": "A subida das 18h tocou 47.333 e não passou; a hora seguinte desceu a 47.004 antes de voltar. Em duas horas, o preço visitou as duas extremidades do trecho e terminou no meio, em 47.136 dólares.",
+      "caption": "A vela das 18h fechou abaixo do topo que tocou; a das 19h buscou o apoio e voltou\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-19h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-19h31",
+      "slides": [
+        {
+          "title": "O trecho aguentou",
+          "body": "A vela das 18h fechou abaixo do topo que tocou; a das 19h buscou o apoio e voltou"
+        },
+        {
+          "title": "US$ 47.136",
+          "body": "Δ1h −0,12% · Δ24h +3,1% · vol US$ 0,84 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O topo das últimas horas segurou e o preço voltou ao meio do trecho · Smart money: funding +0,01% + L/S 1,85 (65% long)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Cada ponta diz uma coisa",
+          "body": "Apoio em 47.000 (−0,3%) · Limite superior 47.333 (+0,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-18h32",
       "date": "2026-12-19",
       "time": "18h32",
