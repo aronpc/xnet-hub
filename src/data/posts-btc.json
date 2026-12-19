@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-18h32",
+      "date": "2026-12-19",
+      "time": "18h32",
+      "hook": "O que faltava às 16h apareceu: depois de três horas presas entre 46,8 e 47,1 mil, a vela das 18h passou de 47.092 e tocou 47.333, com o volume quase dobrando. Na frente, o máximo das últimas 24 horas.",
+      "caption": "Primeiro movimento de compra em 4 horas quebrou os topos das 16h e 17h\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-18h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-18h32",
+      "slides": [
+        {
+          "title": "Dessa vez com volume",
+          "body": "Primeiro movimento de compra em 4 horas quebrou os topos das 16h e 17h"
+        },
+        {
+          "title": "US$ 47.194",
+          "body": "Δ1h +0,37% · Δ24h +3,2% · vol US$ 0,87 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "372 BTC na vela das 18h, contra 194 na anterior, e ninguém aumentando aposta · Smart money: funding +0,01% + L/S 1,85 (65% long)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Só o teto do dia",
+          "body": "Piso 47.000 (−0,4%) · Máx 24h 47.478 (+0,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-16h32",
       "date": "2026-12-19",
       "time": "16h32",
