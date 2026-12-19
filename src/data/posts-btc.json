@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-00h31",
+      "date": "2026-12-19",
+      "time": "00h31",
+      "hook": "A madrugada foi boa para o Bitcoin: acumulou 5,4% em 24 horas e negocia a 46,9 mil dólares, a menos de 1% da máxima do dia. O índice de medo e ganância, porém, segue em 12, ainda na faixa de medo extremo. O mercado subiu, o medo não saiu do lugar.",
+      "caption": "Preço a 0,9% da máxima do dia com F&G em 12, medo extremo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-00h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-00h31",
+      "slides": [
+        {
+          "title": "A madrugada subiu, o medo ficou",
+          "body": "Preço a 0,9% da máxima do dia com F&G em 12, medo extremo"
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h +0,3% · Δ24h +5,4% · vol US$ 1,27 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Ganho do dia puxado por cobertura de posições, com contratos em aberto em leve queda · Smart Money: funding +0,0100% + L/S 2,23 (69,0% longs)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A casa dos 47 mil decide a próxima hora",
+          "body": "Suporte $46,3k (-1,2%) · Resistência $47,3k (+0,9%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-15h31",
       "date": "2026-12-18",
       "time": "15h31",
