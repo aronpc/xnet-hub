@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-16h32",
+      "date": "2026-12-19",
+      "time": "16h32",
+      "hook": "A queda das 14h devolveu o que tomou: duas horas depois de perder os 47 mil, o bitcoin opera de novo acima do piso, e o ganho do dia voltou a 2,9%. A recuperação ainda é mansa, com movimentação bem menor que a da queda.",
+      "caption": "Primeira hora acima de 47 mil desde a quebra, ainda sem força no volume\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-16h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-16h32",
+      "slides": [
+        {
+          "title": "A volta por cima",
+          "body": "Primeira hora acima de 47 mil desde a quebra, ainda sem força no volume"
+        },
+        {
+          "title": "US$ 47.024",
+          "body": "Δ1h +0,57% · Δ24h +2,9% · vol US$ 0,92 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Primeira hora de volta ao piso perdido desde as 14h, com 64% das contas ainda compradas · Smart money: funding +0,01% + L/S 1,81",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Uma hora acima de 47.092",
+          "body": "Piso 47.000 (−0,1%) · Teto do dia 47.478 (+1,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-15h32",
       "date": "2026-12-19",
       "time": "15h32",
