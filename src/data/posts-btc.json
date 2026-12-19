@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-03h33",
+      "date": "2026-12-19",
+      "time": "03h33",
+      "hook": "Depois de ganhar 7% em dois dias, o Bitcoin parou de andar: são cinco horas seguidas dentro de um corredor de menos de 500 dólares, entre 46,8 e 47,3 mil. O teto do trecho vem caindo aos poucos, o chão subindo. O gráfico virou um funil, e o preço já está chegando na ponta.",
+      "caption": "Corredor de 46,8 a 47,3 mil apertando a cada hora, depois do ganho de +7,1% desde 43,8 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-03h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-03h33",
+      "slides": [
+        {
+          "title": "Cinco horas no mesmo trecho",
+          "body": "Corredor de 46,8 a 47,3 mil apertando a cada hora, depois do ganho de +7,1% desde 43,8 mil"
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h -0,1% · Δ24h +4,7% · vol US$ 1,27 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Região dos 47,2 mil recusada pela 5ª vez, com o chão do trecho subindo a cada hora · Smart Money: funding +0,0066% + L/S 2,18",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Toda a tensão está nos 47,3 mil",
+          "body": "Borda de baixo $46,8k (-0,3%) · borda de cima $47,3k (+0,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-00h31",
       "date": "2026-12-19",
       "time": "00h31",
