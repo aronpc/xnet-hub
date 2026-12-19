@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-13h33",
+      "date": "2026-12-19",
+      "time": "13h33",
+      "hook": "O Bitcoin completa cinco horas seguidas dentro da mesma faixa, entre 47 e 47,5 mil dólares, e deu o primeiro sinal de cansaço do dia: os fechamentos de hora em hora caíram pela primeira vez. O impulso das últimas 24 horas, que passava de 7% pela manhã, encolheu para 3,3%.",
+      "caption": "Impulso de 24h caiu pela metade: de +7,5% de manhã para +3,3% agora\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-13h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-13h33",
+      "slides": [
+        {
+          "title": "Cinco horas no corredor",
+          "body": "Impulso de 24h caiu pela metade: de +7,5% de manhã para +3,3% agora"
+        },
+        {
+          "title": "US$ 47.181",
+          "body": "Δ1h -0,33% · Δ24h +3,3% · vol US$ 0,94 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Quinta hora na faixa de 47,0k a 47,5k e primeira sequência de baixas de 1h no dia · Smart money: funding +0,002% + L/S 1,92",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A saída da faixa",
+          "body": "Piso $47,0k (-0,4%) · Teto $47,5k (+0,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-10h30",
       "date": "2026-12-19",
       "time": "10h30",
