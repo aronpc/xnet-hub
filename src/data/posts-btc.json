@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-05h32",
+      "date": "2026-12-19",
+      "time": "05h32",
+      "hook": "O funil das últimas horas chegou ao fim. O Bitcoin atravessou o teto que descia hora após hora e tocou US$ 47.478, a máxima do dia. O carimbo ainda não veio: o preço voltou a 47,2 mil na sequência. Um detalhe pesa a favor. Os contratos em aberto subiram pela terceira hora seguida, sinal de dinheiro novo entrando junto com o movimento.",
+      "caption": "Sete horas de compressão terminaram na máxima do dia, US$ 47.478 · preço agora em 47,2 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-05h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-05h32",
+      "slides": [
+        {
+          "title": "O funil abriu para cima",
+          "body": "Sete horas de compressão terminaram na máxima do dia, US$ 47.478 · preço agora em 47,2 mil"
+        },
+        {
+          "title": "US$ 47,2 mil",
+          "body": "Δ1h +0,2% · Δ24h +6,3% · vol US$ 1,27 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Sétima vela de compressão resolveu para cima, com contratos em aberto subindo pela 3ª hora seguida · Smart Money: funding +0,0061% + L/S 2,16",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Tudo agora depende dos 47,5 mil",
+          "body": "Suporte $47,0k (-0,4%) · Resistência $47,5k (+0,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-03h33",
       "date": "2026-12-19",
       "time": "03h33",
