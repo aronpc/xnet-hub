@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-04h38",
+      "date": "2026-12-20",
+      "time": "04h38",
+      "hook": "A hora 03 passou por cima de 46.530 e tocou 46.704, o topo da madrugada. A hora 04 devolveu: perdeu o degrau, passou por baixo de 46.408 e voltou a estabilizar em 46.466 dólares. E trouxe um detalhe que a madrugada ainda não tinha mostrado: vendedor novo entrando, não só compra fechando.",
+      "caption": "Fechamentos das últimas quatro horas: 46.399, 46.470, 46.671 e agora 46.466\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-04h38",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-04h38",
+      "slides": [
+        {
+          "title": "A alta de três velas durou uma hora",
+          "body": "Fechamentos das últimas quatro horas: 46.399, 46.470, 46.671 e agora 46.466"
+        },
+        {
+          "title": "US$ 46.466",
+          "body": "Δ1h −0,14% · Δ24h −1,5% · vol 24h US$ 580 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "OI subiu na queda para 113,3k BTC (+0,3%): posição nova vendendo, não só reposição · Funding +0,01% · L/S 1,98, com 66% em compra",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Londres abre na próxima vela",
+          "body": "Abaixo do piso de 46.408 aparece 46.288 (−0,38%) · Acima de 46.530 (+0,14%) volta o topo de 46.704 (+0,51%) · Ontem a vela de Londres foi a 2ª mais pesada do dia",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-03h33",
       "date": "2026-12-20",
       "time": "03h33",
