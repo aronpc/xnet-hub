@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-21h32",
+      "date": "2026-12-19",
+      "time": "21h32",
+      "hook": "A tarde inteira entre 47,0 e 47,3 mil. Na vela das 21h o preço saiu por baixo: tocou 46.807 e opera agora em 46.926 dólares, na primeira hora fora da faixa desde a 16h.",
+      "caption": "Mínimo em 46.807 na vela das 21h; o preço não voltou pra dentro da faixa\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-21h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-21h32",
+      "slides": [
+        {
+          "title": "A tarde durou até as 21h",
+          "body": "Mínimo em 46.807 na vela das 21h; o preço não voltou pra dentro da faixa"
+        },
+        {
+          "title": "US$ 46.926",
+          "body": "Δ1h −0,41% · Δ24h −0,2% · vol US$ 0,72 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A saída por baixo veio com volume fraco e ninguém ampliando posição (OI 114,3k estável) · Smart money: funding +0,01% + L/S 1,89 (65% compridas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O fechamento desta vela decide",
+          "body": "Abaixo de 46.800 (−0,3%), região de 46.677; acima de 47.000 (+0,2%), repique pra dentro da faixa · F&G 13, medo extremo",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-19h31",
       "date": "2026-12-19",
       "time": "19h31",
