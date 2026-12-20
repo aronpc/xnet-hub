@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-06h33",
+      "date": "2026-12-20",
+      "time": "06h33",
+      "hook": "A hora 05 cravou 46.668 dentro da zona de 46.588 a 46.675, a mesma que parou a madrugada, e não passou. A hora 06 desceu, atropelou o degrau de 46.530 e espremeu o fundo do dia até 46.343 antes de a compra aparecer. Seis velas presas no corredor de 46.340 a 46.700: a compressão está no limite.",
+      "caption": "A recompra devolveu o preço a 46.508, de volta ao meio do corredor\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-06h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-06h33",
+      "slides": [
+        {
+          "title": "O teto rejeitou, o fundo segurou",
+          "body": "A recompra devolveu o preço a 46.508, de volta ao meio do corredor"
+        },
+        {
+          "title": "US$ 46.508",
+          "body": "Δ1h −0,24% · Δ24h −1,08% · vol 24h US$ 535 mi (Binance)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Sem dinheiro novo em nenhuma ponta: OI cedeu a 113,0k BTC · Funding +0,01%, neutro · L/S 2,01, com 67% do posicionamento em alta",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "46.408 é a linha da verdade",
+          "body": "Abaixo de 46.408 (−0,2%), o piso do dia é 46.288 (−0,5%) · Acima de 46.704 (+0,4%), vêm 46.800 (+0,6%) e 47.000 (+1,1%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-05h32",
       "date": "2026-12-20",
       "time": "05h32",
