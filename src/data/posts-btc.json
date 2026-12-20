@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-10h33",
+      "date": "2026-12-20",
+      "time": "10h33",
+      "hook": "A faixa de 46.588 a 46.704 segurou o preço a manhã toda. A vela das 10 levou meia hora pra resolver: atravessou a faixa, passou os 47 mil e bateu em 47.442, com 1.352 BTC trocados de mão nesse intervalo, mais de cinco vezes o ritmo médio do dia. A queda de ontem ficou praticamente devolvida. O detalhe que escapa: o mercado de contratos nem se mexeu, sinal de compra firme em vez de dinheiro novo entrando.",
+      "caption": "O topo do impulso, 47.442, ficou a 11 dólares da máxima de 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-10h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-10h33",
+      "slides": [
+        {
+          "title": "Meia hora que devolveu a queda de ontem",
+          "body": "O topo do impulso, 47.442, ficou a 11 dólares da máxima de 24 horas"
+        },
+        {
+          "title": "US$ 47.262",
+          "body": "Δ1h +1,51% · Δ24h −0,16% · vol 24h US$ 599 mi (Binance)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A vela das 10 varreu a faixa que segurava a manhã com o maior volume da janela · Open interest parado em 113,1k BTC: movimento sem contratos novos · Funding +0,000%, neutro · L/S 2,04, com 67% em compra",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "A máxima de 24 horas está a 0,4%",
+          "body": "Acima de 47.453 (+0,40%), terreno inédito acima da faixa do dia, com 47.800 e 48.000 na sequência · Abaixo do redondo 47.000 (−0,55%), volta o reteste de 46.704 e 46.588",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-09h32",
       "date": "2026-12-20",
       "time": "09h32",
