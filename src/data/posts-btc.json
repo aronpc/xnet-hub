@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-19h32",
+      "date": "2026-12-20",
+      "time": "19h32",
+      "hook": "A queda das 18h carimbou a perda dos 46.588 com volume de verdade: 608 BTC na vela, a maior desde as 13h, fechada em 46.399. A das 19h tentou 46.504, parou no meio da faixa e escorregou até 46.221. Três níveis trocaram de papel em três horas.",
+      "caption": "Depois dos 46.588 e dos 46.263, o preço testa agora os dois fundos deixados às 18h e 19h\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-19h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-19h32",
+      "slides": [
+        {
+          "title": "Três horas, três papéis trocados",
+          "body": "Depois dos 46.588 e dos 46.263, o preço testa agora os dois fundos deixados às 18h e 19h"
+        },
+        {
+          "title": "US$ 46.221",
+          "body": "Δ1h −0,94% · Δ24h −1,78% · vol 24h US$ 643 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A tentativa de alta em 46.719 devolveu 1,1% · 69% das contas seguem compridas, L/S 2,24, e o funding subiu pela terceira rodada seguida (+0,0057%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Sobrou um degrau",
+          "body": "Fechamento 1h abaixo de 46.160 encaminha o fundo do dia, 45.900 (−0,70%) · fechar de volta acima de 46.476 (+0,55%) traz folga rumo aos 46.588",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-18h32",
       "date": "2026-12-20",
       "time": "18h32",
