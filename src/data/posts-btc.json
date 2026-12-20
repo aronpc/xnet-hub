@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-05h32",
+      "date": "2026-12-20",
+      "time": "05h32",
+      "hook": "Londres abriu e foi direto encostar no teto da madrugada: 46.668, dentro da faixa de 46.588 a 46.675 que parou o teste das 03h. O chão perdido às 04h voltou a segurar. Só que a subida ainda não trouxe dinheiro novo: a vela de Londres carrega 113 BTC em 31 minutos, contra 874 ontem, quando foi a 2ª mais pesada do dia.",
+      "caption": "Quatro fechamentos de uma hora seguidos em alta: 46.470, 46.533, 46.556 e agora 46.619\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-05h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-05h32",
+      "slides": [
+        {
+          "title": "Sobe de preço, não de convicção",
+          "body": "Quatro fechamentos de uma hora seguidos em alta: 46.470, 46.533, 46.556 e agora 46.619"
+        },
+        {
+          "title": "US$ 46.619",
+          "body": "Δ1h +0,33% · Δ24h −1,40% · vol 24h US$ 544 mi (Binance)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "OI recuou de 113,3k pra 113,0k com o preço subindo: reposição de posição, não entrada nova · Funding +0,01% · L/S 2,00, com 67% em compra",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acima de 46.704, a faixa cede",
+          "body": "Acima de 46.704 (+0,18%) abre 46.800 (+0,39%) e 47.000 (+0,82%) · Abaixo de 46.530 (−0,19%) devolve 46.408 (−0,45%) e 46.288 (−0,71%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-04h38",
       "date": "2026-12-20",
       "time": "04h38",
