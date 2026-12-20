@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-02h32",
+      "date": "2026-12-20",
+      "time": "02h32",
+      "hook": "O repique da meia-noite não segurou: quatro fechamentos de uma hora em queda, mínimo novo em 46.288 e volume dobrando na última hora. BTC a 46.301 dólares, e quem comprou a queda ainda não viu resposta de preço.",
+      "caption": "O repique do tombo já foi devolvido; cada hora fecha um pouco mais abaixo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-02h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-02h32",
+      "slides": [
+        {
+          "title": "Queda em degraus, resposta nenhuma",
+          "body": "O repique do tombo já foi devolvido; cada hora fecha um pouco mais abaixo"
+        },
+        {
+          "title": "US$ 46.301",
+          "body": "Δ1h −0,29% · Δ24h −1,37% · vol US$ 0,59 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Dinheiro novo comprou a queda sem mover o preço: OI em 113,5k BTC (+0,5% na hora), funding +0,01% e 66% das posições em compra (L/S 1,91)"
+        },
+        {
+          "title": "Segunda visita ao mínimo da madrugada",
+          "body": "46.148 (−0,33%) segurou o primeiro teste depois da meia-noite; 46.530 (+0,49%) é o teto rejeitado na última hora",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-00h35",
       "date": "2026-12-20",
       "time": "00h35",
