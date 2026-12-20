@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-15h31",
+      "date": "2026-12-20",
+      "time": "15h31",
+      "hook": "A hora das 14 tentou esticar a alta e foi rejeitada: tocou 46.884 e voltou a fechar em 46.719, quinze dólares acima do nível que sustenta o dia. Quem entrou no repique começou a sair. A posição aberta devolveu a alta da hora anterior e a fatia comprada parou de bater recorde pela primeira vez no dia. Sábado raso, 77 BTC negociados em meia hora.",
+      "caption": "A vela das 14 fechou em 46.719 e o dia se decide nos 180 dólares entre 46.704 e 46.884\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-15h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-15h31",
+      "slides": [
+        {
+          "title": "Salvo por quinze dólares",
+          "body": "A vela das 14 fechou em 46.719 e o dia se decide nos 180 dólares entre 46.704 e 46.884"
+        },
+        {
+          "title": "US$ 46.753",
+          "body": "Δ1h −0,17% · Δ24h +0,06% · vol 24h US$ 649 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Tentativa de alta devolvida no topo; posição aberta caiu pra 111,9k BTC · Smart money: funding −0,001% · L/S 2,25",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Quem ceder primeiro",
+          "body": "Abaixo de 46.704 (−0,1%) reabre 46.588 · Acima de 46.884 (+0,3%) vêm 47.000 e o pico 24h 47.442",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-14h31",
       "date": "2026-12-20",
       "time": "14h31",
