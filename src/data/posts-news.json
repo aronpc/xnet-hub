@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-20",
+      "date": "2026-12-20",
+      "hook": "Repos de IA em 20 de dezembro",
+      "caption": "A janela trouxe uma linguagem para provar código de agente, uma onda 3D inteira e ferramentas fechando o ciclo de revisão.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-20",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-20",
+      "slides": [
+        {
+          "title": "Repos de IA em 20 de dezembro",
+          "body": "A janela trouxe uma linguagem para provar código de agente, uma onda 3D inteira e ferramentas fechando o ciclo de revisão."
+        },
+        {
+          "title": "Rattle: código com prova formal, 21 mil estrelas em 2 dias",
+          "body": "Linguagem tipo Rust em que o código carrega pré e pós-condições com provas verificadas até o binário x86 (checker AnTT); builds de debug miram 10× o Rust. Um dia após o lançamento, um dev externo já tinha achado 3 bugs no parser formalmente \"verificado\".",
+          "source": {
+            "label": "GitHub — 17 dez",
+            "url": "https://github.com/anthropics/rattle"
+          }
+        },
+        {
+          "title": "bob: 3D, luz e path tracing num arquivo de 1,08 MB",
+          "body": "Modelagem 3D, iluminação e path tracing feitos para agentes de IA, sem dependências, num único arquivo. Foi o repositório de IA que mais cresceu na janela.",
+          "source": {
+            "label": "GitHub — 18 dez",
+            "url": "https://github.com/Bndrwe/bob"
+          }
+        },
+        {
+          "title": "Grafos de código no Spanner cortam tokens de agentes",
+          "body": "Ferramenta open-source do Google Cloud persiste grafos de código no Spanner e alimenta o agente de coding só com o contexto relevante, reduzindo o consumo de tokens.",
+          "source": {
+            "label": "Google Cloud — 19 dez",
+            "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+          }
+        },
+        {
+          "title": "html-canvas: protótipos lado a lado, feedback fixado",
+          "body": "Ferramenta local que junta protótipos HTML interativos num canvas compartilhado e devolve feedback \"pinado\" direto ao agente de código.",
+          "source": {
+            "label": "GitHub — 19 dez",
+            "url": "https://github.com/tt-a1i/html-canvas"
+          }
+        },
+        {
+          "title": "Chicane: iscas web open-source contra agentes de ataque",
+          "body": "A Manifold Security liberou em código aberto um sistema de decoys web que desgasta agentes de ataque automatizados antes de chegarem em alvos reais.",
+          "source": {
+            "label": "Manifold Security — 19 dez",
+            "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+          }
+        },
+        {
+          "title": "Claude Code, Codex e Antigravity no mesmo PC",
+          "body": "Projeto faz chats de agentes de código diferentes trocarem mensagens entre si por título de conversa, num único Windows.",
+          "source": {
+            "label": "GitHub — 18 dez",
+            "url": "https://github.com/khangvicky/Ui_Nexus_Agent"
+          }
+        },
+        {
+          "title": "Confiar no código do agente",
+          "body": "Três frentes se cruzam: provar (Rattle), contextualizar (grafos de código) e revisar (html-canvas, mobile-runner). A onda 3D dominou a janela, com bob, astra-3d-studio e até um engine escrito em Rattle em menos de 24 horas. A pergunta que fica: revisar depois ou provar antes?"
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-20",
       "date": "2026-12-20",
       "hook": "IA em 20 de dezembro",
