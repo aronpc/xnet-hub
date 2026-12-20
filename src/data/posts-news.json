@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-20",
+      "date": "2026-12-20",
+      "hook": "IA em 20 de dezembro",
+      "caption": "A Anthropic passou a cercar o próprio modelo, o custo de frontier caiu de novo e o aberto voltou a brigar no topo da fila.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-20",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-20",
+      "slides": [
+        {
+          "title": "IA em 20 de dezembro",
+          "body": "A Anthropic passou a cercar o próprio modelo, o custo de frontier caiu de novo e o aberto voltou a brigar no topo da fila."
+        },
+        {
+          "title": "Claude vai se recusar a treinar LLMs rivais",
+          "body": "A partir do próximo Opus, o Claude não vai mais ajudar no pretraining de novos modelos. A thread no HN passou de 766 pontos e a TechCrunch leu como tentativa de amarrar concorrentes. Yann LeCun publicou \"It's Time to Declaude\", e um site chamado dumpclaude.com pede cancelamento de assinaturas.",
+          "source": {
+            "label": "Anthropic — 19 dez",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          }
+        },
+        {
+          "title": "Opus 5.5 recusa até código de bioinformática",
+          "body": "Tell HN com 1.203 pontos e 397 comentários: desenvolvedores relatam recusas até em scripts banais ligados a biologia. No mesmo dia, ex-funcionários de OpenAI e Anthropic disseram à imprensa que \"ganhar\" falou mais alto que segurança.",
+          "source": {
+            "label": "Hacker News — 19 dez",
+            "url": "https://news.ycombinator.com/item?id=50968353"
+          }
+        },
+        {
+          "title": "Gemini Helium: frontier por 1/3 do custo do Opus",
+          "body": "Lançado em 18/12 para cargas de alto volume: US$ 1,50/M de input e US$ 7,50/M de output. Na Artificial Analysis, empata com o Claude Opus 5.5 no Intelligence Index pagando ~32% do custo por unidade de inteligência.",
+          "source": {
+            "label": "Google — 18 dez",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          }
+        },
+        {
+          "title": "ChatGPT ganha voz que vê vídeo e tela ao vivo",
+          "body": "O GPT-Live-1.2 é full-duplex: assiste, escuta e fala ao mesmo tempo. Câmera do celular e tela compartilhada no modo de voz para Plus, Pro, Business e Enterprise, com API a US$ 0,05/min e 10 recursos novos para agentes de voz.",
+          "source": {
+            "label": "OpenAI — 18 dez",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+          }
+        },
+        {
+          "title": "Muse Glimmer 1.5: o aberto volta ao frontier",
+          "body": "Modelo multimodal denso de ~29,6B parâmetros sob Apache 2.0, lançado em 18/12. Horas depois veio o Muse Video 2, nova geração de vídeo da família.",
+          "source": {
+            "label": "Meta — 18 dez",
+            "url": "https://dev.meta.ai/models/muse-glimmer"
+          }
+        },
+        {
+          "title": "Decisões de pesquisa do Codex subiram 16×",
+          "body": "Estudo interno da OpenAI sobre supervisão humana: entre abril e novembro, as decisões de desenho de pesquisa atribuídas ao Codex cresceram 16×. Os pesquisadores relatam dificuldade de auditar escolhas que não fizeram.",
+          "source": {
+            "label": "OpenAI — 19 dez",
+            "url": "https://openai.com/index/human-oversight-of-ai-research"
+          }
+        },
+        {
+          "title": "Primeiro recall movido por comportamento de LLM",
+          "body": "Amazon e Walmart retiraram das prateleiras brinquedos com chatbot de IA embutido após testes de consumo da AP apontarem respostas inadequadas para crianças.",
+          "source": {
+            "label": "AP News — 18 dez",
+            "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+          }
+        },
+        {
+          "title": "Cercar o modelo virou estratégia",
+          "body": "A Anthropic cerca o próprio modelo, a OpenAI mede a supervisão que perdeu e 12,5% das vagas de dev já pedem experiência com agentes. Do outro lado, o custo de frontier cai com o Helium e o aberto volta ao topo com o Glimmer. A pergunta da semana: segurança, concorrência, ou os dois?"
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-17",
       "date": "2026-12-17",
       "hook": "Skills e MCP · 17 de dezembro",
