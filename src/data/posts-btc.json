@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-11h32",
+      "date": "2026-12-20",
+      "time": "11h32",
+      "hook": "O avanço da manhã foi embora em meia hora. A vela das 11 já rodou 1.735 BTC, mais do que a vela das 10 inteira (1.352), e na direção oposta: o preço caiu pra baixo dos 47 mil, atravessou a zona de 46.588 a 46.704, deixou o degrau de 46.530 pra trás e parou encostado no fundo do dia, 46.263. Nos contratos, a posição aberta encolheu 1,7k BTC: quem estava dentro saiu, sem entrada de dinheiro novo.",
+      "caption": "46.338: a 0,2% do fundo do dia, com a vela mais movimentada da janela ainda aberta\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-11h32",
+      "slides": [
+        {
+          "title": "A vela das 11 virou o dia de cabeça pra baixo",
+          "body": "46.338: a 0,2% do fundo do dia, com a vela mais movimentada da janela ainda aberta"
+        },
+        {
+          "title": "US$ 46.338",
+          "body": "Δ1h −1,95% · Δ24h −1,60% · vol 24h US$ 677 mi (Binance)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Volume todo de saída: OI caiu de 113,1k pra 111,4k BTC e o L/S subiu pra 2,15 no tombo, compra presa em vez de fechada · Funding +0,001%, zerado · 68% do book ainda em compra",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "O fundo do dia está a 0,2%",
+          "body": "Abaixo de 46.263 (−0,2%), o caminho aponta 46.000 e o mínimo 24h em 45.900 · Acima de 46.530 (+0,4%), o repique encontra 46.588 a 46.704 e depois 47.000",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Medo extremo pela quinta leitura seguida",
+          "body": "F&G cravado em 13 desde as 07h · Leitura informativa de hora em hora, não é recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-10h33",
       "date": "2026-12-20",
       "time": "10h33",
