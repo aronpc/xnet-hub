@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-09h32",
+      "date": "2026-12-20",
+      "time": "09h32",
+      "hook": "O degrau de 46.530, perdido às 07h, foi reconquistado e o preço subiu até 46.601, a primeira visita desde as 06h à faixa que barrava a madrugada. O que mudou dessa vez foi o volume: cerca de 870 BTC por hora na vela das 09, contra média de 476, o ritmo mais quente desde a varredura da meia-noite. No caminho, três fundos em escada: 46.263, 46.350 e 46.418.",
+      "caption": "46.601: primeiro encostão na faixa de 46.588 a 46.704 desde as 06h, com quase o dobro do volume médio\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-09h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-09h32",
+      "slides": [
+        {
+          "title": "Três degraus pra cima, o teto à vista",
+          "body": "46.601: primeiro encostão na faixa de 46.588 a 46.704 desde as 06h, com quase o dobro do volume médio"
+        },
+        {
+          "title": "US$ 46.562",
+          "body": "Δ1h +0,15% · Δ24h −1,18% · vol 24h US$ 541 mi (Binance)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Três fundos mais altos, mas a OI parada em 113,0k BTC marca recompra, não entrada nova · Funding +0,003%, neutro · L/S 2,03, com 67% do book em compra",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O fechamento está colado na borda",
+          "body": "Passar de 46.588 (+0,06%) com a OI virando aponta o teto de 46.704 (+0,30%) · Perder o degrau de 46.530 (−0,07%) traz de volta os pisos 46.418 e 46.343",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-07h33",
       "date": "2026-12-20",
       "time": "07h33",
