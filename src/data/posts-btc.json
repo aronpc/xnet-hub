@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-18h32",
+      "date": "2026-12-20",
+      "time": "18h32",
+      "hook": "Quatro dias segurando o 46.704 e a vela das 17h acabou com a conta: fechou em 46.589, abaixo do nível pela primeira vez. A das 18h voltou pra conferir se a porta ainda abria, tocou 46.719 e foi recusada. Quem está comprado segue devolvendo aos poucos, agora pagando um pouco mais pra esperar. Livro raso: 142 BTC em meia hora.",
+      "caption": "O nível que segurou quatro fechamentos foi perdido às 17h e reprovou o primeiro reteste às 18h\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-18h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-18h32",
+      "slides": [
+        {
+          "title": "A defesa virou barreira",
+          "body": "O nível que segurou quatro fechamentos foi perdido às 17h e reprovou o primeiro reteste às 18h"
+        },
+        {
+          "title": "US$ 46.661",
+          "body": "Δ1h −0,29% · Δ24h −1,07% · vol 24h US$ 632 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Perdeu o 46.704 no fechamento das 17h e o reteste às 18h não convenceu · Smart money: funding +0,0043% · L/S 2,22",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A última defesa",
+          "body": "Fechamento 1h abaixo de 46.588 (−0,2%) devolve 46.476 e 46.263 · Fechar acima de 46.704 (+0,1%) reabre o caminho até 47.000",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-15h31",
       "date": "2026-12-20",
       "time": "15h31",
