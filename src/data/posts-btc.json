@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-12h33",
+      "date": "2026-12-20",
+      "time": "12h33",
+      "hook": "A vela das 11 fechou em 46.177, abaixo do piso do dia de 46.263, e parecia caminho aberto até 46.000. Não deu: a vela seguinte trocou só 287 BTC na primeira metade da hora, contra 2.308 na hora inteira do tombo, e devolveu o preço pra dentro da faixa. Nos contratos, o funding virou de +0,001% pra −0,001%: quem aposta na queda passou a pagar pra esperar.",
+      "caption": "US$ 46.358, de volta dentro da faixa do dia e com a venda sem fôlego pra continuar\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-12h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-12h33",
+      "slides": [
+        {
+          "title": "A queda acabou na vela seguinte",
+          "body": "US$ 46.358, de volta dentro da faixa do dia e com a venda sem fôlego pra continuar"
+        },
+        {
+          "title": "US$ 46.358",
+          "body": "Δ1h +0,04% · Δ24h −2,14% · vol 24h US$ 690 mi (Binance)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Venda exaurida na própria hora do tombo e preço de volta no piso · Smart money: funding −0,001% (virou negativo) + L/S 2,22 · OI 111,8k, parou de cair",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A próxima vela escolhe a porta",
+          "body": "Acima de 46.530 (+0,4%) volta a zona de rejeição de 46.588 a 46.704 · Fechamento abaixo de 46.263 (−0,2%) reacende 46.000 e o mínimo 24h em 45.900",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-11h32",
       "date": "2026-12-20",
       "time": "11h32",
