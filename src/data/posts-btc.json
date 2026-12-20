@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-14h31",
+      "date": "2026-12-20",
+      "time": "14h31",
+      "hook": "A manhã foi de ensaio: às 10 o preço passou dos 47 mil e voltou, às 11 caiu pro fundo do dia, ao meio-dia o furo no piso fechou sozinho. A vela das 13 mudou o padrão. Passou a porta de 46.588 com 25,9 milhões negociados na hora, fechou em 46.757, e a das 14 testou o mesmo nível por baixo e segurou. Pela primeira vez no dia a posição aberta subiu junto do preço, de 111,9k pra 112,0k BTC: entrada nova acompanhando o repique.",
+      "caption": "A hora das 13 passou o nível que segurou o dia e a das 14 confirmou por baixo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-14h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-14h31",
+      "slides": [
+        {
+          "title": "Primeiro chão novo do dia",
+          "body": "A hora das 13 passou o nível que segurou o dia e a das 14 confirmou por baixo"
+        },
+        {
+          "title": "US$ 46.834",
+          "body": "Δ1h +0,77% · Δ24h +0,05% · vol 24h US$ 658 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Primeira hora do dia fechando acima do velho teto · Smart money: funding −0,003% · L/S 2,33",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "47 mil de volta ao radar",
+          "body": "Chão novo em 46.704 (−0,3%) · Passada a referência 46.884 (+0,1%), vêm 47.000 e o topo 24h 47.442",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-12h33",
       "date": "2026-12-20",
       "time": "12h33",
