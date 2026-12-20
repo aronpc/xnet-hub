@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-00h35",
+      "date": "2026-12-20",
+      "time": "00h35",
+      "hook": "Pouco depois da meia-noite o preço despencou a 46.148 dólares, mínimo do dia, e quase todo o trecho voltou em minutos: agora 46.477. Movimento vertical com devolução rápida, cara de fundo testado às pressas.",
+      "caption": "O mínimo durou pouco; o preço opera de volta na faixa dos 46,4 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-00h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-00h35",
+      "slides": [
+        {
+          "title": "Caiu no fundo do dia e voltou",
+          "body": "O mínimo durou pouco; o preço opera de volta na faixa dos 46,4 mil"
+        },
+        {
+          "title": "US$ 46.477",
+          "body": "Δ1h −0,49% · Δ24h −0,92% · vol US$ 0,60 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda expulsou aposta posicionada em vez de atrair vendedores novos: OI 112,8k BTC caindo junto com o preço · Smart money: funding +0,01% + L/S 1,87",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Recuperar 46.675 muda o clima",
+          "body": "A faixa 46.675 (+0,4%) devolve a zona perdida na noite · o mínimo 46.150 (−0,7%) é a linha que segurou",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-23h32",
       "date": "2026-12-19",
       "time": "23h32",
