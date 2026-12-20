@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-19-23h32",
+      "date": "2026-12-19",
+      "time": "23h32",
+      "hook": "O 46.800 que decidia a vela das 21h não resistiu: a das 23h passou direto e encostou em 46.675, e o preço agora opera colado nesse fundo, em 46.707 dólares. A queda trouxe aposta nova do lado vendedor, e não apenas long se desfazendo.",
+      "caption": "46.675 tocado na vela das 23h, quase o 46.677 apontado às 21h30; preço sem reação por enquanto\n\nLeia: https://xbtc.aronpc.dev/#2026-12-19-23h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-19-23h32",
+      "slides": [
+        {
+          "title": "Bateu no fundo que valia",
+          "body": "46.675 tocado na vela das 23h, quase o 46.677 apontado às 21h30; preço sem reação por enquanto"
+        },
+        {
+          "title": "US$ 46.707",
+          "body": "Δ1h −0,66% · Δ24h −0,5% · vol US$ 0,59 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Open interest subindo (114,6k BTC) enquanto o preço cai: aposta nova do lado vendedor · Smart money: funding +0,01% + L/S 1,88 (65% compridas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Fundo 24h em jogo",
+          "body": "Abaixo de 46.580 (−0,3%) abre o trecho de 46,2 mil; recapturar 46.900/47.000 (+0,5%) devolve o piso rompido",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-21h32",
       "date": "2026-12-19",
       "time": "21h32",
