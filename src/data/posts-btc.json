@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-07h33",
+      "date": "2026-12-20",
+      "time": "07h33",
+      "hook": "Pela terceira vez no dia, o preço passou por baixo de 46.408 e atingiu 46.263, o ponto mais baixo desde a varredura da meia-noite. A recompra devolveu 46.400 dólares. O teste, porém, veio diferente: 492 BTC em meia hora, o maior ritmo do dia depois das 00h, e pela primeira vez com dinheiro novo entrando no lado da queda.",
+      "caption": "Três máximas seguidas mais baixas, de 46.704 a 46.493, encolheram o espaço pra entre 46,26 e 46,49 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-07h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-07h33",
+      "slides": [
+        {
+          "title": "O teste chegou mais pesado",
+          "body": "Três máximas seguidas mais baixas, de 46.704 a 46.493, encolheram o espaço pra entre 46,26 e 46,49 mil"
+        },
+        {
+          "title": "US$ 46.400",
+          "body": "Δ1h −0,23% · Δ24h −1,27% · vol 24h US$ 544 mi (Binance)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Primeira virada do OI no dia: 113,2k BTC subindo com o preço caindo, posição nova no lado de baixo · Funding +0,01%, neutro · L/S 2,00, com 67% do posicionamento em compra",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "46.288 decide a próxima hora",
+          "body": "Abaixo de 46.288 (−0,24%) aparecem o fundo de 46.148 (−0,54%) e o redondo 46.000 · Acima de 46.530 (+0,28%) volta à zona de rejeição, de 46.588 a 46.704",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-06h33",
       "date": "2026-12-20",
       "time": "06h33",
