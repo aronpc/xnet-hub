@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-03h33",
+      "date": "2026-12-20",
+      "time": "03h33",
+      "hook": "Depois de quatro horas fechando em queda, três velas seguidas fecharam em alta e a estrutura descendente quebrou: a hora 03 passou por cima de 46.530 e parou em 46.704. BTC a 46.671 dólares, com um detalhe: quem empurrou a subida foi posição sendo fechada, não entrada nova.",
+      "caption": "Fechamentos de 1h em sequência: 46.399, 46.470 e 46.671\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-03h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-03h33",
+      "slides": [
+        {
+          "title": "Três velas de alta e a queda ficou para trás",
+          "body": "Fechamentos de 1h em sequência: 46.399, 46.470 e 46.671"
+        },
+        {
+          "title": "US$ 46.671",
+          "body": "Δ1h +0,80% · Δ24h −0,59% · vol 24h US$ 597 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A subida ainda anda com dinheiro saindo: OI caiu para 113,0k BTC (−0,5% na hora), funding +0,01% e 66% das posições em compra (L/S 1,92)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Topo da madrugada em teste",
+          "body": "46.704 é o teto da noite; acima dele aparece 47.005 (+0,72%). Abaixo de 46.530 (−0,30%), o piso volta a ser 46.288",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura técnica de hora em hora, sem recomendação"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-02h32",
       "date": "2026-12-20",
       "time": "02h32",
