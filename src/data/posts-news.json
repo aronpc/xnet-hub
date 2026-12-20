@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-20",
+      "date": "2026-12-20",
+      "hook": "Skills e MCP em 20 de dezembro",
+      "caption": "O Claude Code coloca skills via MCP em disponibilidade geral e adiciona eventos no servidor, enquanto um bug de token completa 187 dias sem correção.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-20",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-20",
+      "slides": [
+        {
+          "title": "Skills e MCP em 20 de dezembro",
+          "body": "O Claude Code coloca skills via MCP em disponibilidade geral e adiciona eventos no servidor, enquanto um bug de token completa 187 dias sem correção."
+        },
+        {
+          "title": "MCP Server Skills chegam ao GA no 2.1.353",
+          "body": "Release de 18/12 com 137 entradas de changelog, 90 delas bugfixes. Skills servidas via MCP deixam o beta, o headless ganha --output-format json com earlier_results, o /rewind para de perder dados e o Runner Proxy self-hosted entra em beta.",
+          "source": {
+            "label": "GitHub — 18 dez",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+          }
+        },
+        {
+          "title": "Servidores MCP passam a publicar eventos",
+          "body": "Na mesma leva do 2.1.353, servidores MCP podem emitir eventos, um build que terminou por exemplo, para os quais o cliente do Claude assina e reage sozinho.",
+          "source": {
+            "label": "vandeblaak.com — 18 dez",
+            "url": "https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-18/?lang=en"
+          }
+        },
+        {
+          "title": "Tokens MCP seguem válidos após disconnect, há 187 dias",
+          "body": "Issue aberta no repositório claude-ai-mcp documenta que tokens de servidores MCP permanecem válidos depois da desconexão, sem correção até hoje.",
+          "source": {
+            "label": "GitHub issue — 20 dez",
+            "url": "https://github.com/anthropics/claude-ai-mcp/issues/451"
+          }
+        },
+        {
+          "title": "1 imagem + ideia confusa viram site 3D com scroll",
+          "body": "A immersive-section-skill, gratuita para Claude e ChatGPT, transforma uma imagem de referência e uma ideia mal formulada em site 3D com rolagem dirigida.",
+          "source": {
+            "label": "GitHub — 18 dez",
+            "url": "https://github.com/DanteboIz420/immersive-section-skill"
+          }
+        },
+        {
+          "title": "Tasklings: sessão que deu certo vira agente reutilizável",
+          "body": "Show HN que captura uma sessão bem-sucedida do Claude Code ou do Codex e a transforma em agente reutilizável para tarefas parecidas.",
+          "source": {
+            "label": "GitHub — 19 dez",
+            "url": "https://github.com/sshah03/tasklings"
+          }
+        },
+        {
+          "title": "ResearchBook: NotebookLM local com MCP nativo",
+          "body": "Ferramenta local de pesquisa documental estilo NotebookLM, open-source, com servidor MCP integrado de fábrica.",
+          "source": {
+            "label": "GitHub — 19 dez",
+            "url": "https://github.com/researchbook-team/ResearchBook"
+          }
+        },
+        {
+          "title": "A skill mudou de forma",
+          "body": "Skill deixou de ser só arquivo no repo: roda via MCP em GA, servidores emitem eventos e sessões viram artefato reutilizável. O update do Claude Code, 63 dias em aberto, é o que libera o resto. E a higiene de tokens é a conta que chega junto."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-20",
       "date": "2026-12-20",
       "hook": "Repos de IA em 20 de dezembro",
