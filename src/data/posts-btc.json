@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-04h34",
+      "date": "2026-12-21",
+      "time": "04h34",
+      "hook": "O topo do dia continua lá: a vela das 03h tocou 46.056 e fechou de volta abaixo; a das 04h tentou repetir e parou antes, em 46.035. Embaixo, o degrau de 45.825 chegou a ser furado por dez dólares (mínima 45.815) e segurou mesmo assim. O espaço entre as duas marcas só diminui, bem na hora em que a sessão de Londres entra. É dela que costuma vir o volume que decide esse tipo de empate.",
+      "caption": "Duas investidas devolvidas na zona 46.035/46.056; embaixo, o degrau aguentou um furo de dez dólares\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-04h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-04h34",
+      "slides": [
+        {
+          "title": "Londres entra para desempatar",
+          "body": "Duas investidas devolvidas na zona 46.035/46.056; embaixo, o degrau aguentou um furo de dez dólares"
+        },
+        {
+          "title": "US$ 45.998",
+          "body": "Δ1h +0,06% · Δ24h −0,92% · vol 24h US$ 769 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Recusas seguidas em 46.035/46.056 e mínimas subindo hora a hora · Smart money: funding +0,0026% e L/S 2,49 no extremo do dia, com 71% das contas compridas e OI subindo a 114 mil BTC",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O fechamento da hora resolve",
+          "body": "Acima de 46.056 (+0,13%) aparecem 46.136 (+0,30%) e 46.263 (+0,57%) · Se 45.825 (−0,38%) ceder, a faixa de 45.535/45.391 volta ao caminho",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-03h32",
       "date": "2026-12-21",
       "time": "03h32",
