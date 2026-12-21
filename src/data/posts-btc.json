@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-05h32",
+      "date": "2026-12-21",
+      "time": "05h32",
+      "hook": "O empate da madrugada não sobreviveu à abertura de Londres. A vela das 05h abriu em 45.978 e desceu até 45.434, negociando em meia hora 62% mais volume que a hora anterior inteira. O repique parou antes de 45.6 e a leitura fechou em 45.559, abaixo dos cinco closes anteriores. O custo de manter posição caiu pela metade e sete em cada dez contas seguem compradas: quem saiu, saiu à força.",
+      "caption": "45.825 cedeu com volume real na entrada de Londres; o repique morreu antes de 45.6\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-05h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-05h32",
+      "slides": [
+        {
+          "title": "A dobradiça cedeu",
+          "body": "45.825 cedeu com volume real na entrada de Londres; o repique morreu antes de 45.6"
+        },
+        {
+          "title": "US$ 45.559",
+          "body": "Δ1h −0,96% · Δ24h −2,34% · vol 24h US$ 801 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Perdeu a marca das 45.825 e fechou abaixo dos cinco closes anteriores · Smart money: funding +0,0010% e L/S 2,46, com 71% das contas compradas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A linha do repique é 45.434",
+          "body": "Acima de 45.825 (+0,58%), a faixa das 46.0 volta ao caminho · Abaixo de 45.391 (−0,37%), o dia fica sem referência menor na janela de 24h",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-04h34",
       "date": "2026-12-21",
       "time": "04h34",
