@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-08h34",
+      "date": "2026-12-21",
+      "time": "08h34",
+      "hook": "A terceira visita da manhã foi diferente das outras duas: o preço atravessou os 45 mil pela primeira vez, cavou 44.953, mínima do dia, e terminou a meia-hora brigando pelo número exato, a US$ 45.003. O custo de segurar a linha triplicou em três horas e o domingo de volume minguado não empurra pra nenhum lado: o mercado ficou grudado no 45.000.",
+      "caption": "As visitas anteriores paravam antes; esta atravessou o número e terminou colada nele\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-08h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-08h34",
+      "slides": [
+        {
+          "title": "Primeiro toque nos 45 mil",
+          "body": "As visitas anteriores paravam antes; esta atravessou o número e terminou colada nele"
+        },
+        {
+          "title": "US$ 45.003",
+          "body": "Δ1h −0,44% · Δ24h −3,24% · vol 24h US$ 840 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Terceira descida da manhã, cada uma mais baixa que a anterior · Smart money: funding +0,0082% (triplicou em 3h), L/S 2,49 com 71% compridas, OI em 114,6k BTC parou de subir",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O teste do número continua",
+          "body": "Fechar a hora abaixo de 44.953 (−0,11%) deixa a janela de 24h sem referência menor · Ultrapassar 45.283 (+0,62%) alivia o quadro e reabre 45.372/45.476",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-07h33",
       "date": "2026-12-21",
       "time": "07h33",
