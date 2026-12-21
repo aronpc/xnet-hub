@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-09h33",
+      "date": "2026-12-21",
+      "time": "09h33",
+      "hook": "A investida de baixa da manhã foi devolvida na mesma hora: o preço passou por 44.953, cravou 44.900 (mínima do dia) e fechou de volta em 45.159. Agora negocia a US$ 45.052, e o domingo de volume curto segue sem força pra definir o próximo trecho.",
+      "caption": "Primeira investida de baixa do dia achou compra e voltou atrás\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-09h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-09h33",
+      "slides": [
+        {
+          "title": "A queda parou em 44.900",
+          "body": "Primeira investida de baixa do dia achou compra e voltou atrás"
+        },
+        {
+          "title": "US$ 45.052",
+          "body": "Δ1h +0,11% · Δ24h −4,31% · vol 24h US$ 842 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique tímido depois da recusa em 44.900 · Smart money: funding +0,0100% (4ª alta seguida), L/S 2,66 com 73% compradas, OI 115,3k BTC voltou a subir",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Definição entre 44.900 e 45.283",
+          "body": "Fechar acima de 45.283 (+0,51%) firma a recuperação e reabre 45.372/45.476 · Perder 44.900 (−0,34%) no fechamento abre chão novo na janela de 24h",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-08h34",
       "date": "2026-12-21",
       "time": "08h34",
