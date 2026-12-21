@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-14h34",
+      "date": "2026-12-21",
+      "time": "14h34",
+      "hook": "A hora do almoço subiu 515 dólares até 45.480, o maior preço desde a queda de ontem à noite, e voltou ao lado de dentro na mesma vela. A 14h o teto ficou em 45.270, sem alcançar 45.300, e o preço recuou ao campo da manhã: US$ 45.052.",
+      "caption": "A vela da 13h passou acima de todas as máximas do dia e fechou de volta do lado de dentro\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-14h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-14h34",
+      "slides": [
+        {
+          "title": "A quebra que não convenceu",
+          "body": "A vela da 13h passou acima de todas as máximas do dia e fechou de volta do lado de dentro"
+        },
+        {
+          "title": "US$ 45.052",
+          "body": "Δ1h −0,28% · Δ24h −3,90% · vol 24h US$ 873 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Depois do erro por cima, o preço voltou ao campo da manhã e ficou lá · Smart money: funding +0,0053% · L/S 2,84 com 74% compridas · OI 117,8k BTC na primeira alta relevante do dia",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A prova da armadilha",
+          "body": "Suporte 44.912 (−0,31%), onde o preço parou três vezes em duas horas · Resistência 45.327 (+0,61%), cinco rejeições no dia",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-13h32",
       "date": "2026-12-21",
       "time": "13h32",
