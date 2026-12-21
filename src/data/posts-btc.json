@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-15h32",
+      "date": "2026-12-21",
+      "time": "15h32",
+      "hook": "Segurou a manhã inteira e cedeu no meio da tarde: a hora das 14h atravessou a faixa 44.912/44.944, mergulhou até 44.828 e fechou em 44.870, pela primeira vez do dia do lado de fora. O reteste da 15h parou em 44.925, e o preço segue em US$ 44.802, a 129 dólares da mínima das últimas 24 horas.",
+      "caption": "Primeira hora do dia fechada abaixo da faixa 44.912/44.944, com o dia em −4,18%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-15h32",
+      "slides": [
+        {
+          "title": "A linha que segurou a manhã",
+          "body": "Primeira hora do dia fechada abaixo da faixa 44.912/44.944, com o dia em −4,18%"
+        },
+        {
+          "title": "US$ 44.802",
+          "body": "Δ1h −0,55% · Δ24h −4,18% · vol 24h US$ 885 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A queda veio em câmera lenta e o reteste da 15h foi vendido na hora · Smart money: funding +0,0068% · L/S 2,83, com 74% das contas compridas · OI 118,1k BTC",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A mínima de 24h em jogo",
+          "body": "Suporte 44.673 (−0,29%) · Resistência 44.912 (+0,25%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-14h34",
       "date": "2026-12-21",
       "time": "14h34",
