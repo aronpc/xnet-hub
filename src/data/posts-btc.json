@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-13h32",
+      "date": "2026-12-21",
+      "time": "13h32",
+      "hook": "O domingo inteiro foi de topos recuando, e a hora do almoço finalmente mexeu no outro lado: as mínimas subiram pela primeira vez no dia (44.673, 44.912, 45.070) enquanto as máximas continuavam caindo. As duas pontas se aproximam num funil de 183 dólares, e a saída fica mais próxima a cada hora. BTC em US$ 45.182.",
+      "caption": "A hora do almoço negociou 18,2 milhões, um quarto da hora anterior: domingo de livro vazio\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-13h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-13h32",
+      "slides": [
+        {
+          "title": "O funil de 183 dólares",
+          "body": "A hora do almoço negociou 18,2 milhões, um quarto da hora anterior: domingo de livro vazio"
+        },
+        {
+          "title": "US$ 45.182",
+          "body": "Δ1h +0,48% · Δ24h −3,29% · vol 24h US$ 830 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Mínimas subindo pela 1ª vez no dia e máximas caindo, tudo comprimido num raio de 183 dólares · Smart money: funding +0,0034% em queda pela 5ª vez, L/S 2,81 com 74% compridas, OI 117,1k BTC",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A saída do funil",
+          "body": "Acima de 45.327 (+0,32%), a fila de topos cai pela 1ª vez hoje e 45.476 reaparece · Abaixo de 44.912 (−0,60%), a espera comprada desanda · Suporte 44.673 (−1,13%) · Resistência 45.367 (+0,41%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-12h33",
       "date": "2026-12-21",
       "time": "12h33",
