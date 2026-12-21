@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-00h33",
+      "date": "2026-12-21",
+      "time": "00h33",
+      "hook": "O aperto dos 350 dólares acabou resolvido para baixo: a vela das 23h varreu o fundo duplo 45.775/45.738, levou o menor preço do recorte a 45.511 e fechou em 45.644. Foram 50 milhões na hora, a mais pesada das últimas 24. A perda veio no corpo da vela, não ficou só no pavio.",
+      "caption": "Três velas de defesa terminaram no maior volume do recorte\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-00h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-00h33",
+      "slides": [
+        {
+          "title": "Quebra no corpo da vela",
+          "body": "Três velas de defesa terminaram no maior volume do recorte"
+        },
+        {
+          "title": "US$ 45.680",
+          "body": "Δ1h −0,67% · Δ24h −1,48% · vol 24h US$ 737 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Mínima renovada no fechamento da vela · Funding −0,0023% na segunda hora negativa · L/S 2,36, com 70% das contas compridas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Sem mapa abaixo de 45.511",
+          "body": "Perda de 45.511 (−0,4%) deixa 45.000 como próximo interesse · Retomada de 46.263 (+1,3%) anula a noite",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-23h33",
       "date": "2026-12-20",
       "time": "23h33",
