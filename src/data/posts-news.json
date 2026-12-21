@@ -2,6 +2,56 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-21",
+      "date": "2026-12-21",
+      "hook": "Skills e MCP, 21 de dezembro: leveza e manutenção",
+      "caption": "O compilador que cortou a memória do Claude Code abre pro público, memória persistente passa de 123 mil estrelas e manter skills deixa de ser trabalho manual.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-21",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-21",
+      "slides": [
+        {
+          "title": "Skills e MCP, 21 de dezembro: leveza e manutenção",
+          "body": "O compilador que cortou a memória do Claude Code abre pro público, memória persistente passa de 123 mil estrelas e manter skills deixa de ser trabalho manual."
+        },
+        {
+          "title": "Bun 1.5: o compilador AOT do Claude Code abre para todos",
+          "body": "O AOT compiler que o Claude Code usou para cortar 40% de memória chega ao Bun 1.5 para o público geral: JS e TypeScript compilam para binário nativo.",
+          "source": {
+            "label": "The New Stack, 20 dez",
+            "url": "https://thenewstack.io/bun-javascript-aot-compiler/"
+          }
+        },
+        {
+          "title": "claude-mem passa de 123 mil estrelas: memória vira padrão",
+          "body": "Captura o que o agente faz nas sessões, comprime com IA e injeta o contexto relevante nas sessões seguintes. Funciona com Claude Code, Codex, Gemini e Copilot.",
+          "source": "github.com/thedotmack/claude-mem"
+        },
+        {
+          "title": "Dois MCP servers para padrões de UI e captura responsiva",
+          "body": "Um encontra UI patterns, o outro captura páginas em desktop, tablet e phone. O ciclo de design-agent fecha local: referência visual entra, screenshot de verificação sai.",
+          "source": "github.com/huybndc/prompting-ui-mcp"
+        },
+        {
+          "title": "100+ micro-interações CSS empacotadas como skill",
+          "body": "Biblioteca de motion e micro-interações distribuída como Agent Skill e plugin do Claude Code para agentes de código.",
+          "source": "github.com/sidhanshumonga/uxe-skills"
+        },
+        {
+          "title": "AssetStudio: game assets 3D dirigidos por agente",
+          "body": "Geração de 3D pronto para engine, skeletal motion e VFX em tempo real, tudo comandado por agente de IA.",
+          "source": "github.com/ling-kong-ran/AssetStudio"
+        },
+        {
+          "title": "Um CLI que gera CLAUDE.md, audita skills e exporta hooks",
+          "body": "Consolida em uma ferramenta as três tarefas de setup que hoje se fazem à mão em cada repo, com playground live para testar.",
+          "source": "github.com/binkljinokef/claude-code"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Leveza vira critério de compra, com o Bun AOT fixando a régua que clientes pesados terão de cumprir. Memória entre sessões virou commodity, e quem tem muitas skills instaladas passou a precisar de ferramenta de auditoria: o ecossistema cresceu e chegou na fase de limpeza."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-21",
       "date": "2026-12-21",
       "hook": "Projetos, 21 de dezembro: a contra-ofensiva do aberto",
