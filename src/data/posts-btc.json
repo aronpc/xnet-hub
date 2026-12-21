@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-12h33",
+      "date": "2026-12-21",
+      "time": "12h33",
+      "hook": "O teto do dia vem recusando oferta desde a manhã: 45.476, 45.372, 45.367 e agora 45.327, cada topo mais baixo que o anterior. Embaixo, a vela das 11h cavou 44.673, mínima nova, e ainda fechou em 45.075. A leitura das 12h33 troca o LATERAL por BAIXA; o preço rodou de volta a US$ 44.967.",
+      "caption": "Um oitavo de todo o volume das últimas 24h passou na vela das 11h: 101,5 milhões numa hora só\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-12h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-12h33",
+      "slides": [
+        {
+          "title": "Teto e chão descendo juntos",
+          "body": "Um oitavo de todo o volume das últimas 24h passou na vela das 11h: 101,5 milhões numa hora só"
+        },
+        {
+          "title": "US$ 44.967",
+          "body": "Δ1h −0,17% · Δ24h −3,83% · vol 24h US$ 0,81 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Quatro rejeições no teto da manhã e mínima nova do dia em 44.673 · Smart money: funding +0,0047% em queda pela 4ª leitura, L/S 2,80 com 74% compradas, OI 117,0k BTC",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Tudo preso entre 44.673 e 45.327",
+          "body": "Acima de 45.327 (+0,80%), a sequência de topos decrescentes quebra e 45.476 reaparece no mapa · Abaixo de 44.673 (−0,65%), a janela de 24h perde a última referência até 44.5",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-11h30",
       "date": "2026-12-21",
       "time": "11h30",
