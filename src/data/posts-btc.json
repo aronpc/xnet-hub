@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-20h33",
+      "date": "2026-12-20",
+      "time": "20h33",
+      "hook": "A vela das 19h passou por baixo do fundo do dia, 45.738, com 1.004 BTC negociados, o maior volume desde as 13h, e fechou a hora em 45.982. A das 20h segurou a mínima acima do fundo e devolveu os 46.263. Quem foi buscar o chão encontrou comprador.",
+      "caption": "Preço de volta ao meio do corredor de quatro dias, a 46.370\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-20h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-20h33",
+      "slides": [
+        {
+          "title": "Uma visita rápida ao fundo do dia",
+          "body": "Preço de volta ao meio do corredor de quatro dias, a 46.370"
+        },
+        {
+          "title": "US$ 46.370",
+          "body": "Δ1h +0,32% · Δ24h −1,57% · vol 24h US$ 691 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Mínima das 24h rejeitada em volume pesado, máximas ainda encolhendo (46.999 → 46.719 → 46.504 → 46.411) · Funding +0,0068% na quarta alta seguida · L/S 2,28, com 70% das contas compridas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "46.476 decide a hora",
+          "body": "Fechar 1h acima valida o desenho e aponta 46.588 (+0,47%) · recusar e perder os 46.263 traz de volta as mínimas 45.970 (−0,86%) e 45.738 (−1,36%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-19h32",
       "date": "2026-12-20",
       "time": "19h32",
