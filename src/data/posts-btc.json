@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-23h33",
+      "date": "2026-12-20",
+      "time": "23h33",
+      "hook": "Três horas depois de perder 46.263, o preço ainda não fez fundo novo: as mínimas subiram de 45.775 para 45.878 e a faixa da hora fechou nos 350 dólares, a mais apertada da noite. O volume encolheu junto, 17,2 milhões em meia hora contra 27,4 milhões na vela anterior.",
+      "caption": "A quebra da noite parou numa reação quieta, com menos dinheiro na mesa\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-23h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-23h33",
+      "slides": [
+        {
+          "title": "Três velas sem fundo novo",
+          "body": "A quebra da noite parou numa reação quieta, com menos dinheiro na mesa"
+        },
+        {
+          "title": "US$ 45.990",
+          "body": "Δ1h +0,13% · Δ24h −1,38% · vol 24h US$ 740 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Mínimas e topos do repique subindo pela terceira vela seguida · Funding −0,0026%, primeira leitura negativa do dia · L/S 2,32, com 70% das contas compridas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Compressão de 350 dólares",
+          "body": "Piso do fundo duplo 45.775 (−0,47%) · Teto da hora 46.263 (+0,59%), a 35 dólares do último repique",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-22h33",
       "date": "2026-12-20",
       "time": "22h33",
