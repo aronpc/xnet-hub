@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-07h33",
+      "date": "2026-12-21",
+      "time": "07h33",
+      "hook": "O caminho apontado às 06h foi percorrido: a vela das 07h deixou o 45.260 para trás e parou em 45.100, a cem dólares do número redondo. O 45.000 afastou o mercado pela segunda vez na manhã e devolveu o preço à região dos 45,2 mil, mas cada defesa acontece um degrau abaixo, com voltas cada vez mais curtas: 45.476 às 06h, 45.372 às 07h. Pela primeira vez na manhã o interesse em contratos cresceu junto com a mínima, sinal de dinheiro novo na queda, enquanto o custo de manter posição dobrou e sete em cada dez contas seguem compradas.",
+      "caption": "A vela das 07h perdeu o 45.260 e parou em 45.100, a cem dólares do 45.000, que afastou de novo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-07h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-07h33",
+      "slides": [
+        {
+          "title": "Segunda defesa, um degrau abaixo",
+          "body": "A vela das 07h perdeu o 45.260 e parou em 45.100, a cem dólares do 45.000, que afastou de novo"
+        },
+        {
+          "title": "US$ 45.201",
+          "body": "Δ1h −0,37% · Δ24h −2,81% · vol 24h US$ 827 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Degraus descendentes: perdeu o 45.260 e a volta foi rebatida no 45.372 · Smart money: funding +0,0053% (dobrou), L/S 2,49 com 71% compridas, OI de 114,5 mil BTC subindo na mínima",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O 45.100 decide a hora",
+          "body": "Fechar abaixo de 45.100 (−0,22%) entrega o 45.000 e abre a casa dos 44 · Acima de 45.372 (+0,38%) retoma o fundo perdido e reabre os 45,6 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-06h33",
       "date": "2026-12-21",
       "time": "06h33",
