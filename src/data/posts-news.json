@@ -2,6 +2,53 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-21",
+      "date": "2026-12-21",
+      "hook": "Projetos, 21 de dezembro: a contra-ofensiva do aberto",
+      "caption": "No mesmo dia em que os labs fechados apertam as regras, o open-weight responde: modelo de 284B em MIT puro, agente que roda numa GPU só e TTS que cabe num chip de três dólares.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-21",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-21",
+      "slides": [
+        {
+          "title": "Projetos, 21 de dezembro: a contra-ofensiva do aberto",
+          "body": "No mesmo dia em que os labs fechados apertam as regras, o open-weight responde: modelo de 284B em MIT puro, agente que roda numa GPU só e TTS que cabe num chip de três dólares."
+        },
+        {
+          "title": "INTELLECT-4: 284B abertos sob MIT puro e 1M de contexto",
+          "body": "MoE de 284B no total e 13B ativos, pós-treinado do DeepSeek-V4-Flash-Base. Terminal-Bench 2.1 em 81,0 e US$ 0,10 por milhão de tokens no OpenRouter. Uma análise independente contesta o placar divulgado de 13/14 vitórias sobre o DeepSeek-V4-Flash: lidera em 7.",
+          "source": "huggingface.co/PrimeIntellect/INTELLECT-4"
+        },
+        {
+          "title": "NVIDIA Cascade-3: coding agentic com 3B ativos numa única GPU",
+          "body": "Híbrido MoE+Mamba de ~31,6B no total e ~3B ativos por token, contexto de 1M e rodando em uma H100 só. SWE-bench Verified em 75,7 e Terminal-Bench 2.1 em 85,3, com queda honesta para 19,1 no TB 4.0. GGUFs comunitários já existem.",
+          "source": "neurohive.io"
+        },
+        {
+          "title": "MITNC: a licença MIT que proíbe a Anthropic fez 14 mil estrelas em 2 dias",
+          "body": "O repo the-shop/mitnc propõe termos permissivos estilo MIT para todos, menos para a Anthropic PBC. São 2.088 pontos no HN desde 19 de dezembro: a disputa lab fechado contra comunidade ganhou artefato jurídico próprio.",
+          "source": "github.com/the-shop/mitnc"
+        },
+        {
+          "title": "sanoTTS: voz neural que roda num chip de US$ 3",
+          "body": "TTS de 294k a 2,27M parâmetros que roda em microcontrolador, browser ou Python. Builds da comunidade desceram a 8.979 parâmetros, uns 2,8 kB, tamanho de QR code. A variante de 53 kB marcou 4,23% de WER.",
+          "source": "github.com/Ampixa/sanoTTS"
+        },
+        {
+          "title": "Xibe: agente de código que sobe em 47 ms usando 21 MB de RAM",
+          "body": "Pair programming no terminal em um binário estático que aceita qualquer modelo. O Show HN de 20 de dezembro destacou a inicialização sub-segundo e a pegada mínima de memória.",
+          "source": "github.com/xibe-ai/xibe"
+        },
+        {
+          "title": "Vidu S3: uma foto e um clipe de voz viram vídeo com lip-sync",
+          "body": "SDK com guias em Python e JS para avatar falante a partir de uma única foto e uma amostra de voz.",
+          "source": "github.com/zhu-j-faceonlive/Vidu-S3"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A fronteira aberta chegou ao agente: 284B em MIT puro de um lado, 3B ativos numa GPU do outro. E a licença virou arma de protesto, com a MITNC provando que uma cláusula de exclusão pode viralizar tanto quanto um modelo."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-21",
       "date": "2026-12-21",
       "hook": "IA, 21 de dezembro: a conta da verificação",
