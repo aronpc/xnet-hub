@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-06h33",
+      "date": "2026-12-21",
+      "time": "06h33",
+      "hook": "A queda das 05h mirava o número redondo e parou a 260 dólares dele. Entre a mínima 45.260 e o 45.000 não há marca alguma na janela de 24 horas, e foi esse vazio que devolveu o preço. O repique das 06h subiu até 45.476, raspou a antiga linha de 45.391 e desceu de volta. O volume até aqui soma 16,6 milhões, contra 59,9 da vela inteira da queda: quem empurrava o preço para baixo já foi embora.",
+      "caption": "A mínima parou a 260 dólares do 45.000, sem nenhuma marca entre os dois\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-06h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-06h33",
+      "slides": [
+        {
+          "title": "O redondo segurou",
+          "body": "A mínima parou a 260 dólares do 45.000, sem nenhuma marca entre os dois"
+        },
+        {
+          "title": "US$ 45.368",
+          "body": "Δ1h −0,42% · Δ24h −2,51% · vol 24h US$ 825 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Perdeu a linha de 45.391 na 05h e o repique morreu na primeira retestada · Smart money: funding +0,0026%, L/S 2,44 com 71% das contas compridas e OI parado em 113,9 mil BTC",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A hora decide na faixa de 216 dólares",
+          "body": "Um fechamento acima de 45.476 (+0,24%) reabre a região de 45.6 · Abaixo de 45.260 (−0,24%), só o número redondo no caminho",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-05h32",
       "date": "2026-12-21",
       "time": "05h32",
