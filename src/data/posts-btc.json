@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-03h32",
+      "date": "2026-12-21",
+      "time": "03h32",
+      "hook": "Depois de uma madrugada inteira espremida num corredor de pouco mais de 200 dólares, a hora das 03h passou por cima: tocou 46.017, o maior preço desde a queda das 23h, e fechou a meia vela em 45.971. O volume também subiu, 18,9 milhões na meia vela contra 11,9 da 02h no mesmo estágio.",
+      "caption": "Máximas e mínimas subindo hora a hora, depois de três velas de aperto\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-03h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-03h32",
+      "slides": [
+        {
+          "title": "A escada virou para cima",
+          "body": "Máximas e mínimas subindo hora a hora, depois de três velas de aperto"
+        },
+        {
+          "title": "US$ 45.971",
+          "body": "Δ1h +0,81% · Δ24h −1,56% · vol 24h US$ 756 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Passou o topo do corredor 45.825/45.847 e tocou 46.017 · Funding +0,0024%, oito vezes o da hora anterior · L/S 2,47, com 71% das contas do lado comprado",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Segurar a faixa nova",
+          "body": "Acima de 46.136 (+0,36%) aparecem 46.263 (+0,63%) e 46.476 (+1,10%) · Se 45.825 (−0,32%) ceder, o preço volta ao corredor de baixo",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-02h32",
       "date": "2026-12-21",
       "time": "02h32",
