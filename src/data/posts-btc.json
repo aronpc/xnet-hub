@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-20-22h33",
+      "date": "2026-12-20",
+      "time": "22h33",
+      "hook": "A vela das 21h fechou em 45.994, a primeira hora abaixo de 46.263 desde que o nível existe. A das 22h foi até 45.775, a 37 dólares do menor preço do dia, e a volta não passou de 46.039, ainda a 224 dólares do nível perdido.",
+      "caption": "US$ 27,4 milhões em 31 minutos na vela das 22h, abaixo dos 37,5 milhões da anterior\n\nLeia: https://xbtc.aronpc.dev/#2026-12-20-22h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-20-22h33",
+      "slides": [
+        {
+          "title": "Primeira hora abaixo de 46.263",
+          "body": "US$ 27,4 milhões em 31 minutos na vela das 22h, abaixo dos 37,5 milhões da anterior"
+        },
+        {
+          "title": "US$ 45.929",
+          "body": "Δ1h −0,78% · Δ24h −2,13% · vol 24h US$ 739 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Primeira hora fechada abaixo de 46.263 · topos em queda (46.505 → 46.473 → 46.039) · Funding +0,0003%, custo comprido zerado · L/S 2,21, com 69% das contas compridas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O reencontro com 46.263",
+          "body": "Fechar 1h acima devolve o meio 46.476 (+1,19%) · perder 45.775 (−0,33%) e 45.738 (−0,42%) apaga a referência conhecida",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-20h33",
       "date": "2026-12-20",
       "time": "20h33",
