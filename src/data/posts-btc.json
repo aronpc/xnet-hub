@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-02h32",
+      "date": "2026-12-21",
+      "time": "02h32",
+      "hook": "A madrugada ainda tentou um fundo novo: 45.391 na vela da 01h, com 36 milhões negociados na hora. Não durou. A hora fechou em 45.684 e a vela das 02h nem voltou a olhar para baixo. Pela primeira vez desde a entrega, o funding anotou leitura positiva: +0,0003%.",
+      "caption": "A 01h renovou a mínima e fechou em alta; a 02h não voltou a testar\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-02h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-02h32",
+      "slides": [
+        {
+          "title": "45.391 testado e defendido",
+          "body": "A 01h renovou a mínima e fechou em alta; a 02h não voltou a testar"
+        },
+        {
+          "title": "US$ 45.600",
+          "body": "Δ1h +0,00% · Δ24h −1,54% · vol 24h US$ 740 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço preso entre 45.547 e 45.726 · Funding +0,0003%, o primeiro positivo desde a entrega · L/S 2,43, com 71% das contas compridas",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O corredor de 434 dólares",
+          "body": "Abaixo de 45.391 (−0,46%) o próximo interesse é o redondo de 45.000 · Acima de 45.825 (+0,49%) aparecem 46.136 e 46.263",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-00h33",
       "date": "2026-12-21",
       "time": "00h33",
