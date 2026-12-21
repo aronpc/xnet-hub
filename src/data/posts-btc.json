@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-11h30",
+      "date": "2026-12-21",
+      "time": "11h30",
+      "hook": "A vela das 11h passou pelas duas pontas do dia: foi abaixo de 44.900, cravou a mínima em 44.876 e subiu até 45.367, tudo isso no maior volume desde as 8h. Voltou a US$ 45.042, e o domingo de volume curto segue sem decidir o próximo trecho.",
+      "caption": "491 dólares entre a mínima e a máxima da hora, e o preço terminou perto de onde começou\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-11h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-11h30",
+      "slides": [
+        {
+          "title": "Uma vela, dois extremos",
+          "body": "491 dólares entre a mínima e a máxima da hora, e o preço terminou perto de onde começou"
+        },
+        {
+          "title": "US$ 45.042",
+          "body": "Δ1h +0,15% · Δ24h −2,89% · vol 24h US$ 0,73 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Ida e volta pelas duas pontas deixou o preço no meio do trecho · Smart money: funding +0,0063% em queda pela 3ª leitura, L/S 2,71 com 73% compradas, OI 116,4k BTC",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O dia agora vai de 44.876 a 45.372",
+          "body": "Acima de 45.372 (+0,73%), a recuperação encontra 45.476 na sequência · Abaixo de 44.876 (−0,37%), a janela de 24h fica sem referência menor",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura de hora em hora, direto do intraday"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-09h33",
       "date": "2026-12-21",
       "time": "09h33",
