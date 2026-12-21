@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-19h33",
+      "date": "2026-12-21",
+      "time": "19h33",
+      "hook": "A hora das 19h passou o teto que a tarde inteira segurava e continuou negociando acima dele, em 45 mil e pouco. É a primeira vez no domingo com o preço do lado de cima, e a perda do dia encolheu pela terceira hora: de 4,67% para 2,87%. A ressalva fica por conta do motor: volume morno e posições sendo fechadas em vez de entrada nova.",
+      "caption": "Primeira hora do domingo acima da faixa 44,67/44,97 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-19h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-19h33",
+      "slides": [
+        {
+          "title": "Dois passos pra cima, ainda sem convicção",
+          "body": "Primeira hora do domingo acima da faixa 44,67/44,97 mil"
+        },
+        {
+          "title": "US$ 45.045",
+          "body": "Δ1h +0,46% · Δ24h −2,87% · vol 24h US$ 932 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "De LATERAL para ALTA: o teto 44.971 virou piso e segurou a vela · Smart money: funding +0,0016% · L/S 3,05 (recorde, 75% das contas compradas) · OI 116,8k BTC",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O topo da 14h é o próximo degrau",
+          "body": "Suporte 44.971 (−0,16%) · Resistência 45.270 (+0,50%); acima dela, 45.480",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-18h34",
       "date": "2026-12-21",
       "time": "18h34",
