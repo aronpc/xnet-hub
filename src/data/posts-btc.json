@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-23h33",
+      "date": "2026-12-21",
+      "time": "23h33",
+      "hook": "A queda das 22h parou em 44.803, a meio caminho do fundo do canal, sem alcançar 44.673. A vela virou, fechou em 45.086, e a 23h resolveu 45.127 e 45.167 na primeira tentativa, levando o topo a 45.403. É a hora mais forte do dia, +1,17%, com 23,9 milhões de dólares em meia hora. Desde a mínima de 44.468, o preço já recuperou 2%.",
+      "caption": "US$ 45.382 · virou para ALTA na leitura das 23h33\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-23h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-23h33",
+      "slides": [
+        {
+          "title": "De 44.803 a 45.403 em duas velas",
+          "body": "US$ 45.382 · virou para ALTA na leitura das 23h33"
+        },
+        {
+          "title": "US$ 45.382",
+          "body": "Δ1h +1,17% · Δ24h −1,52% · vol 24h US$ 915 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Máxima 45.403, com o preço a poucos dólares dela · Smart money: funding +0,0053%, migalha · L/S 3,00, 75% compradas · OI 116,8k parada pela terceira hora: o motor é short cobrindo, não dinheiro novo",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Onde o repique pede passagem",
+          "body": "Acima de 45.480 no fechamento, o caminho ao topo do dia 46.085 · Suporte 44.971 (−0,90%) · Resistência 45.480 (+0,22%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-22h33",
       "date": "2026-12-21",
       "time": "22h33",
