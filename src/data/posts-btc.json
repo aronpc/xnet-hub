@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-16h32",
+      "date": "2026-12-22",
+      "time": "16h32",
+      "hook": "US$ 45.278. O preço passou dos 45.3 mil, tocou 45.352 e voltou: é a terceira hora seguida que a mesma vizinhança devolve o mercado. Na ida e volta, o saldo em contratos caiu pela primeira vez no dia, sinal de dinheiro deixando a mesa em vez de entrar. Leitura das 16h32.",
+      "caption": "US$ 45.278 · leitura das 16h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-16h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-16h32",
+      "slides": [
+        {
+          "title": "Três recusas na mesma porta",
+          "body": "US$ 45.278 · leitura das 16h32"
+        },
+        {
+          "title": "US$ 45.278",
+          "body": "Δ1h +0,12% · Δ24h +1,26% · vol 24h US$ 1,01 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Terceira recusa seguida entre 45.337 e 45.372, em volume quatro vezes menor que o das horas de decisão · Smart money: funding +0,0058% + L/S 2,51 (72% compradas), OI 113,9k cedendo",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A faixa apertou de 45.13 a 45.37",
+          "body": "Um fechamento acima devolve 45.500 ao mapa; deslizar abaixo do degrau 45.127 reabre o caminho até 44.64 · Chão 45.127 (−0,33%) · Teto 45.500 (+0,49%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 17h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-15h32",
       "date": "2026-12-22",
       "time": "15h32",
