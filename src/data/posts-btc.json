@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-15h32",
+      "date": "2026-12-22",
+      "time": "15h32",
+      "hook": "US$ 45.225. A queda forte das 14h durou uma hora: a vela seguinte desfez tudo, o preço voltou aos 45.2 e agora encosta na linha que decide o resto da tarde. Quem comprou no ponto mais baixo do dia já vê 0,6% de valorização. Leitura das 15h32.",
+      "caption": "US$ 45.225 · leitura das 15h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-15h32",
+      "slides": [
+        {
+          "title": "A queda que não durou",
+          "body": "US$ 45.225 · leitura das 15h32"
+        },
+        {
+          "title": "US$ 45.225",
+          "body": "Δ1h +0,40% · Δ24h +0,92% · vol 24h US$ 1,01 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A queda das 14h foi absorvida e devolvida em uma hora, com dinheiro novo entrando junto · Smart money: funding +0,0027% + L/S 2,49 (71% compradas), OI 114,4k subindo",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A recuperação passa por 45.280",
+          "body": "Acima de 45.28, o dia volta aos degraus de 45.25 a 45.74; perder 45.127 outra vez reabre o corredor até 44.64 · Chão 45.127 (−0,22%) · Teto 45.280 (+0,12%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 16h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-14h33",
       "date": "2026-12-22",
       "time": "14h33",
