@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-21-20h33",
+      "date": "2026-12-21",
+      "time": "20h33",
+      "hook": "A vela das 20h abriu em 45,1 mil e esse foi o ponto mais alto dela: a descida que veio em seguida negociou 12 milhões de dólares em meia hora, contra quase 22 na hora inteira anterior. O preço terminou a 44,8 mil, de volta ao trecho onde passou a tarde, e a perda do dia voltou a crescer depois de três horas encolhendo. A taxa de financiamento, que ainda pagava migalha, passou a cobrar.",
+      "caption": "Preço de novo dentro da caixa 44,67/44,97 mil; viés volta a BAIXA\n\nLeia: https://xbtc.aronpc.dev/#2026-12-21-20h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-21-20h33",
+      "slides": [
+        {
+          "title": "Meia hora bastou pra reverter a hora anterior",
+          "body": "Preço de novo dentro da caixa 44,67/44,97 mil; viés volta a BAIXA"
+        },
+        {
+          "title": "US$ 44.868",
+          "body": "Δ1h −0,39% · Δ24h −3,04% · vol 24h US$ 923 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "De ALTA para BAIXA: perdeu 44.971 e 44.910 na mesma vela · Smart money: funding −0,0010% (virou negativo) · L/S 3,11, recorde, 76% das contas compradas · OI 116,9k BTC, subindo na queda",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O 44.673 já arbitrou o dia três vezes",
+          "body": "Suporte 44.673 (−0,43%) · Resistência 44.971 (+0,23%); acima dela, 45.127 e 45.270",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-19h33",
       "date": "2026-12-21",
       "time": "19h33",
