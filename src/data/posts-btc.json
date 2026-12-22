@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-17h32",
+      "date": "2026-12-22",
+      "time": "17h32",
+      "hook": "US$ 46.343. O impasse da tarde acabou às 17h: em meia hora, o preço atravessou de uma vez a região que vinha segurando a alta, num movimento de US$ 61 milhões, com mais contratos abertos na esteira da subida, dinheiro novo entrando. O topo do salto foi 46.658. Leitura das 17h32.",
+      "caption": "US$ 46.343 · leitura das 17h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-17h32",
+      "slides": [
+        {
+          "title": "A tarde decidiu para cima",
+          "body": "US$ 46.343 · leitura das 17h32"
+        },
+        {
+          "title": "US$ 46.343",
+          "body": "Δ1h +2,35% · Δ24h +3,16% · vol 24h US$ 1,02 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Cinco degraus cedidos em meia hora, com o total de contratos subindo junto do preço: dinheiro novo entrou · Smart money: funding +0,0100% + L/S 2,53 (72% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O redondo 46.000 é a linha da hora",
+          "body": "Do topo 46.658 até 47.000 a janela de 24 horas não tem vela, um trecho sem mapa · recuo mais fundo revisita 45.917 · Chão 46.000 (−0,74%) · Teto 46.658 (+0,68%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 18h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-16h32",
       "date": "2026-12-22",
       "time": "16h32",
