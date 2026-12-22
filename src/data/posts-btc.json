@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-07h32",
+      "date": "2026-12-22",
+      "time": "07h32",
+      "hook": "US$ 45.461. A vela das 06h atravessou o topo da faixa de 45.4 a 45.6 mil, tocou 45.679, e fechou de volta em 45.377, do lado de dentro: a travessia que a leitura anterior celebrava durou menos que a própria vela. O empurrão pra baixo tem um detalhe curioso. O interesse aberto subiu na queda (115,3k → 115,4k BTC), sinal de quem entrou agora contra o topo, e a multidão comprada encolheu pela terceira hora seguida. A faixa voltou ao comando.",
+      "caption": "US$ 45.461 · leitura das 07h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-07h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-07h32",
+      "slides": [
+        {
+          "title": "A travessia não passou",
+          "body": "US$ 45.461 · leitura das 07h32"
+        },
+        {
+          "title": "US$ 45.461",
+          "body": "Δ1h −0,38% · Δ24h +0,46% · vol 24h US$ 1,05 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O topo da faixa rejeitou a vela das 06h exatamente no critério que valia: o fechamento. Preço de volta ao miolo, entre o piso duplo de 45.29 e a linha de 45.6 mil · Smart money: funding +0,0100% + L/S 2,44 (71% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A faixa decide a hora",
+          "body": "Fechar as 07h acima de 45.6 (+0,31%) devolve a travessia e põe a máxima do dia em 45.917 na pauta · perder o piso duplo 45.290 (−0,38%) entrega o degrau de 45.127",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Nova leitura às 08h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-06h33",
       "date": "2026-12-22",
       "time": "06h33",
