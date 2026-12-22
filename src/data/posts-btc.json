@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-06h33",
+      "date": "2026-12-22",
+      "time": "06h33",
+      "hook": "A madrugada entregou a sequência que faltava: o preço atravessou a região de 45.4 a 45.6 mil que limitava a alta e segurou em cima, em US$ 45.636. Desta vez com uma diferença que importa: o interesse aberto subiu junto. Cada repique de hoje era encerramento de aposta contrária; agora apareceu entrada no mesmo lado do movimento.",
+      "caption": "US$ 45.636 · leitura das 06h33\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-06h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-06h33",
+      "slides": [
+        {
+          "title": "A subida trocou de combustível",
+          "body": "US$ 45.636 · leitura das 06h33"
+        },
+        {
+          "title": "US$ 45.636",
+          "body": "Δ1h +0,67% · Δ24h +0,53% · vol 24h US$ 1,05 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Sexto fechamento seguido em alta desde o fundo triplo em 44.64, e a primeira hora do dia com preço e interesse aberto subindo juntos · Smart money: funding +0,0093% + L/S 2,69 (73% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Menos saída, mais entrada",
+          "body": "Interesse aberto foi de 114,9k a 115,3k BTC junto com a travessia da região de 45.4 a 45.6 mil; até aqui, cada subida era encerramento de aposta contrária · piso agora em 45.5 mil (−0,3%) · teto das últimas 24h em 45.917 (+0,6%)",
+          "source": "https://www.coinglass.com/OpenInterest"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Nova leitura às 07h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-05h35",
       "date": "2026-12-22",
       "time": "05h35",
