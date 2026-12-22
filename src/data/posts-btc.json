@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-02h32",
+      "date": "2026-12-22",
+      "time": "02h32",
+      "hook": "Madrugada agitada: em uma hora o preço deixou a faixa que segurava desde ontem e parou em 44.966, com ritmo de negociação quase o dobro da média da noite. E o detalhe: ninguém pagou pra derrubar. Tem mais cara de gente comprada saindo da fila do que de venda nova entrando.",
+      "caption": "US$ 44.966 · leitura das 02h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-02h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-02h32",
+      "slides": [
+        {
+          "title": "O tombo que ninguém empurrou",
+          "body": "US$ 44.966 · leitura das 02h32"
+        },
+        {
+          "title": "US$ 44.966",
+          "body": "Δ1h −1,68% · Δ24h −1,07% · vol 24h US$ 1,01 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Primeira vela forte da noite: passou por 45.480 e pelo interior de 44.97 a 45.13 num movimento só · Smart money: funding +0,0025% + L/S 2,70 (73% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Entre 44.468 e 45.127",
+          "body": "Zona das mínimas 44.67 a 44.72 (−0,59%) em teste · primeira barreira 45.127 (+0,36%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-01h32",
       "date": "2026-12-22",
       "time": "01h32",
