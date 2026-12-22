@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-09h35",
+      "date": "2026-12-22",
+      "time": "09h35",
+      "hook": "US$ 45.504. O fundo duplo de 45.29 cedeu na vela das 08h, mínima em 45.240, e a hora seguinte devolveu o preço pra dentro da prateleira. Enquanto isso, o índice de medo e ganância marcou 12, com o preço no meio do range de 24h. Leitura das 09h35.",
+      "caption": "US$ 45.504 · leitura das 09h35\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-09h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-09h35",
+      "slides": [
+        {
+          "title": "Cedeu por uma hora",
+          "body": "US$ 45.504 · leitura das 09h35"
+        },
+        {
+          "title": "US$ 45.504",
+          "body": "Δ1h +0,50% · Δ24h +0,98% · range 24h de 44.468 a 45.917",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O furo das 08h virou devolução às 09h, sem comprador novo entrando · Smart money: funding +0,01% + L/S 2,34, com 70% compradas"
+        },
+        {
+          "title": "A borda de cima volta à pauta",
+          "body": "Fechar acima de 45.74 põe a máxima 24h (45.917) em pauta · perder 45.240 devolve o degrau 45.127 ao exame · Suporte 45.240 (−0,58%) · Resistência 45.738 (+0,51%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 10h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-07h32",
       "date": "2026-12-22",
       "time": "07h32",
