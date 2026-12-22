@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-03h33",
+      "date": "2026-12-22",
+      "time": "03h33",
+      "hook": "O piso recém-formado na madrugada recebeu sua primeira visita e não cedeu: a mínima da hora das 03 parou em 44.701, dentro do trecho 44.67 a 44.72 onde a queda das 02 encontrou parede. O repique foi curto, 45.015, e o preço voltou a 44.885, parado no meio do corredor. A leitura mais interessante vem do derivativo: depois de cinco quedas seguidas, o interesse aberto virou pra cima (115,0k → 115,2k). Dinheiro novo entrando lá embaixo, movimento que fundo de verdade costuma pedir. Falta o preço confirmar.",
+      "caption": "US$ 44.885 · leitura das 03h33\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-03h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-03h33",
+      "slides": [
+        {
+          "title": "O chão aguentou a primeira visita",
+          "body": "US$ 44.885 · leitura das 03h33"
+        },
+        {
+          "title": "US$ 44.885",
+          "body": "Δ1h −0,18% · Δ24h −2,24% · vol 24h US$ 1,04 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "De volta ao neutro depois da hora de queda: repique rejeitado em 45.015 e preço no meio do corredor 44.67 a 45.17 · Smart money: funding +0,0036% + L/S 2,82 (74% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Dinheiro novo no fundo",
+          "body": "Interesse aberto em 115,2k BTC, primeira alta depois de cinco quedas, com o preço no trecho 44.67 a 44.72 (−0,41%) · O corredor decide a hora: fechar acima de 45.127 (+0,54%) devolve o terreno de 44.97 a 45.13",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-02h32",
       "date": "2026-12-22",
       "time": "02h32",
