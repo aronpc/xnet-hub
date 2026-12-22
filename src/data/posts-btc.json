@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-05h35",
+      "date": "2026-12-22",
+      "time": "05h35",
+      "hook": "A queda das 02h teve resposta: a vela das 05h refez o caminho, atravessou a faixa de 44.97 a 45.13 mil e deixou o preço em 45.333, colado na região de 45.4 a 45.6 mil onde operava antes do tombo. Um senão: o interesse aberto caiu durante a subida. Tem mais gente encerrando posição contrária do que dinheiro novo entrando.",
+      "caption": "US$ 45.333 · leitura das 05h35\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-05h35",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-05h35",
+      "slides": [
+        {
+          "title": "O tombo da madrugada foi devolvido",
+          "body": "US$ 45.333 · leitura das 05h35"
+        },
+        {
+          "title": "US$ 45.333",
+          "body": "Δ1h +0,95% · Δ24h −0,67% · vol 24h US$ 1,01 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Repique devolveu a faixa de 44.97 a 45.13 mil e parou antes da prateleira de 45.4 a 45.6 mil · Smart money: funding +0,0040% + L/S 2,86 (74% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Subida feita de saída",
+          "body": "Interesse aberto recuou de 115,4k pra 114,9k BTC com o preço subindo: encerramento de posição contrária, não dinheiro novo · degrau 45.127 (−0,45%) · teto 45.5 mil (+0,37%)",
+          "source": "https://www.coinglass.com/OpenInterest"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Nova leitura às 06h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-03h33",
       "date": "2026-12-22",
       "time": "03h33",
