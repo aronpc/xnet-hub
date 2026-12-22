@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-18h32",
+      "date": "2026-12-22",
+      "time": "18h32",
+      "hook": "Segunda hora seguida de movimento forte: US$ 47.823, depois de tocar 47.938, o topo do dia, com 101 milhões negociados em meia hora, quase o dobro do ritmo normal. O preço acumula 6% no dia e o medo segue em 12 de 100. Leitura das 18h32.",
+      "caption": "US$ 47.823 · leitura das 18h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-18h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-18h32",
+      "slides": [
+        {
+          "title": "Força sem euforia",
+          "body": "US$ 47.823 · leitura das 18h32"
+        },
+        {
+          "title": "US$ 47.823",
+          "body": "Δ1h +3,2% · Δ24h +6,0% · vol 24h US$ 1,21 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A hora da virada negociou 177 milhões, 3,5× o ritmo médio e recorde do dia, e o total de contratos em aberto cresce junto com o preço · Smart money: funding +0,0100% + L/S 2,54 (72% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O jogo agora é entre 47.0 e 48.0",
+          "body": "Acima de 48 mil não existe uma única referência nas últimas 24 horas · Chão 47.000 (−1,7%) · Teto 47.938 (+0,2%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 19h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-17h32",
       "date": "2026-12-22",
       "time": "17h32",
