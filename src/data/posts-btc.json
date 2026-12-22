@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-01h32",
+      "date": "2026-12-22",
+      "time": "01h32",
+      "hook": "Terceira tentativa de sair da faixa em dois dias: o preço tocou 45.917 na primeira hora do dia e devolveu na hora. Fica em 45.733, segurando o que ganhou na virada da meia-noite, mas sem fôlego pra cruzar os 46 mil. Madrugada de livro fino, volume caindo.",
+      "caption": "US$ 45.733 · leitura das 01h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-01h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-01h32",
+      "slides": [
+        {
+          "title": "46 mil continua do outro lado da porta",
+          "body": "US$ 45.733 · leitura das 01h32"
+        },
+        {
+          "title": "US$ 45.733",
+          "body": "Δ1h +0,08% · Δ24h +0,41% · vol 24h US$ 991 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Virou de ALTA pra neutro: o empurrão parou na porta dos 46k com posição saindo (OI 115,8k, a menor da sequência) · Smart money: funding +0,0030% + L/S 2,93 (75% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "45.917 decide a próxima hora",
+          "body": "Fechamento acima abre a faixa de 45.98 a 46.08 · Suporte 45.480 (−0,55%) · Resistência 46.085 (+0,77%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-00h34",
       "date": "2026-12-22",
       "time": "00h34",
