@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-11h32",
+      "date": "2026-12-22",
+      "time": "11h32",
+      "hook": "US$ 45.451. A manhã testou as duas bordas: passou por baixo de 45.127 e voltou, depois atravessou o teto de 45.280 e segurou acima. O volume segue 15% acima da média, mas o interesse aberto cai pela quinta hora seguida: a recuperação ainda vive de posições sendo fechadas, sem dinheiro novo entrando. Leitura das 11h32.",
+      "caption": "US$ 45.451 · leitura das 11h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-11h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-11h32",
+      "slides": [
+        {
+          "title": "O teto cedeu",
+          "body": "US$ 45.451 · leitura das 11h32"
+        },
+        {
+          "title": "US$ 45.451",
+          "body": "Δ1h +0,52% · Δ24h +0,68% · vol 24h US$ 1,01 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "O buraco abaixo de 45.127 não teve continuação e a hora seguinte passou dos 45.280 com volume 15% acima da média · Smart money: funding +0,0100% + L/S 2,38 (70% compradas), OI 114,0k na quinta queda seguida",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O novo chão é 45.28",
+          "body": "Manter o fechamento acima dele consolida a virada; o exame seguinte é a faixa de 45.55 a 45.74, e limpar a zona devolve a máxima 24h (45.917) ao mapa · Suporte 45.280 (−0,38%) · Resistência 45.550 (+0,22%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 12h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-10h32",
       "date": "2026-12-22",
       "time": "10h32",
