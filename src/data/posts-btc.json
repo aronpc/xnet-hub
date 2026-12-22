@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-00h34",
+      "date": "2026-12-22",
+      "time": "00h34",
+      "hook": "A vela da meia-noite atravessou o teto que segurava o preço desde ontem: 45.48 ficou para trás, o pavio chegou a 45.786 e a devolução até 45.407 terminou dentro da própria vela. Quatro fechamentos de 1h no azul, 2,8% desde os 44.468 da tarde. Preço em 45.695.",
+      "caption": "US$ 45.695 · leitura das 00h34\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-00h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-00h34",
+      "slides": [
+        {
+          "title": "45.480 cedeu na virada do dia",
+          "body": "US$ 45.695 · leitura das 00h34"
+        },
+        {
+          "title": "US$ 45.695",
+          "body": "Δ1h +0,69% · Δ24h −0,22% · vol 24h US$ 975 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A recuperação soma 2,8%, mas a OI encolheu a 116,2k com o preço subindo · funding +0,0062%, migalha · L/S 3,09, 76% das contas compradas",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "45.786 é o exame da próxima hora",
+          "body": "Fechamento acima chega ao topo do dia, 46.085 (+0,85%) · Suporte 45.480 (−0,47%) · Resistência 45.786 (+0,20%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O intraday atualiza de hora em hora"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-23h33",
       "date": "2026-12-21",
       "time": "23h33",
