@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-23h56",
+      "date": "2026-12-22",
+      "time": "23h56",
+      "hook": "BTC em US$ 47.151 · a queda abaixo de 47 mil durou menos de uma hora e voltou comprada na mesma vela",
+      "caption": "Leitura das 23h56 · o recuo foi até 46.698 e o preço fechou a hora de volta acima\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-23h56",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-23h56",
+      "slides": [
+        {
+          "title": "Pisou embaixo de 47 mil e voltou",
+          "body": "Leitura das 23h56 · o recuo foi até 46.698 e o preço fechou a hora de volta acima"
+        },
+        {
+          "title": "US$ 47.151",
+          "body": "Δ1h −0,37% · Δ24h +3,73% · vol 24h US$ 1,62 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Movimento de ida e volta sob 47.000 sem convicção vendedora · funding +0,0100% e razão long/short subindo para 1,96",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "46.700 decide a próxima hora",
+          "body": "Chão 46.700 (−1,0%) · Acima: 47.610 (+1,0%) e 48.000 (+1,8%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 00h56"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-21h32",
       "date": "2026-12-22",
       "time": "21h32",
