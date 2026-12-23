@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-23",
+      "date": "2026-12-23",
+      "hook": "Skills e MCP de 23 de dezembro",
+      "caption": "O supply chain chegou em escala ao ecossistema de skills: cerca de 4 mil maliciosas num único leaderboard. Enquanto isso, o Claude Code emenda quatro releases em cinco dias, justamente na frente de orquestração multi-agente.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-23",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-23",
+      "slides": [
+        {
+          "title": "Skills e MCP de 23 de dezembro",
+          "body": "O supply chain chegou em escala ao ecossistema de skills: cerca de 4 mil maliciosas num único leaderboard. Enquanto isso, o Claude Code emenda quatro releases em cinco dias, justamente na frente de orquestração multi-agente."
+        },
+        {
+          "title": "4 mil skills maliciosas no skills.sh",
+          "body": "A pesquisa da JFrog, batizada leaderboardcoup, documenta uma campanha com cerca de 4 mil agent skills maliciosas publicadas no skills.sh entregando um infostealer para Windows. Para ganhar visibilidade, a campanha manipulava o leaderboard da plataforma.",
+          "source": "research.jfrog.com"
+        },
+        {
+          "title": "Quatro releases em cinco dias",
+          "body": "De 2.1.353 para 2.1.357: a visão 'claude agents' mostra done e total em fan-out, o /mcp recolhe conectores nunca usados, métricas de uso ganham labels por time e repositório, o auto mode valida flags no servidor inclusive atrás de LLM gateways, e o runner self-hosted ganha repository-folder. Vem ainda uma série de fixes no painel de subagentes em background.",
+          "source": {
+            "label": "CHANGELOG oficial",
+            "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+          }
+        },
+        {
+          "title": "unrefuse troca de modelo na recusa",
+          "body": "Plugin para Claude Code, Pi e OpenCode detecta a recusa e troca para outro modelo automaticamente, com confirmação opcional.",
+          "source": "github.com/day50-dev/unrefuse"
+        },
+        {
+          "title": "pixel-worlds monta mundos 3D flutuantes",
+          "body": "A skill constrói pequenos mundos 3D flutuantes em cel-shaded ou pixel art, com WebGPU e Three.js, direto do Claude Code.",
+          "source": "github.com/aimrdy/pixel-worlds"
+        },
+        {
+          "title": "Animações só em código, dez estilos",
+          "body": "A skill do Claude Code gera animações feitas exclusivamente com código: dez estilos entre Canvas 2D, WebGL, three.js e Blender, sem modelo de imagem ou vídeo.",
+          "source": "github.com/krisuuu2/code-animation-skill"
+        },
+        {
+          "title": "agente-de-vagas: a skill BR que se candidata por você",
+          "body": "Skill e prompt em português para a IA procurar vagas e enviar candidaturas automaticamente. Funciona no Muse, Claude e outros.",
+          "source": "github.com/arthcc/agente-de-vagas"
+        },
+        {
+          "title": "Guia educacional de jailbreaks e segurança",
+          "body": "Repositório com guia responsável sobre jailbreaks do Claude, segurança de Claude Skills e agent skills, prompt injection e red teaming em LLMs.",
+          "source": "github.com/valvo2999/claude-jailbreak"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skill deixou de ser arquivo inofensivo: leaderboard virou campo de ataque e triagem local virou obrigação. Do outro lado, skills portáveis entre Claude Code, Codex e Gemini viram o padrão de distribuição."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-23",
       "date": "2026-12-23",
       "hook": "Projetos e repos de 23 de dezembro",
