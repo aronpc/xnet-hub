@@ -2,6 +2,53 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-23",
+      "date": "2026-12-23",
+      "hook": "Projetos e repos de 23 de dezembro",
+      "caption": "Computer-use aberto ganhou endosso de peso, com a Nvidia entrando no jogo. E a resposta do ecossistema ao hype foi criar instrumento de medição: numa semana em que até leaderboard de skills foi manipulado, auditar tração virou defesa básica.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-23",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-23",
+      "slides": [
+        {
+          "title": "Projetos e repos de 23 de dezembro",
+          "body": "Computer-use aberto ganhou endosso de peso, com a Nvidia entrando no jogo. E a resposta do ecossistema ao hype foi criar instrumento de medição: numa semana em que até leaderboard de skills foi manipulado, auditar tração virou defesa básica."
+        },
+        {
+          "title": "Filmes e jogos 'made with Opus 5.6' lotam o GitHub",
+          "body": "Em 48 horas surgiram o squirrel-view, filme procedural de 30 segundos em Blender Cycles com som sintetizado, o GRIDLOCK '02, jogo open-world para macOS num único C++17, e o rallybench, stage de rally em WebGPU com física própria. O agregador awesome-opus5-6-videos coleciona os virais com os prompts.",
+          "source": "github.com/KinGao294/awesome-opus5-6-videos"
+        },
+        {
+          "title": "Nvidia abre seu agente de computador",
+          "body": "A Nvidia publicou o NOCA, Open Computer Agent: agente open-source para operar computadores, no GitHub da própria empresa.",
+          "source": "github.com/NVIDIA/NOCA"
+        },
+        {
+          "title": "CommonTraces quer ser o Common Crawl dos traces",
+          "body": "A plataforma pede que devs façam upload dos logs das sessões de seus agentes de código, para formar um corpus aberto de pesquisa em LLM.",
+          "source": "commontraces.org"
+        },
+        {
+          "title": "200 agentes montam um LM à mão",
+          "body": "Em 73 horas, 200 agentes rodando GPT-Ada montaram bloco a bloco o modelo Loch Ericht, de 100 milhões de parâmetros, sem treino por gradiente. O objetivo é entender mecanisticamente cada peso.",
+          "source": "vals.ai/research/hand-built-language-model"
+        },
+        {
+          "title": "gh-star-audit audita a credibilidade das estrelas",
+          "body": "A CLI open-source examina distorção entre forks e estrelas e anomalias de velocidade para expor hype inflado em repositórios.",
+          "source": "github.com/dominikmaye5/gh-star-audit"
+        },
+        {
+          "title": "Agentes tentam as tarefas de todos os empregos",
+          "body": "O experimento onet-tasks, de Ethan Mollick, faz agentes de IA executarem as tarefas de computador de cada ocupação do O*NET, com outros agentes avaliando o trabalho.",
+          "source": "github.com/emollick/onet-tasks"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Computer-use aberto saiu das startups: agora tem Nvidia e hardware com seed de dezenas de milhões. E a reação ao hype vem como auditoria: corpus de traces, benchmark de empregos, CLI de estrelas. Medir virou etapa de adotar."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-23",
       "date": "2026-12-23",
       "hook": "Panorama IA de 23 de dezembro",
