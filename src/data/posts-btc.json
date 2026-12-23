@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-21h32",
+      "date": "2026-12-22",
+      "time": "21h32",
+      "hook": "Terceira queda seguida, e desta vez o número redondo não segurou: 48.000, que tinha ficado de pé na hora anterior, cedeu sem reação e o preço foi a 47.626. O dia ainda mostra +5,6%, mas parte do salto da tarde está sendo devolvida. Com dinheiro novo entrando na queda, o rumo da próxima hora virou. Leitura das 21h32.",
+      "caption": "US$ 47.626 · leitura das 21h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-21h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-21h32",
+      "slides": [
+        {
+          "title": "O número que ninguém derrubava",
+          "body": "US$ 47.626 · leitura das 21h32"
+        },
+        {
+          "title": "US$ 47.626",
+          "body": "Δ1h −1,12% · Δ24h +5,63% · vol 24h US$ 1,53 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Quedas seguidas 48.755 → 48.034 → 47.626, e o 48.000 caiu sem reação · Smart money: funding +0,0100% + L/S 1,94 (66% compradas)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A faixa de 47.000 decide",
+          "body": "Embaixo 47.000 (−1,3%) · Acima 48.147 (+1,1%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 22h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-20h32",
       "date": "2026-12-22",
       "time": "20h32",
