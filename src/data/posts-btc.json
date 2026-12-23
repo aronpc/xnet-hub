@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-23-13h38",
+      "date": "2026-12-23",
+      "time": "13h38",
+      "hook": "BTC em US$ 46.747 · o meio-dia tinha deixado o 46,5 mil para trás; a hora seguinte devolveu o nível, subiu até 46.889 e parou um passo antes de 46.930, o teto da queda",
+      "caption": "Leitura das 13h38 · repique em ritmo calmo: 52,5 milhões por hora projetados contra média de 66,3\n\nLeia: https://xbtc.aronpc.dev/#2026-12-23-13h38",
+      "link": "https://xbtc.aronpc.dev/#2026-12-23-13h38",
+      "slides": [
+        {
+          "title": "O 46,5 mil voltou às mãos",
+          "body": "Leitura das 13h38 · repique em ritmo calmo: 52,5 milhões por hora projetados contra média de 66,3"
+        },
+        {
+          "title": "US$ 46.747",
+          "body": "Δ1h +0,95% · Δ24h +3,73% · vol 24h US$ 1,59 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A subida saiu de posições sendo fechadas: o interesse aberto caiu de 118,1 mil a 116,9 mil BTC, alívio sem dinheiro novo · Smart money: funding +0,0100% + L/S 2,47 (71% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A borda de 46.930 decide a próxima hora",
+          "body": "Suporte 46.500 (−0,5%) · Resistência 46.930 (+0,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 14h38"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-12h47",
       "date": "2026-12-23",
       "time": "12h47",
