@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-22-20h32",
+      "date": "2026-12-22",
+      "time": "20h32",
+      "hook": "Três horas de subida pararam exatamente no teto das últimas 24 horas: 49.588. A hora seguinte devolveu parte do ganho, de 48.754 para 48.168, num volume dentro da média. Sem pressa: o mercado digere os 7% do dia. Leitura das 20h32.",
+      "caption": "US$ 48.168 · leitura das 20h32\n\nLeia: https://xbtc.aronpc.dev/#2026-12-22-20h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-22-20h32",
+      "slides": [
+        {
+          "title": "Pausa depois do salto",
+          "body": "US$ 48.168 · leitura das 20h32"
+        },
+        {
+          "title": "US$ 48.168",
+          "body": "Δ1h −1,53% · Δ24h +6,98% · vol 24h US$ 1,47 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Recuo comportado e preço contido entre 48.000 e 49.588 · Smart money: funding +0,0100% + L/S 2,16 (68% compradas), terceira queda seguida",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Duas linhas definem a hora",
+          "body": "Chão 48.000 (−0,3%) · Teto 49.588 (+2,9%)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 21h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-19h32",
       "date": "2026-12-22",
       "time": "19h32",
