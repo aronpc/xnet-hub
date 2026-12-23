@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-23-11h34",
+      "date": "2026-12-23",
+      "time": "11h34",
+      "hook": "BTC em US$ 46.698 · o 47 mil tinha rejeitado seis investidas em 24 horas; na sétima, o preço atravessou e seguiu até 46.474",
+      "caption": "Leitura das 11h34 · a queda saiu na vela mais pesada das últimas 24 horas e parou no redondo 46.500\n\nLeia: https://xbtc.aronpc.dev/#2026-12-23-11h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-23-11h34",
+      "slides": [
+        {
+          "title": "O 47 mil caiu de vez",
+          "body": "Leitura das 11h34 · a queda saiu na vela mais pesada das últimas 24 horas e parou no redondo 46.500"
+        },
+        {
+          "title": "US$ 46.698",
+          "body": "Δ1h −1,14% · Δ24h +2,49% · vol 24h US$ 1,49 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A faixa de 46,9 a 47 mil virou teto e a queda ganhou sequência · Smart money: funding +0,0100% + L/S 2,05 (67% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Segurar 46.500 ou recuperar 47 mil",
+          "body": "Chão 46.500 (−0,4%) · acima, o 47.000 (+0,7%) · sentimento no fundo da escala (F&G 10)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 12h34"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-23h56",
       "date": "2026-12-22",
       "time": "23h56",
