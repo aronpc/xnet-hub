@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-23-12h47",
+      "date": "2026-12-23",
+      "time": "12h47",
+      "hook": "BTC em US$ 46.307 · a vela do meio-dia tocou 46.930, foi mandada de volta e desceu a 46.132, abaixo do degrau que a manhã ainda mostrava",
+      "caption": "Leitura das 12h47 · segunda hora seguida de pressão vendedora, com volume acima da média de 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-23-12h47",
+      "link": "https://xbtc.aronpc.dev/#2026-12-23-12h47",
+      "slides": [
+        {
+          "title": "O 46,5 mil ficou para trás",
+          "body": "Leitura das 12h47 · segunda hora seguida de pressão vendedora, com volume acima da média de 24 horas"
+        },
+        {
+          "title": "US$ 46.307",
+          "body": "Δ1h −0,84% · Δ24h +2,06% · vol 24h US$ 1,56 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O volume de posições cresceu junto com a queda, sinal de entrada nova e não só de saída · Smart money: funding +0,0100% + L/S 2,20 (69% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O embate entre 46.132 e 46.500",
+          "body": "Suporte 46.000 (−0,7%) · Resistência 46.500 (+0,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 13h47"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-11h34",
       "date": "2026-12-23",
       "time": "11h34",
