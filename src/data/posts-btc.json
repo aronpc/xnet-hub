@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-23-18h38",
+      "date": "2026-12-23",
+      "time": "18h38",
+      "hook": "O primeiro fechamento acima dos 47 mil durou uma hora. Veio com o volume pela metade e a vela seguinte resolveu: abriu em 47.199, caiu até 46.834 e devolveu o preço para o lado de baixo. Agora US$ 46.873, quase 4% abaixo de onde estava ontem.",
+      "caption": "Leitura das 18h38 · uma hora bastou pra travessia virar devolução\n\nLeia: https://xbtc.aronpc.dev/#2026-12-23-18h38",
+      "link": "https://xbtc.aronpc.dev/#2026-12-23-18h38",
+      "slides": [
+        {
+          "title": "47 mil não segurou",
+          "body": "Leitura das 18h38 · uma hora bastou pra travessia virar devolução"
+        },
+        {
+          "title": "US$ 46.873",
+          "body": "Δ1h −0,63% · Δ24h −3,86% · vol 24h US$ 1,28 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A subida das 17h não tinha dinheiro novo por trás: a posição aberta caiu junto e o volume da queda já é o maior desde as 14h · Smart money: funding +0,0100% (25ª leitura seguida) · L/S 2,57 (72% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A próxima hora se decide nos 46.834",
+          "body": "O degrau segurou a tarde duas vezes; ceder agora abre caminho para 46.734 e 46.646, segurar devolve os 47 mil ao jogo · Suporte 46.837 (−0,08%) · Resistência 47.000 (+0,27%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura nova às 19h38"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-16h37",
       "date": "2026-12-23",
       "time": "16h37",
