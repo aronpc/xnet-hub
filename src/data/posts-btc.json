@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-23-16h37",
+      "date": "2026-12-23",
+      "time": "16h37",
+      "hook": "Quatro toques na linha dos 47 mil e o preço voltou todos; o quinto atravessou e ficou do lado de cima: US$ 47.068, topo novo em 47.160. Só que o volume foi o mais seco do repique inteiro. Ninguém se comprometeu ainda",
+      "caption": "Leitura das 16h37 · a passagem veio em ritmo de teste: 20,7 milhões por hora na projeção, contra média de 65\n\nLeia: https://xbtc.aronpc.dev/#2026-12-23-16h37",
+      "link": "https://xbtc.aronpc.dev/#2026-12-23-16h37",
+      "slides": [
+        {
+          "title": "O teto virou chão",
+          "body": "Leitura das 16h37 · a passagem veio em ritmo de teste: 20,7 milhões por hora na projeção, contra média de 65"
+        },
+        {
+          "title": "US$ 47.068",
+          "body": "Δ1h +0,23% · Δ24h +0,03% · vol 24h US$ 1,56 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A travessia não convenceu: o interesse aberto segue em 116,7 mil BTC e a fila comprada parou de engordar pela primeira vez na sequência · Smart money: funding +0,0100% (24ª leitura seguida) + L/S 2,54 (72% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O topo novo só vale com fechamento",
+          "body": "Acima de 47.160 com volume na média e OI subindo, a escada 47.188/47.40 abre; de volta abaixo de 47.000, o toque vira armadilha · Suporte 47.000 (−0,14%) · Resistência 47.160 (+0,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Próxima leitura às 17h37"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-13h38",
       "date": "2026-12-23",
       "time": "13h38",
