@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-23-19h42",
+      "date": "2026-12-23",
+      "time": "19h42",
+      "hook": "BTC em US$ 47.103 · a hora levou o preço de volta à porta do 47.200, a sexta visita do dia. A linha dos 47 mil, perdida na vela anterior, voltou a fazer chão. E a subida veio sem comprador: posições abertas congeladas em 115,3k, o lado comprado aliviando de 2,57 para 2,51.",
+      "caption": "Leitura das 19h42 · a borda dos 47 mil trocou de lado de novo, e das cinco visitas anteriores ao topo nenhuma ficou\n\nLeia: https://xbtc.aronpc.dev/#2026-12-23-19h42",
+      "link": "https://xbtc.aronpc.dev/#2026-12-23-19h42",
+      "slides": [
+        {
+          "title": "O topo ainda não tem dono",
+          "body": "Leitura das 19h42 · a borda dos 47 mil trocou de lado de novo, e das cinco visitas anteriores ao topo nenhuma ficou"
+        },
+        {
+          "title": "US$ 47.103",
+          "body": "Δ1h +0,49% · Δ24h −2,55% · vol 24h US$ 1,13 bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Nem subida nem queda atraíram posição nova (OI parada em 115,3k) · Smart money: funding +0,0100% (26ª leitura seguida) + L/S 2,51 (72% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Falta o fechamento acima do 47.200",
+          "body": "Com OI virando a subir, o fechamento abre 47.400/47.430, escada intocada desde a queda das 10h; rejeição devolve a borda 47.000 e o degrau 46.837 decide de novo · Suporte 47.000 (−0,22%) · Resistência 47.200 (+0,21%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura nova às 20h42"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-18h38",
       "date": "2026-12-23",
       "time": "18h38",
