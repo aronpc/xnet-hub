@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-02h42",
+      "date": "2026-12-24",
+      "time": "02h42",
+      "hook": "Doze velas tentaram ficar acima da marca de 47.200 neste recorte e nenhuma conseguiu. A décima terceira abriu na linha e só subiu: fechou em US$ 47.744 às 03h, o primeiro fechamento do recorte acima dela, depois de tocar US$ 47.905, acima da máxima das últimas 24 horas. Na leitura das 02h42, US$ 47.505, com o fôlego que faltava nos repiques: volume quase 50% acima da média.",
+      "caption": "Leitura das 02h42 · depois de doze recusas, o primeiro fechamento horário acima de 47.200 ficou registrado\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-02h42",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-02h42",
+      "slides": [
+        {
+          "title": "A linha que virou passado",
+          "body": "Leitura das 02h42 · depois de doze recusas, o primeiro fechamento horário acima de 47.200 ficou registrado"
+        },
+        {
+          "title": "US$ 47.505",
+          "body": "Δ1h +0,64% · Δ24h +0,69% · vol 24h US$ 874 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A vela das 02h passou por cima das três faixas que restavam (47.285, 47.368 e a escada entre 47.40 e 47.43) com 53,7 milhões por hora contra a média de 36,4, e as posições abertas subindo junto do preço · Smart money: funding +0,0100% + L/S 2,42 (71% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Sem oferta mapeada acima de 47.612",
+          "body": "Suporte 47.200 (−0,64%) · Resistência 47.612 (+0,23% na leitura; a vela fechou acima dela, em 47.744) · recuar até a escada entre 47.40 e 47.43 segue sendo digestão; fechar abaixo da linha devolve o quadro anterior",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 03h40"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-01h37",
       "date": "2026-12-24",
       "time": "01h37",
