@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-10h32",
+      "date": "2026-12-24",
+      "time": "10h32",
+      "hook": "Depois de uma manhã inteira consolidando acima dos 48,5 mil, a vela das 10h renovou a máxima de 24 horas em US$ 48.763 e o preço segue colado nela. O degrau dos 48,5 mil foi confirmado pelos fechamentos das 09h e das 10h, os dois acima dele. O próximo número redondo, 49 mil, ainda não foi tocado.",
+      "caption": "Leitura das 10h32 · preço a 0,3% da máxima de 24 horas depois da consolidação acima dos 48,5 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-10h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-10h32",
+      "slides": [
+        {
+          "title": "Renovou a máxima e ficou colado",
+          "body": "Leitura das 10h32 · preço a 0,3% da máxima de 24 horas depois da consolidação acima dos 48,5 mil"
+        },
+        {
+          "title": "US$ 48.592",
+          "body": "Δ1h +0,50% · Δ24h +3,02% · vol 24h US$ 27,6bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Dois fechamentos seguidos acima dos 48,5 mil e a máxima de 24h renovada na vela das 10h · Smart money: funding +0,01%/8h + L/S 1,94 (66% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "49 mil é o próximo número redondo",
+          "body": "Pivô da manhã 48.200 (−0,8%) · máxima de 24h 48.763 (+0,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 11h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-05h34",
       "date": "2026-12-24",
       "time": "05h34",
