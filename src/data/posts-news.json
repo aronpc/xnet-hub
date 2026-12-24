@@ -2,6 +2,71 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-24",
+      "date": "2026-12-24",
+      "hook": "Skills e MCP de 24 de dezembro",
+      "caption": "O changelog do Claude Code responde à onda de recusas no piloto automático, skills de vídeo viram pipeline completo com brand real, e o spam descobriu o MCP: uma fazenda de repositórios com estrelas instantâneas apareceu na busca do GitHub.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-24",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-24",
+      "slides": [
+        {
+          "title": "Skills e MCP de 24 de dezembro",
+          "body": "O changelog do Claude Code responde à onda de recusas no piloto automático, skills de vídeo viram pipeline completo com brand real, e o spam descobriu o MCP: uma fazenda de repositórios com estrelas instantâneas apareceu na busca do GitHub."
+        },
+        {
+          "title": "Auto mode checa o rm em vez de recusar às cegas",
+          "body": "No Windows, o modo automático do Claude Code 2.1.358 agora inspeciona um rm cujo alvo não está escrito no comando, como cd out seguido de rm -rf asterisco, em vez de perguntar ou recusar direto. É a primeira versão depois da 2.1.357.",
+          "source": {
+            "label": "CHANGELOG.md",
+            "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+          }
+        },
+        {
+          "title": "Skill transforma um link em vídeo de lançamento de 7 segundos",
+          "body": "A skill viral-hook-launch lê logo, cores, fontes e screenshots a partir de um único link e renderiza com Remotion um vídeo de lançamento estilo viral de 7 segundos. Fez 107 estrelas no dia.",
+          "source": {
+            "label": "github.com/atharvamhaske",
+            "url": "https://github.com/atharvamhaske/viral-hook-launch"
+          }
+        },
+        {
+          "title": "kinetic-reel-editor: talking-head vira reel pronto",
+          "body": "Skill de edição de vídeo por IA compatível com Claude, Codex, Gemini CLI e Cursor. Recebe um vídeo falado e devolve um reel com legendas cinéticas, motion graphics, texto atrás do falante, efeitos e trilha.",
+          "source": {
+            "label": "github.com/aminulzisan",
+            "url": "https://github.com/aminulzisan/kinetic-reel-editor"
+          }
+        },
+        {
+          "title": "antiwebslop/editor: o site vira canvas e o agente grava no código",
+          "body": "Você edita o site visualmente como num canvas, direto do localhost, e o agente de código escreve as mudanças de volta no código-fonte. Projeto publicado em 22 de dezembro, com 34 estrelas.",
+          "source": {
+            "label": "github.com/antiwebslop",
+            "url": "https://github.com/antiwebslop/editor"
+          }
+        },
+        {
+          "title": "Fazenda de estrelas mira o hype de MCP",
+          "body": "Na busca do GitHub por mcp nos últimos dois dias, um cluster de cerca de 10 repositórios criados em 22 e 23 de dezembro aparece com 80 a 95 estrelas cada e descrições templateadas idênticas. Um deles, o dardo, tem na API uma descrição que contradiz o título do próprio Show HN que o lançou.",
+          "source": {
+            "label": "GitHub Search",
+            "url": "https://api.github.com/search/repositories?q=mcp+created%3A%3E2026-12-21"
+          }
+        },
+        {
+          "title": "openblocks-ui: respostas interativas sandboxadas",
+          "body": "SDK e extensão de navegador que permitem a apps de chat renderizar respostas interativas em sandbox. O modelo gera os componentes e o usuário manipula sem risco. Fez 86 estrelas.",
+          "source": {
+            "label": "github.com/XiaoDuoYa",
+            "url": "https://github.com/XiaoDuoYa/openblocks-ui"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O auto mode do Claude Code trocou recusa cega por verificação, as skills de vídeo viraram pipeline cross-CLI com brand real, e quem instala servidor MCP novo precisa auditar estrelas e descrição antes de confiar. Amanhã tem edição nova, direto das fontes."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-24",
       "date": "2026-12-24",
       "hook": "Projetos IA de 24 de dezembro",
