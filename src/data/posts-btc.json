@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-04h47",
+      "date": "2026-12-24",
+      "time": "04h47",
+      "hook": "A vela das 03h tocou US$ 47.988, a máxima das últimas 24 horas, e não conseguiu ficar: pagou o lance, devolveu e fechou em US$ 47.624. A das 04h reapareceu em US$ 47.822, mas a leitura oficial já passou de alta pra lateral. A subida perdeu parte da escolta: as posições abertas recuaram do recorde de 116 mil BTC e o termômetro de medo segue no extremo (13), oitava leitura seguida.",
+      "caption": "Leitura das 04h47 · a máxima de 24h foi tocada e devolvida na mesma vela; o viés passou de alta pra lateral em digestão, sem sinal de reversão\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-04h47",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-04h47",
+      "slides": [
+        {
+          "title": "A subida perdeu a escolta",
+          "body": "Leitura das 04h47 · a máxima de 24h foi tocada e devolvida na mesma vela; o viés passou de alta pra lateral em digestão, sem sinal de reversão"
+        },
+        {
+          "title": "US$ 47.822",
+          "body": "Δ1h −0,04% · Δ24h +0,92% · vol 24h US$ 900 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O topo novo não passou da primeira tentativa e o fôlego esfriou: a vela das 04h rodou em torno de 36,2 milhões por hora contra média de 37,5 · Smart money: funding +0,0091% + L/S 2,30 (70% compradas, recuou de 2,48 na leitura das 03h)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "47.988 é o único teto mapeado",
+          "body": "Suporte 47.42 (−0,84%, a escada entre 47.40 e 47.43 nunca testada desde o rompimento) · Resistência 47.988 (+0,35%, a máxima de 24h da vela das 03h) · o fechamento da 04h julga: fechar acima de 47.744 confirma o chão engolido; fechar abaixo de 47.624 devolve o chão",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 05h40"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-02h42",
       "date": "2026-12-24",
       "time": "02h42",
