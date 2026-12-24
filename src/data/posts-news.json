@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-24",
+      "date": "2026-12-24",
+      "hook": "Projetos IA de 24 de dezembro",
+      "caption": "O dia traz o GLM-5.4 com pesos abertos e suporte day-0, um MoE de 95B rodando em 23 GiB de RAM de Mac, e a primeira régua pública de quem é citado pelo ChatGPT e pelo Perplexity. No meio do caminho, um lab lançou uma fonte tipográfica que sublinha clichês de IA em qualquer página.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-24",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-24",
+      "slides": [
+        {
+          "title": "Projetos IA de 24 de dezembro",
+          "body": "O dia traz o GLM-5.4 com pesos abertos e suporte day-0, um MoE de 95B rodando em 23 GiB de RAM de Mac, e a primeira régua pública de quem é citado pelo ChatGPT e pelo Perplexity. No meio do caminho, um lab lançou uma fonte tipográfica que sublinha clichês de IA em qualquer página."
+        },
+        {
+          "title": "Z.ai solta os pesos do GLM-5.4",
+          "body": "Um mês depois de lançar o GLM-5.4 só via API, a Z.ai publicou os pesos no Hugging Face. É um MoE com arquitetura Loop Transformer, cerca de 750B de parâmetros e 1M de contexto, rodável em vLLM, SGLang, TokenSpeed e Transformers desde o dia zero.",
+          "source": {
+            "label": "huggingface.co/zai-org",
+            "url": "https://huggingface.co/zai-org/GLM-5.4"
+          }
+        },
+        {
+          "title": "Inferrax roda MoE de 95B em 23 GiB com Rust e Metal",
+          "body": "Engine de inferência escrita em Rust com backend Metal 4.1 para Apple Silicon, apresentada em Show HN rodando um MoE de 95B em 23 GiB de memória. Sem GPU de datacenter.",
+          "source": {
+            "label": "github.com/erfanzar",
+            "url": "https://github.com/erfanzar/inferrex"
+          }
+        },
+        {
+          "title": "Benchmark mede quem é citado pelo ChatGPT e pelo Perplexity",
+          "body": "O awesome-geo-benchmarks cobre 34 marcas de SaaS e IA, com 6.694 URLs citadas entre ChatGPT e Perplexity, e traz matriz comparativa de 10 ferramentas de GEO. Fez 215 estrelas no primeiro dia.",
+          "source": {
+            "label": "github.com/Albert-Weasker",
+            "url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks"
+          }
+        },
+        {
+          "title": "Suno Studio 2.1 lidera o Product Hunt do dia",
+          "body": "O Suno lançou o Studio 2.1, topo do leaderboard diário do Product Hunt em 23 de dezembro, com mais controle sobre vídeo, vocais e ferramentas de produção.",
+          "source": {
+            "label": "producthunt.com",
+            "url": "https://www.producthunt.com/leaderboard/daily/2026/12/23"
+          }
+        },
+        {
+          "title": "automatic-word formata teses com revisão rastreável",
+          "body": "A ferramenta lê a estrutura do documento Word e aplica formatação normativa passo a passo em modo de revisões. Suporta SCI, APA, padrão oficial chinês e teses, e integra Codex e Claude Code.",
+          "source": {
+            "label": "github.com/myzhao0114-del",
+            "url": "https://github.com/myzhao0114-del/automatic-word"
+          }
+        },
+        {
+          "title": "Slop Sans: a fonte que sublinha clichês de IA",
+          "body": "A NousResearch lançou uma extensão Chrome que renderiza qualquer página na Slop Sans, a fonte tipográfica que sublinha os trechos escritos em clichês de IA. Fez 75 estrelas.",
+          "source": {
+            "label": "github.com/NousResearch",
+            "url": "https://github.com/NousResearch/slop-sans-extension"
+          }
+        },
+        {
+          "title": "Site mede o sentimento do HN por lab e por modelo",
+          "body": "Um Show HN acompanha a evolução do sentimento dos comentários do Hacker News por laboratório de IA e por modelo específico, com 373 pontos na janela.",
+          "source": {
+            "label": "adriankrebs.ch",
+            "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O frontier aberto chegou ao coding, com o GLM-5.4 rodável em vLLM desde o dia zero. A régua de visibilidade migrou para ser citado pela resposta, e o anti-slop ganhou fonte própria para se enxergar. Amanhã tem edição nova, direto das fontes."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-24",
       "date": "2026-12-24",
       "hook": "Panorama IA de 24 de dezembro",
