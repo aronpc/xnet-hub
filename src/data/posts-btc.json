@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-15h32",
+      "date": "2026-12-24",
+      "time": "15h32",
+      "hook": "A vela das 13h encostou na máxima de 24 horas, 49.965, e não passou. Daí pra frente foi devolução: a das 15h deixou o 49 mil para trás e a cotação parou nos 48.840. O dia ainda guarda 3,9% de alta nas 24 horas; a correção devolve parte do caminho, sem apagar o que a manhã construiu.",
+      "caption": "Leitura das 15h32 · recusa na máxima de 24h e preço de volta à faixa da manhã\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-15h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-15h32",
+      "slides": [
+        {
+          "title": "O 49 mil não segurou",
+          "body": "Leitura das 15h32 · recusa na máxima de 24h e preço de volta à faixa da manhã"
+        },
+        {
+          "title": "US$ 48.840",
+          "body": "Δ1h −1,69% · Δ24h +3,87% · vol 24h US$ 1,3bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Recusa na máxima de 24h e perda do 49 mil na vela das 15h, com posições abertas estáveis · Smart money: funding +0,01%/8h + L/S 1,37"
+        },
+        {
+          "title": "A faixa da manhã está de volta",
+          "body": "Piso 48.500 (−0,7%) · teto imediato 49.000 (+0,3%) · apoio maior em 48.200"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 16h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-12h32",
       "date": "2026-12-24",
       "time": "12h32",
