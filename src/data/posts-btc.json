@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-19h32",
+      "date": "2026-12-24",
+      "time": "19h32",
+      "hook": "A vela das 19h subiu quase 2% e devolveu o Bitcoin à casa dos 49 mil, a pouco mais de 1% do topo do dia. O detalhe está em quem puxou o movimento: o interesse aberto caiu pela quinta hora seguida, o que costuma indicar posições contrárias sendo fechadas, e não dinheiro novo entrando.",
+      "caption": "Leitura das 19h32 · preço de volta aos 49 mil, a 1,1% do topo das últimas 24h\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-19h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-19h32",
+      "slides": [
+        {
+          "title": "A alta veio de quem estava contra",
+          "body": "Leitura das 19h32 · preço de volta aos 49 mil, a 1,1% do topo das últimas 24h"
+        },
+        {
+          "title": "US$ 49.423",
+          "body": "Δ1h +1,96% · Δ24h +4,72% · vol 24h US$ 1,4bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Retorno aos 49 mil com custo de posição quase zero (funding +0,01%/8h) e 62% dos contratos na alta (L/S 1,62) · interesse aberto em 114,3k BTC, recuo pela 5ª leitura seguida",
+          "source": "https://www.coinglass.com/"
+        },
+        {
+          "title": "O teto do dia está a 1,1%",
+          "body": "Referência de baixo 49.000 (−0,9%) · topo do dia 49.965 e o redondo 50.000 logo acima (+1,1%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 20h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-17h32",
       "date": "2026-12-24",
       "time": "17h32",
