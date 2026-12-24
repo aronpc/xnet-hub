@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-00h38",
+      "date": "2026-12-24",
+      "time": "00h38",
+      "hook": "Às 23h50, o BTC morava do lado de cima do corredor, em US$ 47.218. Às 00h38 está em US$ 47.022, no andar de baixo, com a mínima da hora em 47.008: a 8 dólares da faixa de 47 mil que nenhum fechamento entregou no recorte. A descida veio mansa, 22,6 milhões por hora contra a média de 36,5, e o medo segue no extremo pela quarta leitura seguida.",
+      "caption": "Leitura das 00h38 · dez idas ao teto e nenhum fechamento acima; agora é a vez do chão, com o preço morando nele pela primeira vez no recorte\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-00h38",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-00h38",
+      "slides": [
+        {
+          "title": "Uma hora inteira no andar de baixo",
+          "body": "Leitura das 00h38 · dez idas ao teto e nenhum fechamento acima; agora é a vez do chão, com o preço morando nele pela primeira vez no recorte"
+        },
+        {
+          "title": "US$ 47.022",
+          "body": "Δ1h −0,42% · Δ24h −0,16% · vol 24h US$ 876 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Nenhum fechamento fora do corredor de 47.000 a 47.200; a 00h desceu com as posições abertas deixando o recorde, de 116,2k para 115,7k, e volume de 22,6 mi/h contra 36,5 de média · Smart money: funding +0,0100% + L/S 2,48 (71% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Fechamento abaixo de 47.000 abre o degrau 46.837",
+          "body": "Suporte 47.000 (−0,05%) · Resistência 47.200 (+0,38%) · o chão aguentando o quarto raspão devolve o repique à linha; o primeiro fechamento abaixo põe 46.837 em cena, com 46.734 e 46.500 embaixo",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura nova por volta das 01h40"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-23h50",
       "date": "2026-12-23",
       "time": "23h50",
