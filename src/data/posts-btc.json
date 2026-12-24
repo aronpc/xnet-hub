@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-11h30",
+      "date": "2026-12-24",
+      "time": "11h30",
+      "hook": "A máxima de 24 horas tinha sido renovada às 10h. A primeira visita seguinte não passou: a vela das 11h chegou aos 48,7 mil, foi recusada e voltou pra dentro da faixa dos 48,5 mil. O preço fechou a leitura das 11h30 em US$ 48.342 e o viés voltou de alta pra lateral. Nada quebrado, por ora: o dia acumula 3,6% de alta e o degrau dos 48,2 mil, defendido nos fechamentos das 06h às 08h, segue de pé.",
+      "caption": "Leitura das 11h30 · vela das 11h recusada em 48,7 mil e preço de volta ao meio do degrau\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-11h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-11h30",
+      "slides": [
+        {
+          "title": "A primeira visita ao topo não passou",
+          "body": "Leitura das 11h30 · vela das 11h recusada em 48,7 mil e preço de volta ao meio do degrau"
+        },
+        {
+          "title": "US$ 48.342",
+          "body": "Δ1h −0,51% · Δ24h +3,64% · vol 24h US$ 27,3bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Voltou de alta pra lateral com a recusa do topo e as posições abertas aliviando · Smart money: funding +0,01%/8h + L/S 1,88 (65% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "A hora decide entre 48,2 e 48,8 mil",
+          "body": "Piso 48.200 (−0,3%) · topo de 24h 48.763 (+0,9%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 12h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-10h32",
       "date": "2026-12-24",
       "time": "10h32",
