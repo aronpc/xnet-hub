@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-23-23h50",
+      "date": "2026-12-23",
+      "time": "23h50",
+      "hook": "BTC em US$ 47.218 · a décima ida à linha de 47.200 foi a que passou e ficou: preço do lado de cima pela primeira vez no dia, com a máxima parando a 3 dólares do topo da rejeição das 19h. E o respaldo não veio do volume: posições abertas no recorde do dia (116,2k, quinta alta seguida), com a hora em 23,8 milhões, bem abaixo da média de 37,5.",
+      "caption": "Leitura das 23h50 · nove devoluções na mesma linha, e o preço agora mora do lado de cima; as máximas sobem há quatro horas seguidas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-23-23h50",
+      "link": "https://xbtc.aronpc.dev/#2026-12-23-23h50",
+      "slides": [
+        {
+          "title": "Dinheiro novo, sem alarde",
+          "body": "Leitura das 23h50 · nove devoluções na mesma linha, e o preço agora mora do lado de cima; as máximas sobem há quatro horas seguidas"
+        },
+        {
+          "title": "US$ 47.218",
+          "body": "Δ1h +0,18% · Δ24h +0,11% · vol 24h US$ 900 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço acima de 47.200 pela primeira vez no dia, máximas subindo pela quarta hora (47.151 → 47.282) · Smart money: funding +0,0100% + L/S 2,45 (71% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Fechamento acima de 47.285 abre 47.368",
+          "body": "Suporte 47.200 (−0,04%) · Resistência 47.285 (+0,14%) · de volta abaixo, o trecho entre 47.000 e 47.200 continua valendo; sem dinheiro novo acompanhando, vira o décimo falso da série",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "Leitura nova às 00h50"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-19h42",
       "date": "2026-12-23",
       "time": "19h42",
