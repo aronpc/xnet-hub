@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-05h34",
+      "date": "2026-12-24",
+      "time": "05h34",
+      "hook": "Pela primeira vez no dia não há teto mapeado. A vela das 05h passou da máxima de ontem (US$ 47.988), tocou US$ 48.200 e ficou lá em cima, sem nenhum nível registrado acima dentro da janela de 24 horas. Desta vez veio com dinheiro novo: as posições abertas voltaram a subir junto com o preço, o sinal que faltava na tentativa das 03h.",
+      "caption": "Leitura das 05h34 · o preço mora US$ 212 acima da antiga máxima do dia; viés de volta pra alta depois da digestão\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-05h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-05h34",
+      "slides": [
+        {
+          "title": "O teto cedeu e o preço ficou",
+          "body": "Leitura das 05h34 · o preço mora US$ 212 acima da antiga máxima do dia; viés de volta pra alta depois da digestão"
+        },
+        {
+          "title": "US$ 48.176",
+          "body": "Δ1h +0,74% · Δ24h +2,13% · vol 24h US$ 915 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A hora rodou com fôlego acima da média (~64,7 mi/h contra 38,1) e as posições abertas subiram junto, dinheiro novo entrando · Smart money: funding +0,0100% + L/S 2,24 (69% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O fechamento das 05h decide",
+          "body": "Piso 47.744 (−0,90%, o close da 02h virado chão) · Teto 48.500 (+0,67%, o primeiro redondo à frente)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 06h40"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-04h47",
       "date": "2026-12-24",
       "time": "04h47",
