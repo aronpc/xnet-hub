@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-16h32",
+      "date": "2026-12-24",
+      "time": "16h32",
+      "hook": "A vela das 16h fechou abaixo de 48.500, o piso que aguentou desde a manhã, e o preço foi parar em 48.388. Chama atenção a forma da queda: o interesse aberto encolheu de 117,7 mil para 116,4 mil BTC, ou seja, quem já estava dentro resolveu sair, em vez de dinheiro novo chegando contra. O dia ainda mostra 2,64% de alta nas 24 horas, com a cotação testando a zona de 48.200.",
+      "caption": "Leitura das 16h32 · vela das 16h fecha abaixo do 48.500 e o preço testa os 48.200\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-16h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-16h32",
+      "slides": [
+        {
+          "title": "O 48,5 mil virou obstáculo",
+          "body": "Leitura das 16h32 · vela das 16h fecha abaixo do 48.500 e o preço testa os 48.200"
+        },
+        {
+          "title": "US$ 48.388",
+          "body": "Δ1h −0,93% · Δ24h +2,64% · vol 24h US$ 1,4bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Vela das 16h abaixo do piso da manhã, com interesse aberto recuando (117,7 → 116,4k BTC): posições fechando, sem agressão nova · Smart money: funding +0,01%/8h + L/S 1,46",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "A zona de 48.200 está em teste",
+          "body": "Apoio 48.200 (−0,4%) · teto imediato 48.500 (+0,2%) · redondo 48.000 logo abaixo",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 17h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-15h32",
       "date": "2026-12-24",
       "time": "15h32",
