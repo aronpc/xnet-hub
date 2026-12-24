@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-01h37",
+      "date": "2026-12-24",
+      "time": "01h37",
+      "hook": "A linha 47.200 devolveu o preço nas onze vezes em que ele tentou passar neste recorte. A décima segunda começou diferente: na leitura das 01h37, o BTC está em US$ 47.201, do lado de dentro dela, esperando o fechamento da 1h decidir se a linha trocou de papel de vez ou se engrossa a coleção de falsos.",
+      "caption": "Pela primeira vez no recorte, o preço passou a hora inteira acima do teto antigo; agora vale o fechamento\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-01h37",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-01h37",
+      "slides": [
+        {
+          "title": "A visita que não voltou",
+          "body": "Pela primeira vez no recorte, o preço passou a hora inteira acima do teto antigo; agora vale o fechamento"
+        },
+        {
+          "title": "US$ 47.201",
+          "body": "Δ1h +0,38% · Δ24h −0,26% · vol 24h US$ 861 mi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "O teto de 47.200 segurou ontem e hoje virou referência de baixo, com o dinheiro acompanhando sem acelerar · Smart money: funding +0,0100% + L/S 2,46 (71% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "O fechamento da 1h julga a linha 47.200",
+          "body": "Suporte 47.200 (encostado) · Resistência 47.285 (+0,18%); o primeiro fechamento acima abre a conversa sobre 47.368; uma recusa devolve o intervalo antigo, com a borda de 47 mil outra vez em jogo",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 02h40"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-00h38",
       "date": "2026-12-24",
       "time": "00h38",
