@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-17h32",
+      "date": "2026-12-24",
+      "time": "17h32",
+      "hook": "Depois de duas velas de queda, o Bitcoin passou a hora das 17 quase parado, entre 48,2 e 48,5 mil, e o mercado fechou mais posições do que abriu.",
+      "caption": "Leitura das 17h32 · a queda travou no meio da faixa e o interesse aberto recua pela terceira hora seguida\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-17h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-17h32",
+      "slides": [
+        {
+          "title": "A correção parou para respirar",
+          "body": "Leitura das 17h32 · a queda travou no meio da faixa e o interesse aberto recua pela terceira hora seguida"
+        },
+        {
+          "title": "US$ 48.352",
+          "body": "Δ1h −0,08% · Δ24h +2,44% · vol 24h US$ 1,4bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda perdeu força entre 48,2 e 48,5 mil, com o interesse aberto caindo pela 3ª leitura (117,7 → 115,7k BTC) · Funding +0,01%/8h · L/S 1,52 (60% long)",
+          "source": "https://www.coinglass.com/"
+        },
+        {
+          "title": "Um corredor de 300 dólares",
+          "body": "Apoio 48.200 (−0,3%) · resistência 48.500 (+0,3%) · abaixo do apoio, o redondo 48.000",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 18h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-16h32",
       "date": "2026-12-24",
       "time": "16h32",
