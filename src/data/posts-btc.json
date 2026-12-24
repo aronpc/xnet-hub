@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-12h32",
+      "date": "2026-12-24",
+      "time": "12h32",
+      "hook": "O topo de 48,7 mil, que devolveu o preço pra dentro da faixa às 11h30, não resistiu à hora seguinte: a vela das 12h passou por ele, o 49 mil virou chão e a cotação chegou a US$ 49.568, a 0,7% do topo do dia, com 2,5% na última hora. E o sentimento segue em medo extremo: a alta está subindo contra o clima.",
+      "caption": "Leitura das 12h32 · rompimento de 48,7 mil confirmado e preço a 0,7% do topo de 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-12h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-12h32",
+      "slides": [
+        {
+          "title": "O 49 mil virou chão",
+          "body": "Leitura das 12h32 · rompimento de 48,7 mil confirmado e preço a 0,7% do topo de 24 horas"
+        },
+        {
+          "title": "US$ 49.568",
+          "body": "Δ1h +2,54% · Δ24h +6,88% · vol 24h US$ 1,2bi",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "ALTA",
+          "body": "Rompimento veio com volume e posições abertas subindo, dinheiro novo comprando a continuação · Smart money: funding +0,01%/8h + L/S 1,81 (64% compradas)",
+          "source": "https://www.coinglass.com/bitcoin"
+        },
+        {
+          "title": "Do topo do dia aos 50 mil faltam 92 dólares",
+          "body": "Base 49.000 (−1,1%) · topo de 24h 49.908 (+0,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 13h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-11h30",
       "date": "2026-12-24",
       "time": "11h30",
