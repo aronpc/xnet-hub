@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-07h33",
+      "date": "2026-12-25",
+      "time": "07h33",
+      "hook": "BTC a US$ 50.474, +4,42% em 24h. O teto antigo de 50.262 cedeu: a vela das 07h corre inteira acima dele e já anotou máximo novo em 50.618.",
+      "caption": "Leitura das 07h33 · o fechamento das 06h, em 50.374, passou o topo antigo; a hora seguinte já tocou 50.618\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-07h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-07h33",
+      "slides": [
+        {
+          "title": "O teto virou chão",
+          "body": "Leitura das 07h33 · o fechamento das 06h, em 50.374, passou o topo antigo; a hora seguinte já tocou 50.618"
+        },
+        {
+          "title": "US$ 50.474",
+          "body": "Δ1h +0,81% · Δ24h +4,42% · vol 24h US$ 1,7bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Seis fechamentos de 1h seguidos para cima, dessa vez sem capital novo: OI parado em 116,4k BTC · L/S 1,45 · funding +0,01%/8h",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Fechamento acima de 50.618 abre caminho aos 51 mil",
+          "body": "Embaixo, o piso da hora é 50.260 (-0,4%) · o topo novo fica a +0,3% · abaixo do redondo 50.000, os apoios são 49.500 e 49.000",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 08h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-06h33",
       "date": "2026-12-25",
       "time": "06h33",
