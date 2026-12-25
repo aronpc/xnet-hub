@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-02h33",
+      "date": "2026-12-25",
+      "time": "02h33",
+      "hook": "Um dia inteiro esbarrando em 49.600. A vela das 02h passou a marca e o preço ficou do lado de cima: 49.681 na leitura das 02h33, com contrato aberto subindo de novo.",
+      "caption": "Leitura das 02h33 · preço em 49.681, acima da marca que segurou o mercado ontem\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-02h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-02h33",
+      "slides": [
+        {
+          "title": "O teto de ontem virou chão",
+          "body": "Leitura das 02h33 · preço em 49.681, acima da marca que segurou o mercado ontem"
+        },
+        {
+          "title": "US$ 49.681",
+          "body": "Δ1h +0,91% · Δ24h +4,65% · vol 24h US$ 37,6bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A vela das 02h passou os 49.600 e o preço continua do lado de cima, com OI em alta até 115,4k BTC · Smart Money: funding +0,01%/8h + L/S 1,47",
+          "source": "https://www.coinglass.com/"
+        },
+        {
+          "title": "Faltam 0,6% para o topo do dia",
+          "body": "Topo de 24h em 49.965 (+0,6%), com o 50.000 redondo logo depois · a marca de 49.600 agora é o chão, a −0,2% · se não segurar, o próximo referencial é 49.000 (−1,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 03h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-23h32",
       "date": "2026-12-24",
       "time": "23h32",
