@@ -2,6 +2,53 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-25",
+      "date": "2026-12-25",
+      "hook": "Projetos e repos de 25 de dezembro",
+      "caption": "O dia foi do harness multiagente com interface: o Alma transformou cada agente do seu PC em chat, no celular inclusive, e faturou 2 mil estrelas nas primeiras 24 horas. Junto veio o kvbits, que comprime o cache de KV 72 vezes sem perder nada, e a primeira tentativa de padronizar o que é uma fábrica de software movida por agentes.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-25",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-25",
+      "slides": [
+        {
+          "title": "Projetos e repos de 25 de dezembro",
+          "body": "O dia foi do harness multiagente com interface: o Alma transformou cada agente do seu PC em chat, no celular inclusive, e faturou 2 mil estrelas nas primeiras 24 horas. Junto veio o kvbits, que comprime o cache de KV 72 vezes sem perder nada, e a primeira tentativa de padronizar o que é uma fábrica de software movida por agentes."
+        },
+        {
+          "title": "Alma: cada agente seu vira um chat",
+          "body": "yetone/alma é um harness de agentes IA e cliente GUI do herdr: mostra cada Claude Code, Codex e pi agent como um chat, avisa qual precisa de você e deixa responder do desktop ou do celular, em macOS, Windows, Linux, iPhone e Android, com relay E2E, skills, MCP, browser embutido e memória local.",
+          "source": "github.com/yetone/alma"
+        },
+        {
+          "title": "kvbits: cache de KV 72× menor",
+          "body": "hashgrid-labs/kvbits comprime KV caches de LLMs 72 vezes, mais rápido que bf16 e 99,3% sem perda. Até 64 contextos de 32k rodam simultâneos numa única GPU de 24 GB.",
+          "source": "github.com/hashgrid-labs/kvbits"
+        },
+        {
+          "title": "OpenFactory: o que é uma fábrica de agentes",
+          "body": "AgentlyLabs/OpenFactory propõe o padrão aberto para construir software com agentes de IA: define o que é uma fábrica movida por agentes e testa a conformidade do seu projeto contra ela.",
+          "source": "github.com/AgentlyLabs/OpenFactory"
+        },
+        {
+          "title": "OpenPersonGS: uma foto vira avatar 3D",
+          "body": "justianbuilds/OpenPersonGS é um pipeline open-source de foto única para avatar humano em 3D Gaussian Splatting e retratos, rodando numa única GPU RTX.",
+          "source": "github.com/justianbuilds/OpenPersonGS"
+        },
+        {
+          "title": "Llx: coding agent para qualquer editor ACP",
+          "body": "localixai/localix-cli é um agente de código de alta performance para terminal, editor e CI, compatível com o protocolo ACP para plugar em qualquer editor que o suporte.",
+          "source": "github.com/localixai/localix-cli"
+        },
+        {
+          "title": "Nova-1B: 1B parâmetros treinado em Kaggle grátis",
+          "body": "Rover1218/nova-1b é um LLM de 1 bilhão de parâmetros, código e chat, treinado do zero usando apenas compute gratuito de Kaggle e Colab, com código, notebooks e a história completa do treino.",
+          "source": "github.com/Rover1218/nova-1b"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Orquestrar vários agentes ganhou interface dedicada que atravessa desktop e celular, e o gargalo de memória de contexto recebeu compressão lossless. Padronização de fábrica agentic e ACP como commodity chegaram juntas: a camada de agentes virou infraestrutura com nome e conformidade. Amanhã tem edição nova, direto das fontes."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-25",
       "date": "2026-12-25",
       "hook": "Panorama IA de 25 de dezembro",
