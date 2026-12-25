@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-20h32",
+      "date": "2026-12-24",
+      "time": "20h32",
+      "hook": "A arrancada das 19h parou em 49.424, a algumas centenas de dólares do topo do dia, e a vela fechou devolvendo quase todo o caminho: 49.055. Uma hora depois o Bitcoin segue em 49.102, com o dia ainda em alta de 4,2% nas últimas 24 horas.",
+      "caption": "Leitura das 20h32 · preço em 49.102, a 1,8% do redondo de 50.000\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-20h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-20h32",
+      "slides": [
+        {
+          "title": "A investida parou um degrau antes",
+          "body": "Leitura das 20h32 · preço em 49.102, a 1,8% do redondo de 50.000"
+        },
+        {
+          "title": "US$ 49.102",
+          "body": "Δ1h −0,65% · Δ24h +4,23% · vol 24h US$ 1,5bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Consolidação rente aos 49 mil depois do repique que não vingou, com medo extremo no termômetro (F&G 13) apesar dos +4,2% do dia · Smart Money: funding +0,01%/8h + L/S 1,63",
+          "source": "https://www.coinglass.com/"
+        },
+        {
+          "title": "Quem decide é o trecho de 49.000 a 49.600",
+          "body": "Borda de baixo 49.000 (−0,2%) · borda de cima 49.600 (+1,0%) · acima, topo do dia 49.965 e o 50.000 redondo · abaixo do 49.000, o 48.600",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 21h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-19h32",
       "date": "2026-12-24",
       "time": "19h32",
