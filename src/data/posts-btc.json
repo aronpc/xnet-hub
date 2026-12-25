@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-10h32",
+      "date": "2026-12-25",
+      "time": "10h32",
+      "hook": "O rali da madrugada parou no 50,7 mil. Cinco horas depois de atravessar o redondo de 50 mil, o BTC fechou a primeira vela horária abaixo dele: US$ 49.621 na leitura das 10h32, ainda +2,2% em 24h. E o índice de medo e ganância segue em 15, medo extremo, mesmo com o dia em alta.",
+      "caption": "Leitura das 10h32 · recuo em digestão do rali, alavancagem calma\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-10h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-10h32",
+      "slides": [
+        {
+          "title": "O 50 mil não segurou",
+          "body": "Leitura das 10h32 · recuo em digestão do rali, alavancagem calma"
+        },
+        {
+          "title": "US$ 49.621",
+          "body": "Δ1h -1,30% · Δ24h +2,2% · vol 24h US$ 38,5bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço de volta ao meio do range de 48,2 a 50,7 mil, direção em espera · funding +0,007%/8h · L/S 1,39 (58% longs) · OI 116,7k BTC",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Tudo entre 49 e 50 mil agora",
+          "body": "Zona imediata: 49,0k (-1,2%) a 50,0k (+0,8%) · teto do dia 50,7k (+2,2%) · piso 48,2k (-2,9%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 11h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-08h33",
       "date": "2026-12-25",
       "time": "08h33",
