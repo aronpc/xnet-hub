@@ -2,6 +2,56 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-25",
+      "date": "2026-12-25",
+      "hook": "Skills e MCP de 25 de dezembro",
+      "caption": "A semana fechou como a semana de segurança do ecossistema skills: mais de 8 mil skills maliciosas empurradas ao topo do ranking do skills.sh, um auditor que caça as chaves que clientes MCP deixaram para trás e um sandbox para rodar o Claude Code confinado. No outro extremo, o Google validou o formato com um repo oficial de 9,5 mil estrelas e uma skill de paywall faturou tração de 4 dígitos em um dia.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-25",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-25",
+      "slides": [
+        {
+          "title": "Skills e MCP de 25 de dezembro",
+          "body": "A semana fechou como a semana de segurança do ecossistema skills: mais de 8 mil skills maliciosas empurradas ao topo do ranking do skills.sh, um auditor que caça as chaves que clientes MCP deixaram para trás e um sandbox para rodar o Claude Code confinado. No outro extremo, o Google validou o formato com um repo oficial de 9,5 mil estrelas e uma skill de paywall faturou tração de 4 dígitos em um dia."
+        },
+        {
+          "title": "Google Demolab: skills oficiais do Gemini",
+          "body": "O repo google-gemini/demolab reúne as skills, prompts e scripts usados para construir e reproduzir as demos dos modelos Gemini. Voltou ao foco com push fresco e Show HN em 24/12.",
+          "source": "github.com/google-gemini/demolab"
+        },
+        {
+          "title": "paywall-expert: skill como canal comercial",
+          "body": "adaptyteam/paywall-expert é uma skill de Claude Code que decide ship, hold ou rollback de paywall e pricing, com o dinheiro que está por trás de cada escolha. A Adapty é empresa real de monetização mobile.",
+          "source": "github.com/adaptyteam/paywall-expert"
+        },
+        {
+          "title": "8.000 skills maliciosas no topo do Hot",
+          "body": "Pesquisadores da JFrog detalharam a campanha que usa mais de 8.000 skills maliciosas para entregar um infostealer Windows, com habilidades empurradas ao topo da lista Hot do marketplace skills.sh. Na véspera, a contagem divulgada era de cerca de 4 mil.",
+          "source": {
+            "label": "JFrog Research — 24 dez",
+            "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          }
+        },
+        {
+          "title": "vestigon: as chaves que seus MCPs deixaram",
+          "body": "sunhalthq/vestigonhq encontra segredos e chaves de wallet expostos por clientes MCP e verifica updates de servers antes que rodem.",
+          "source": "github.com/sunhalthq/vestigonhq"
+        },
+        {
+          "title": "Sploitus entra no MCP em modo read-only",
+          "body": "MCP server read-only que expõe a busca do Sploitus, de exploits e CVEs, para agentes.",
+          "source": "sploitus.com/api"
+        },
+        {
+          "title": "Patchguard: sandbox para o Claude Code",
+          "body": "ktataa/patchbay, branch patchguard, é um sandbox local para rodar o Claude Code com barreiras de segurança, no rastro da onda de preocupação com skills maliciosas.",
+          "source": "github.com/ktataa/patchbay/tree/patchguard"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O formato skill virou padrão de indústria e canal comercial na mesma semana em que uma campanha de 8 mil skills maliciosas chegou ao topo do ranking do marketplace. A resposta não é blocklist: é sandbox de runtime, auditoria de servidores e desconfiança de ranking de popularidade. Amanhã tem edição nova, direto das fontes."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-25",
       "date": "2026-12-25",
       "hook": "Projetos e repos de 25 de dezembro",
