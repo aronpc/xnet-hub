@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-08h33",
+      "date": "2026-12-25",
+      "time": "08h33",
+      "hook": "O máximo novo do dia, 50.705, durou uma vela: a hora seguinte devolveu o degrau de 50.260 e trouxe o preço de volta à faixa dos 50 mil. BTC em US$ 50.198 na leitura das 08h33, ainda +3,55% em 24h.",
+      "caption": "Leitura das 08h33 · o recuo é realização de spot, sem alavancagem esticada, e o redondo 50.000 segue de pé\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-08h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-08h33",
+      "slides": [
+        {
+          "title": "Um passo atrás depois do rompimento",
+          "body": "Leitura das 08h33 · o recuo é realização de spot, sem alavancagem esticada, e o redondo 50.000 segue de pé"
+        },
+        {
+          "title": "US$ 50.198",
+          "body": "Δ1h -0,55% · Δ24h +3,55% · vol 24h US$ 1,7bi (global, CoinGecko, liquidez fina de Natal)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O mercado recusou o topo e segura o 50 mil: digestão do rompimento das 06h · funding +0,01%/8h · L/S 1,45 · OI 116,3k BTC em queda · F&G 15, medo extremo",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Acima de 50.450, o topo 50.705 volta à pauta",
+          "body": "Suporte 50,0k (-0,4%) · Resistência 50,7k (+1,0%) · abaixo do redondo 50.000, os apoios são 49.944 e 49.500",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 09h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-07h33",
       "date": "2026-12-25",
       "time": "07h33",
