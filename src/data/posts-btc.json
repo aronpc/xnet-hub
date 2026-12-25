@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-05h33",
+      "date": "2026-12-25",
+      "time": "05h33",
+      "hook": "O topo do mercado vem subindo: era 49.965, agora é 50.262. Quatro visitas à zona do 50 mil em poucas horas e nenhuma fechada do lado de cima. Preço em 49.772 na leitura das 05h33, com +3,45% no dia.",
+      "caption": "Leitura das 05h33 · preço em 49.772, a 0,5% do redondo de 50 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-05h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-05h33",
+      "slides": [
+        {
+          "title": "O topo do dia subiu para 50.262",
+          "body": "Leitura das 05h33 · preço em 49.772, a 0,5% do redondo de 50 mil"
+        },
+        {
+          "title": "US$ 49.772",
+          "body": "Δ1h +0,39% · Δ24h +3,45% · vol 24h US$ 38,1bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Cinco velas de 1h fechando em alta, uma depois da outra, com OI estável em 115,9k BTC · Smart Money: funding +0,01%/8h + L/S 1,48 · F&G 15, clima de medo extremo enquanto o preço sobe",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Falta fechar acima de 50.262",
+          "body": "Nenhuma vela de 1h fechou ali até agora; a primeira que fechar deixa 50.500 e 51.000 como próximas marcas · de baixo, 49,5k a −0,5% e depois o 49.000",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 06h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-04h46",
       "date": "2026-12-25",
       "time": "04h46",
