@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-06h33",
+      "date": "2026-12-25",
+      "time": "06h33",
+      "hook": "Sexta alta seguida no gráfico de 1h, e essa trouxe um detalhe novo: o fechamento em 50.065, o primeiro acima do 50 mil no dia. A leitura das 06h33 marca 50.066, com +3,92% no dia.",
+      "caption": "Leitura das 06h33 · a vela das 06h negocia de 49.944 a 50.181, toda ela acima do 50 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-06h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-06h33",
+      "slides": [
+        {
+          "title": "O 50 mil foi conquistado no fechamento",
+          "body": "Leitura das 06h33 · a vela das 06h negocia de 49.944 a 50.181, toda ela acima do 50 mil"
+        },
+        {
+          "title": "US$ 50.066",
+          "body": "Δ1h +0,59% · Δ24h +3,92% · vol 24h US$ 1,6bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A subida vem com dinheiro novo: OI subiu de 115,9k para 116,4k BTC junto com o preço · funding +0,01%/8h · L/S 1,47",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Confirmação em 50.262, o máximo do dia",
+          "body": "Uma vela de 1h fechada ali estica a leitura para 50.500 e 51.000 · embaixo, o mínimo da hora é 49.944, e o fechamento perdendo esse preço devolve a região dos 49,5k",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 07h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-05h33",
       "date": "2026-12-25",
       "time": "05h33",
