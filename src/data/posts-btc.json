@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-24-23h32",
+      "date": "2026-12-24",
+      "time": "23h32",
+      "hook": "A vela das 22h parou em 49.590, colada na marca sem passar. A das 23h passou: tocou 49.650, primeiro furo acima dos 49.600 nesta série. O preço voltou aos 49.467 e o fechamento é quem diz se o furo vira saída da faixa.",
+      "caption": "Leitura das 23h32 · preço em 49.467, a 0,3% da borda de cima\n\nLeia: https://xbtc.aronpc.dev/#2026-12-24-23h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-24-23h32",
+      "slides": [
+        {
+          "title": "O teto da faixa cedeu pela primeira vez",
+          "body": "Leitura das 23h32 · preço em 49.467, a 0,3% da borda de cima"
+        },
+        {
+          "title": "US$ 49.467",
+          "body": "Δ1h +0,27% · Δ24h +4,92% · vol 24h US$ 36,9bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Cinco fechamentos de 1h em alta, de 49.055 a 49.577, com contrato aberto subindo pela 4ª leitura seguida, até 114,9k BTC · Smart Money: funding +0,01%/8h + L/S 1,59",
+          "source": "https://www.coinglass.com/"
+        },
+        {
+          "title": "Furo só vale fechado",
+          "body": "Nenhuma vela fechou acima dos 49.600 até aqui · borda de baixo 49.000 (−0,9%) · borda de cima 49.600 (+0,3%) · acima dela, o topo do dia 49.965 e o 50.000 redondo",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza por volta das 00h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-20h32",
       "date": "2026-12-24",
       "time": "20h32",
