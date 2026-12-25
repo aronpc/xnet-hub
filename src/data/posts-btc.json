@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-04h46",
+      "date": "2026-12-25",
+      "time": "04h46",
+      "hook": "A vela das 03h tocou 49.823 e voltou. A das 04h foi um pouco mais longe, 49.842, e caiu de volta também. Nenhuma das duas fechou do lado de cima. O preço voltou ao redondo de 49.500 e segue em 49.578 na leitura das 04h46.",
+      "caption": "Leitura das 04h46 · preço em 49.578, recolhido ao redondo de 49.500 depois das duas investidas na zona de cima\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-04h46",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-04h46",
+      "slides": [
+        {
+          "title": "O topo recusou duas vezes seguidas",
+          "body": "Leitura das 04h46 · preço em 49.578, recolhido ao redondo de 49.500 depois das duas investidas na zona de cima"
+        },
+        {
+          "title": "US$ 49.578",
+          "body": "Δ1h -0,30% · Δ24h +3,05% · vol 24h US$ 36,9bi",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Duas recusas seguidas em 49,8k, preço devolvido ao redondo de 49,5k e contrato aberto subindo no recuo, até 116,1k BTC · Smart Money: funding +0,01%/8h + L/S 1,42 · F&G em 15, medo extremo com o preço no terço de cima do range 24h",
+          "source": "https://www.coinglass.com/"
+        },
+        {
+          "title": "49.842 é a linha da vez",
+          "body": "Um fechamento de 1h acima de 49.842 recoloca o topo de 49.965 e o redondo de 50.000 na mesa · a faixa de baixo segue em 49.500 (-0,2%) · ceder no fechamento aponta o próximo ponto em 49.000 (-1,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 05h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-02h33",
       "date": "2026-12-25",
       "time": "02h33",
