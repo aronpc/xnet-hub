@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-11h31",
+      "date": "2026-12-26",
+      "time": "11h31",
+      "hook": "A alta anunciada às 10h30 não chegou à leitura seguinte: o preço parou antes dos 49,5 mil e recuou para o meio da faixa, e a leitura das 11h31 volta ao neutro. Desde o amanhecer são três viradas de viés com o Bitcoin quase no mesmo lugar, nos 49,3 mil dólares.",
+      "caption": "A alta da manhã durou pouco mais de uma hora · o dia segue dentro do intervalo de 48,7 a 50,3 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-11h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-11h31",
+      "slides": [
+        {
+          "title": "De volta ao neutro, sem sair do lugar",
+          "body": "A alta da manhã durou pouco mais de uma hora · o dia segue dentro do intervalo de 48,7 a 50,3 mil"
+        },
+        {
+          "title": "US$ 49,3 mil",
+          "body": "Δ1h +0,03% · Δ24h -0,19% · vol 24h US$ 18,7bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço de novo no meio do intervalo de 24h, sem convicção de nenhum lado · funding +0,001%/8h e L/S 1,44, posicionamento em equilíbrio",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "50 mil segue como o divisor do dia",
+          "body": "Acima dos 50 mil, a referência seguinte é 50,5 · abaixo de 48,5 mil (-1,7%), o próximo ponto são os 48 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "A próxima atualização do relatório vivo sai por volta das 12h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-10h30",
       "date": "2026-12-26",
       "time": "10h30",
