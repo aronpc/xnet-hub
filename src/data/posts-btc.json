@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-22h33",
+      "date": "2026-12-25",
+      "time": "22h33",
+      "hook": "Cinco velas seguidas, das 18h às 22h, encostaram no 50 mil e nenhuma fechou acima. Na leitura das 22h33, BTC em US$ 49.980, grudado embaixo do número redondo num mercado ralo de Natal.",
+      "caption": "Leitura das 22h33 · quinta tentativa de passar o redondo, agora em movimento mais leve que a média do dia\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-22h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-22h33",
+      "slides": [
+        {
+          "title": "Apertado embaixo do 50 mil",
+          "body": "Leitura das 22h33 · quinta tentativa de passar o redondo, agora em movimento mais leve que a média do dia"
+        },
+        {
+          "title": "US$ 49.980",
+          "body": "Δ1h +0,27% · Δ24h +1,39% · vol 24h US$ 26,4bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Quinta recusa no redondo e posicionamento leve, sem lotação em nenhum lado: funding +0,0025%/8h · L/S 1,419 (59% longs) · OI 115,1k BTC estável",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Fechamento acima de 50,1k valida a compressão",
+          "body": "Suporte 49,8k (-0,4%) · Resistência 50,1k (+0,2%), os pavios das últimas recusas · topo 24h 50,7k (+1,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 23h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-10h32",
       "date": "2026-12-25",
       "time": "10h32",
