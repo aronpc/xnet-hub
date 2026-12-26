@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-05h34",
+      "date": "2026-12-26",
+      "time": "05h34",
+      "hook": "A madrugada derrubou o preço e depois devolveu: a vela das 04h voltou a fechar acima de 49,1 mil, dentro da área que o preço perdeu na virada do dia. BTC em US$ 49.138 na leitura das 05h34, com o dia ainda no negativo.",
+      "caption": "Primeira hora fechada acima de 49,1 mil em quatro horas · a retomada veio com contrato aberto cedendo 0,5%, ainda sem dinheiro novo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-05h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-05h34",
+      "slides": [
+        {
+          "title": "O preço retomou o trecho perdido",
+          "body": "Primeira hora fechada acima de 49,1 mil em quatro horas · a retomada veio com contrato aberto cedendo 0,5%, ainda sem dinheiro novo"
+        },
+        {
+          "title": "US$ 49.138",
+          "body": "Δ1h +0,31% · Δ24h -1,33% · vol 24h US$ 54bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "A vela das 04h voltou pra dentro da zona que a madrugada tinha tomado, e as mínimas de cada hora sobem (48,74 → 48,94 → 49,11 mil) · financiamento +0,0081%/8h e L/S 1,463 (59% na compra)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A hora decide entre 49,1 e 49,3 mil",
+          "body": "Acima de 49,3 mil (+0,3%), o próximo trecho é 49,6 mil (+0,9%) e o redondo de 50 mil (+1,8%) · perder 49,1 mil (-0,1%) reabre 48,7 mil (-0,8%) e 48,5 mil (-1,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 06h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-04h32",
       "date": "2026-12-26",
       "time": "04h32",
