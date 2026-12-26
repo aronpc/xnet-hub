@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-14h31",
+      "date": "2026-12-26",
+      "time": "14h31",
+      "hook": "Faz um dia inteiro que o Bitcoin não sai do corredor de 48,7 a 50,3 mil dólares. A leitura das 14h31 assinala alta pela terceira vez no dia. Nas duas primeiras, o preço nem se mexeu; agora são 49,4 mil, de novo no meio do corredor.",
+      "caption": "Terceira leitura de alta no dia · o corredor de 48,7 a 50,3 mil completa 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-14h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-14h31",
+      "slides": [
+        {
+          "title": "Um dia inteiro no mesmo corredor",
+          "body": "Terceira leitura de alta no dia · o corredor de 48,7 a 50,3 mil completa 24 horas"
+        },
+        {
+          "title": "US$ 49,4 mil",
+          "body": "Δ1h +0,16% · Δ24h -0,09% · vol 24h US$ 17,6bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Δ1h de volta ao positivo e preço no miolo do corredor de 24h · funding +0,004% e L/S 1,41, com 117,2 mil BTC em open interest",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "As bordas não mudaram: 50 e 48,5 mil",
+          "body": "Acima de 50 mil (+1,2%), 50,5 fica como próxima referência · um recuo abaixo de 48,5 mil (-1,8%) devolve os 48 mil ao quadro",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo ganha nova leitura por volta das 15h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-13h32",
       "date": "2026-12-26",
       "time": "13h32",
