@@ -2,6 +2,62 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-26",
+      "date": "2026-12-26",
+      "hook": "Skills e MCP de 26 de dezembro",
+      "caption": "O ecossistema entrou na fase de entrega: CI multiplataforma para bundles MCP, spec deslizando para março de 2027 e skill deixando de ser arquivo local para virar entrega versionada por servidor.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-26",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-26",
+      "slides": [
+        {
+          "title": "Skills e MCP de 26 de dezembro",
+          "body": "O ecossistema entrou na fase de entrega: CI multiplataforma para bundles MCP, spec deslizando para março de 2027 e skill deixando de ser arquivo local para virar entrega versionada por servidor."
+        },
+        {
+          "title": "mcp-compat: CI multiplataforma para bundles MCP",
+          "body": "CLI e GitHub Action que testam empacotamento e negociação stdio de bundles MCP em Windows, macOS e Linux.",
+          "source": "github.com/davynaut/mcp-compat"
+        },
+        {
+          "title": "Próxima spec MCP desliza para 30/03/2027",
+          "body": "O roadmap oficial passou a mirar 30 de março de 2027 para a próxima release da especificação, no lugar de dezembro de 2026.",
+          "source": {
+            "label": "Roadmap MCP, 26 dez",
+            "url": "https://modelcontextprotocol.io/development/roadmap"
+          }
+        },
+        {
+          "title": "Claude Code carrega skills de servidores MCP",
+          "body": "Análise publicada em 25 de dezembro detalha o carregamento nativo de Agent Skills via MCP no Claude Code, extensão anunciada pela Anthropic em novembro. Fonte secundária, a primária ainda precisa de confirmação.",
+          "source": {
+            "label": "agentic skills, 25 dez",
+            "url": "https://agenticskills.io/learn/claude-code-mcp-skills"
+          }
+        },
+        {
+          "title": "Sites que 'tocam' no scroll, como skill",
+          "body": "Skill gratuita faz o agente construir sites cinematográficos que rodam conforme o usuário rola a página.",
+          "source": "github.com/Motionsites-AI/cinematic-scroll"
+        },
+        {
+          "title": "Uma frase vira vídeo de motion graphics 3D",
+          "body": "Skill open-source gera vídeo de motion graphics 3D no Blender a partir de uma frase. Pipeline inteiro de vídeo 3D orquestrado por agente, em código aberto.",
+          "source": "github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
+        },
+        {
+          "title": "Grug Brained Developer ganha apêndice de LLM",
+          "body": "Blog publicou o 'LLM appendix' do clássico Grug Brained Developer, um guia de opinião sobre desenvolvimento assistido por LLM.",
+          "source": {
+            "label": "blog remote-mcp, 25 dez",
+            "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "MCP está na fase de maturação de entrega: CI de compatibilidade, spec congelada por mais um trimestre e skill virando artefato versionado em vez de arquivo solto. A régua da semana é curadoria: menos servidores conectados, triagem melhor."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-26",
       "date": "2026-12-26",
       "hook": "Projetos IA de 26 de dezembro",
