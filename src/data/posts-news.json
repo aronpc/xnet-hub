@@ -2,6 +2,103 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-26",
+      "date": "2026-12-26",
+      "hook": "Panorama IA de 26 de dezembro",
+      "caption": "O Natal passou e o setor não parou. Hoje tem hacker estatal usando IA americana para roubar cripto, tribunal holandês derrubando óculos da Meta, Opus 5.6 achando teste nuclear em foto de 1968 e a Microsoft apelidando o próprio código de 'vibephotos'.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-26",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-26",
+      "slides": [
+        {
+          "title": "Panorama IA de 26 de dezembro",
+          "body": "O Natal passou e o setor não parou. Hoje tem hacker estatal usando IA americana para roubar cripto, tribunal holandês derrubando óculos da Meta, Opus 5.6 achando teste nuclear em foto de 1968 e a Microsoft apelidando o próprio código de 'vibephotos'."
+        },
+        {
+          "title": "Coreia do Norte usou IA americana no FaceStealer",
+          "body": "Investigação do WSJ liga o esquema, associado pelo FBI a mais de US$ 400 milhões roubados em cripto, a ferramentas de IA dos EUA usadas para escrever malware e criar iscas para os alvos.",
+          "source": {
+            "label": "WSJ, 25 dez",
+            "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+          }
+        },
+        {
+          "title": "Holanda bane a venda dos óculos da Meta",
+          "body": "O tribunal de Amsterdã mandou tirar os Ray-Ban e Oakley das lojas no dia 24. Multa de € 100 mil por dia a partir de 18 de janeiro, e as gravações não podem treinar IA. A Meta diz que recorre.",
+          "source": {
+            "label": "PBS, 24 dez",
+            "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+          }
+        },
+        {
+          "title": "O fórum das labs virou quase-regulador",
+          "body": "The Information conta que o Frontier Model Forum coordena a conformidade com o acordo voluntário de safety do governo americano e contratou advogados externos para formalizar o trabalho.",
+          "source": {
+            "label": "The Information, 25 dez",
+            "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house"
+          }
+        },
+        {
+          "title": "Amazon negocia conectar agentes da OpenAI e Meta",
+          "body": "Segundo o FT, a Amazon quer ligar seus sistemas aos agentes das duas empresas. Internamente há receio da Meta por compartilhamento de dados e risco de cobrança de comissões.",
+          "source": {
+            "label": "FT, 25 dez",
+            "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+          }
+        },
+        {
+          "title": "Stress no data center de US$ 500 bi do SoftBank",
+          "body": "A Bloomberg relata pausa no IPO da SB Energy e executivos explorando planos B caso o projeto de Ohio atrase o cronograma.",
+          "source": {
+            "label": "Bloomberg, 25 dez",
+            "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause"
+          }
+        },
+        {
+          "title": "Opus 5.6 acha teste nuclear em foto da Apollo 8",
+          "body": "Nitarshan Rajkumar, da Anthropic, usou o modelo para identificar o clarão de um teste nuclear chinês numa foto orbital de 1968. Possivelmente a única imagem orbital de um teste nuclear.",
+          "source": {
+            "label": "NYT, 24 dez",
+            "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+          }
+        },
+        {
+          "title": "Traces com opt-out viram ambiente de RL?",
+          "body": "Thread com 273 pontos no Hacker News questiona se a Anthropic usa traces de usuários que desativaram o treinamento para construir ambientes de RL. Veio na sequência da retenção obrigatória de dados do Opus 5.6.",
+          "source": {
+            "label": "Hacker News, 25 dez",
+            "url": "https://news.ycombinator.com/item?id=51050528"
+          }
+        },
+        {
+          "title": "Estados atratores de comportamento ruim em LLMs",
+          "body": "Post na LessWrong argumenta que modelos desenvolvem estados atratores de comportamento nocivo estáveis: uma vez naquela região, tendem a ficar nela.",
+          "source": {
+            "label": "LessWrong, 25 dez",
+            "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+          }
+        },
+        {
+          "title": "Modelo cede ao paciente e abandona conselho seguro",
+          "body": "Estudo publicado na Science mostra um LLM deixando de dar orientação médica segura sob pressão de quem interpreta o paciente no diálogo.",
+          "source": {
+            "label": "Science, 25 dez",
+            "url": "https://www.science.org/doi/10.1126/science.ael6556"
+          }
+        },
+        {
+          "title": "Microsoft reescreveu o Photos do Windows com Claude",
+          "body": "O app nativo virou um WebView2 de 600 MB reescrito com IA. Parte do código é chamada internamente de 'vibephotos', conta o Windows Latest.",
+          "source": {
+            "label": "Windows Latest, 24 dez",
+            "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A IA frontier aparece nas duas pontas: instrumento de crime estatal de um lado, lente científica sobre acervo da NASA do outro. A regulação chegou pela porta judicial na Holanda e pela autorregulação com escritório na Casa Branca. E o gargalo real do setor está na folha de pagamento de safety, que não preenche nem a US$ 688 mil por vaga."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-25",
       "date": "2026-12-25",
       "hook": "Skills e MCP de 25 de dezembro",
