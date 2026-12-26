@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-04h32",
+      "date": "2026-12-26",
+      "time": "04h32",
+      "hook": "Três velas encostaram em 48,7 mil e nenhuma fechou embaixo. As mínimas pararam de cair e o preço voltou aos 49 mil. BTC em US$ 48.987 na leitura das 04h32.",
+      "caption": "As mínimas subiram a cada tentativa (48,74 → 48,92 → 48,94 mil) e a vela das 04h ensaia pra cima · book de feriado segue manso\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-04h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-04h32",
+      "slides": [
+        {
+          "title": "O piso travou a queda",
+          "body": "As mínimas subiram a cada tentativa (48,74 → 48,92 → 48,94 mil) e a vela das 04h ensaia pra cima · book de feriado segue manso"
+        },
+        {
+          "title": "US$ 48.987",
+          "body": "Δ1h +0,13% · Δ24h -1,14% · vol 24h US$ 26bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O chão de 48,7 mil aguentou os três testes, mas o dia segue negativo (-1,14%) e os 49,1 mil continuam lá em cima · financiamento +0,0088%/8h e L/S 1,401 (58% na compra)",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "49,1 mil pra cima · 48,7 mil pra baixo",
+          "body": "O que a noite levou: 49,1 a 49,3 mil (+0,2% a +0,6%) · limite inferior 48,7 mil (-0,5%) · próxima parada 48,5 mil (-1,0%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 05h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-01h33",
       "date": "2026-12-26",
       "time": "01h33",
