@@ -2,6 +2,64 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-26",
+      "date": "2026-12-26",
+      "hook": "Projetos IA de 26 de dezembro",
+      "caption": "A tese do dia é leveza: navegador headless de 26 MB sem Chromium e gravador de tela de 350 KB. Tem também MCP virando interface de autoria de jogos e uma fazenda de estrelas falsificando marcas de software conhecidas.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-26",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-26",
+      "slides": [
+        {
+          "title": "Projetos IA de 26 de dezembro",
+          "body": "A tese do dia é leveza: navegador headless de 26 MB sem Chromium e gravador de tela de 350 KB. Tem também MCP virando interface de autoria de jogos e uma fazenda de estrelas falsificando marcas de software conhecidas."
+        },
+        {
+          "title": "blood-browser: navegador inteiro em 26 MB",
+          "body": "A context.dev escreveu um navegador headless do zero na linguagem Blood, sem Chromium, para scraping e automação. A API é compatível com Playwright, Puppeteer e Selenium.",
+          "source": "github.com/context-dot-dev/blood-browser"
+        },
+        {
+          "title": "Plaud vale US$ 1 bi após Série A de US$ 73 mi",
+          "body": "O gravador de IA tem 3 milhões de usuários e 8 mil clientes corporativos. A rodada teve participação de Vertex e Carbide.",
+          "source": {
+            "label": "Inc., 25 dez",
+            "url": "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180"
+          }
+        },
+        {
+          "title": "A IA escreve o jogo e a engine empacota",
+          "body": "Engine de jogos pixel art open-source em que o agente escreve o jogo via MCP e a engine executa e exporta o pacote pronto.",
+          "source": "github.com/LegoFighter/pixelart-studio-engine"
+        },
+        {
+          "title": "Dashboard local para sessões do Claude Code",
+          "body": "Show HN de um painel que monitora sessões paralelas do Claude Code rodando na sua própria máquina.",
+          "source": "github.com/mkh01/agent-supervisor"
+        },
+        {
+          "title": "Agentes melhoram os próprios harnesses?",
+          "body": "O RSIBench, do AgentExams, testa se agentes de IA conseguem melhorar o próprio harness de avaliação.",
+          "source": "github.com/AgentExams/RSIBench"
+        },
+        {
+          "title": "Leitor RSS com LLM local e MCP",
+          "body": "jillesvangurp lançou um leitor RSS com RAG local, LLM local e suporte a MCP.",
+          "source": "github.com/jillesvangurp/local-rag"
+        },
+        {
+          "title": "Fazenda de estrelas falsifica marcas conhecidas",
+          "body": "Repositórios criados após 24 de dezembro com nomes como aida64-extreme, canva-ai-pro-windows e clickup-full aparecem num cluster uniforme de 132 a 133 estrelas cada.",
+          "source": {
+            "label": "GitHub Search, 25 dez",
+            "url": "https://github.com/search?q=AI+created%3A%3E2026-12-24&type=repositories&s=stars"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Binário enxuto contra o Chromium virou tese, MCP apareceu como interface de autoria de conteúdo e a estrela do GitHub precisa de auditoria antes de virar argumento. Os experimentos do dia, blood-browser, agent-supervisor e local-rag, entram na watchlist com checagem de curva de estrelas antes de qualquer adoção."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-26",
       "date": "2026-12-26",
       "hook": "Panorama IA de 26 de dezembro",
