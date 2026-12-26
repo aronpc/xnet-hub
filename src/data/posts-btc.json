@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-18h32",
+      "date": "2026-12-26",
+      "time": "18h32",
+      "hook": "A recuperação da tarde parou antes dos 49,6 mil e o resto da tarde foi só recuo. A leitura das 18h32 marca baixa: Bitcoin nos 49,2 mil, de volta ao andar de baixo do trecho que ocupa desde a madrugada.",
+      "caption": "Ganho do meio da tarde desfeito, preço no andar de baixo do trecho de 24 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-18h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-18h32",
+      "slides": [
+        {
+          "title": "A tarde devolveu o que tinha ganho",
+          "body": "Ganho do meio da tarde desfeito, preço no andar de baixo do trecho de 24 horas"
+        },
+        {
+          "title": "US$ 49,2 mil",
+          "body": "Δ1h -0,38% · Δ24h -1,61% · vol 24h US$ 17,3bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Quatro velas de 1h fechando em queda, dos 49,6 aos 49,1 mil · funding +0,004% e L/S 1,40, com 116,9 mil BTC em open interest",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Dois números definem a noite: 50 e 48,5 mil",
+          "body": "Acima dos 50 mil (+1,6%), 50,5 entra na conversa · abaixo dos 48,5 mil (-1,4%), os 48 mil voltam ao quadro",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo ganha nova leitura por volta das 19h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-14h31",
       "date": "2026-12-26",
       "time": "14h31",
