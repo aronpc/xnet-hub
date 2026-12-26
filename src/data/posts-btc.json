@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-25-23h32",
+      "date": "2026-12-25",
+      "time": "23h32",
+      "hook": "Cinco velas seguidas bateram no 50 mil entre 18h e 22h e nenhuma conseguiu fechar acima. A das 22h conseguiu: primeiro fechamento por ali desde as 10h da manhã. Na leitura das 23h32, BTC em US$ 50.008 num mercado ralo de Natal.",
+      "caption": "Leitura das 23h32 · o impasse da noite foi pra cima, com o termômetro de sentimento ainda em medo extremo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-25-23h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-25-23h32",
+      "slides": [
+        {
+          "title": "Fechou acima dos 50 mil",
+          "body": "Leitura das 23h32 · o impasse da noite foi pra cima, com o termômetro de sentimento ainda em medo extremo"
+        },
+        {
+          "title": "US$ 50.008",
+          "body": "Δ1h +0,06% · Δ24h +1,08% · vol 24h US$ 26,9bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Giro pra cima ainda tímido (+0,06% na hora), com o financiamento negativo (-0,0005%/8h) pagando quem apostou contra · L/S 1,397 (58% longs) · OI 115,5k BTC",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O próximo degrau é o 50,1k",
+          "body": "Teto imediato 50,1k (+0,2%) · topo do dia 50,7k (+1,4%) · recuar abaixo de 49,9k (-0,2%) devolve o chão de 49,8k",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 00h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-22h33",
       "date": "2026-12-25",
       "time": "22h33",
