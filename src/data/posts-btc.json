@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-06h33",
+      "date": "2026-12-26",
+      "time": "06h33",
+      "hook": "A recuperação da madrugada durou pouco: o BTC voltou pra beira de baixo da faixa do dia, nos 49,1 mil dólares, e a leitura das 06h33 volta a apontar baixa no relatório. O dia acumula 2,5% de queda e o sentimento segue no ponto mais frio da escala, 15 de 100.",
+      "caption": "Primeira leitura de baixa desde a 01h33 · nenhuma vela recente fechou acima do topo da hora anterior\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-06h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-06h33",
+      "slides": [
+        {
+          "title": "O repique não vingou",
+          "body": "Primeira leitura de baixa desde a 01h33 · nenhuma vela recente fechou acima do topo da hora anterior"
+        },
+        {
+          "title": "US$ 49,1 mil",
+          "body": "Δ1h -0,03% · Δ24h -2,55% · vol 24h US$ 22bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O preço encostou de novo no limite inferior da faixa de 24h (48,7 a 50,7 mil) e as horas não empilham pra cima · financiamento +0,006%/8h e L/S 1,45, posicionamento equilibrado, sem convicção",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Tudo agora cabe entre 48,5 e 49,5 mil",
+          "body": "Acima de 49,5 mil (+0,8%), o próximo número relevante é 50 mil (+1,8%) · abaixo de 48,5 mil (-1,3%), aparece 48 mil (-2,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 07h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-05h34",
       "date": "2026-12-26",
       "time": "05h34",
