@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-00h34",
+      "date": "2026-12-26",
+      "time": "00h34",
+      "hook": "A passagem pelos 50 mil durou uma vela. A das 23h tocou 50,1k e fechou em 49,5k; a das 00h já roda em 49,4k, encostada na marca que segurou a tarde toda. BTC em US$ 49.403 na leitura das 00h34.",
+      "caption": "Rejeição no número redondo devolveu o preço à faixa da tarde · termômetro segue em medo extremo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-00h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-00h34",
+      "slides": [
+        {
+          "title": "Os 50 mil duraram uma vela",
+          "body": "Rejeição no número redondo devolveu o preço à faixa da tarde · termômetro segue em medo extremo"
+        },
+        {
+          "title": "US$ 49.403",
+          "body": "Δ1h -1,21% · Δ24h +0,33% · vol 24h US$ 58,4bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço de volta ao térreo do range de 24h (49,1k a 50,7k) depois do pavio de rejeição · financiamento neutro de novo (+0,0017%/8h) e L/S 1,375 em recuo, sem lotação em lado nenhum",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O fechamento da próxima vela decide",
+          "body": "Marca de baixo 49,3k (-0,2%) · primeira marca acima 49,6k (+0,4%) · fundo do range 49,1k (-0,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 01h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-23h32",
       "date": "2026-12-25",
       "time": "23h32",
