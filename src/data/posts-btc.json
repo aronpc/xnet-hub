@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-13h32",
+      "date": "2026-12-26",
+      "time": "13h32",
+      "hook": "Bitcoin a 49,3 mil dólares. A leitura das 13h32 devolve o viés ao neutro, a quinta troca de lado em um só dia. O ponteiro vai e volta, mas o preço segue no mesmo trecho desde a madrugada, sem decidir para onde quer ir.",
+      "caption": "Viés volta ao neutro depois do alta do meio-dia · BTC preso entre 48,7 e 50,3 mil há mais de 23 horas\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-13h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-13h32",
+      "slides": [
+        {
+          "title": "O ponteiro gira, o preço não anda",
+          "body": "Viés volta ao neutro depois do alta do meio-dia · BTC preso entre 48,7 e 50,3 mil há mais de 23 horas"
+        },
+        {
+          "title": "US$ 49,3 mil",
+          "body": "Δ1h -0,20% · Δ24h -0,17% · vol 24h US$ 17,8bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Leitura no meio do intervalo do dia, sem pressão compradora ou vendedora · Smart Money: funding +0,003% e L/S 1,42, posições em equilíbrio",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Duas portas: 48,5 e 50 mil",
+          "body": "Passar de 50 mil (+1,4%) põe 50,5 como referência · cair de 48,5 mil (-1,6%) leva a leitura a 48",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo ganha nova leitura por volta das 14h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-12h30",
       "date": "2026-12-26",
       "time": "12h30",
