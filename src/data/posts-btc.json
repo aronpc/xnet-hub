@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-01h33",
+      "date": "2026-12-26",
+      "time": "01h33",
+      "hook": "Era o cenário avisado na virada do dia, e se confirmou: a vela da meia-noite fechou embaixo de 49,3 mil, a faixa que segurava o preço desde Natal cedeu e a madrugada faz mínimos novos. BTC em US$ 48.843 na leitura das 01h33.",
+      "caption": "A referência de 49,3 mil não resistiu ao fechamento da 00h · o dinheiro novo da noite apareceu posicionado contra o preço (+2% em contrato aberto)\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-01h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-01h33",
+      "slides": [
+        {
+          "title": "Mínimos novos na madrugada",
+          "body": "A referência de 49,3 mil não resistiu ao fechamento da 00h · o dinheiro novo da noite apareceu posicionado contra o preço (+2% em contrato aberto)"
+        },
+        {
+          "title": "US$ 48.843",
+          "body": "Δ1h -1,13% · Δ24h -0,97% · vol 24h US$ 59,6bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Primeira hora inteira abaixo da faixa de Natal (48,7k a 50,7k), preço colado na mínima de 24h · financiamento +0,0043%/8h e L/S 1,366, com o dinheiro novo entrando contra",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Segurar 48,7 mil ou deixar ir",
+          "body": "Referência de baixo 48,7k (-0,2%) · área devolvida 49,1k a 49,3k (+0,9%) · número redondo 48,5k (-0,7%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 02h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-00h34",
       "date": "2026-12-26",
       "time": "00h34",
