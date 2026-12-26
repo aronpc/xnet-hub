@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-12h30",
+      "date": "2026-12-26",
+      "time": "12h30",
+      "hook": "A leitura das 12h30 volta a marcar alta no Bitcoin, a 49,4 mil dólares. O preço não rompeu nada e segue no meio da faixa do dia. O contraste é o que chama atenção: no mesmo horário, o termômetro de sentimento cravou 15 de 100, medo extremo. A régua técnica subiu, o ânimo do mercado não.",
+      "caption": "Quarta mudança de viés do dia · o preço segue dentro do intervalo de 48,7 a 50,3 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-12h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-12h30",
+      "slides": [
+        {
+          "title": "Leitura em alta, ânimo no fundo do poço",
+          "body": "Quarta mudança de viés do dia · o preço segue dentro do intervalo de 48,7 a 50,3 mil"
+        },
+        {
+          "title": "US$ 49,4 mil",
+          "body": "Δ1h +0,18% · Δ24h -0,24% · vol 24h US$ 18,0bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço na metade do intervalo de 24h e viés registrado em alta · funding +0,002%/8h e L/S 1,43, posicionamento em equilíbrio",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O dia se decide entre 48,5 e 50 mil",
+          "body": "Acima de 50 mil (+1,2%), a referência seguinte é 50,5 · abaixo de 48,5 mil (-1,8%), a leitura aponta 48",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo ganha nova leitura por volta das 13h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-11h31",
       "date": "2026-12-26",
       "time": "11h31",
