@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-26-08h30",
+      "date": "2026-12-26",
+      "time": "08h30",
+      "hook": "O Bitcoin encostou no limite de baixo da região de 24h, entre 48,7 e 50,4 mil dólares, e desta vez segurou: está a 49,2 mil, com alta de 0,67% na última hora. A leitura das 08h30 retira o viés de queda do relatório e volta a ver mercado lateral. O dia ainda acumula queda de 1,95%.",
+      "caption": "Primeira leitura sem viés de baixa do dia · preço subiu da borda inferior e recuperou espaço na região\n\nLeia: https://xbtc.aronpc.dev/#2026-12-26-08h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-26-08h30",
+      "slides": [
+        {
+          "title": "O fundo do dia passou no teste",
+          "body": "Primeira leitura sem viés de baixa do dia · preço subiu da borda inferior e recuperou espaço na região"
+        },
+        {
+          "title": "US$ 49,2 mil",
+          "body": "Δ1h +0,67% · Δ24h -1,95% · volume de 24h: US$ 926 mi na Binance",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Subiu da borda de baixo da região de 24h (48,7 a 50,4 mil) e parou no meio do caminho · funding +0,003%/8h e L/S 1,48, nenhum lado empolgado",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O dia decide entre 48,5 e 49,5 mil",
+          "body": "Acima de 49,5 mil (+0,5%) aparece 50,0 mil · abaixo de 48,5 mil (-1,5%), a leitura aponta 48,0",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de novo por volta das 09h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-06h33",
       "date": "2026-12-26",
       "time": "06h33",
