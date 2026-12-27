@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-04h34",
+      "date": "2026-12-27",
+      "time": "04h34",
+      "hook": "A hora neutra passou. Na leitura das 04h34 o Bitcoin subiu a 49,5 mil dólares e encostou na parte de cima do intervalo de 24h, com viés positivo de novo. O índice de medo segue em 16, ainda na zona de medo extremo, sem acompanhar o preço.",
+      "caption": "Leitura 04h34 em alta, depois da lateral das 03h31 · preço na parte alta do dia · medo extremo segue em 16\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-04h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-04h34",
+      "slides": [
+        {
+          "title": "A alta voltou, agora no topo do dia",
+          "body": "Leitura 04h34 em alta, depois da lateral das 03h31 · preço na parte alta do dia · medo extremo segue em 16"
+        },
+        {
+          "title": "US$ 49,5 mil",
+          "body": "Δ1h +0,51% · Δ24h +0,73% · vol 24h US$ 12,7bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço junto ao limite superior do dia e derivativos sem pressão contrária · Smart Money: funding +0,006% e L/S 1,41",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Próxima parada: 50 mil",
+          "body": "Resistência US$ 50,0 mil (+1,0%) · Suporte US$ 48,5 mil (-2,0%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 05h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-03h31",
       "date": "2026-12-27",
       "time": "03h31",
