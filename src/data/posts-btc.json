@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-11h31",
+      "date": "2026-12-27",
+      "time": "11h31",
+      "hook": "Pela primeira vez no dia, uma hora fechou acima dos 50 mil dólares, às 08h00. Não durou: nas leituras seguintes o preço voltou aos 49,7 mil e parou ali, pela terceira vez seguida no mesmo valor. Depois de duas horas apontando para cima, o relatório das 11h31 volta ao neutro.",
+      "caption": "Leitura 11h31 neutra, depois de ALTA às 09h31 · o fechamento das 08h00 passou dos 50 mil e não ficou · Δ24h segue positivo (+0,86%)\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-11h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-11h31",
+      "slides": [
+        {
+          "title": "50 mil durou uma hora",
+          "body": "Leitura 11h31 neutra, depois de ALTA às 09h31 · o fechamento das 08h00 passou dos 50 mil e não ficou · Δ24h segue positivo (+0,86%)"
+        },
+        {
+          "title": "US$ 49,7 mil",
+          "body": "Δ1h -0,17% · Δ24h +0,86% · vol 24h US$ 14,2bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no meio do intervalo de 24h (49,0 a 50,2 mil) · quem aposta na queda passou a pagar para ficar: funding -0,001%, L/S 1,30, open interest 119,4 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Dois preços importam: 48,5 e 50,5 mil",
+          "body": "Acima de US$ 50,5 mil (+1,5%), o próximo número é 51,0 mil · abaixo de US$ 48,5 mil (-2,5%), 48,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 12h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-09h31",
       "date": "2026-12-27",
       "time": "09h31",
