@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-02h30",
+      "date": "2026-12-27",
+      "time": "02h30",
+      "hook": "Depois de um sábado movimentado, o domingo começou com o Bitcoin a 49,2 mil dólares e viés de alta na leitura das 02h30, com o índice de sentimento em 16, na zona de medo extremo.",
+      "caption": "Leitura 02h30 em alta, depois da lateral de ontem às 20h31 · preço no meio da faixa de 24h, entre 48,7 e 49,7 mil\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-02h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-02h30",
+      "slides": [
+        {
+          "title": "Madrugada de domingo em alta",
+          "body": "Leitura 02h30 em alta, depois da lateral de ontem às 20h31 · preço no meio da faixa de 24h, entre 48,7 e 49,7 mil"
+        },
+        {
+          "title": "US$ 49,2 mil",
+          "body": "Δ1h -0,07% · Δ24h +0,54% · vol 24h US$ 31,5bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço no centro da faixa de 24h e posicionamento alavancado em equilíbrio · Smart Money: funding +0,008% e L/S 1,40, com 117,0 mil BTC em open interest",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "O próximo passo passa pelos 49,5 mil",
+          "body": "Resistência US$ 49,5 mil (+0,6%) · Suporte US$ 48,5 mil (-1,4%) · acima dos 49,5, 50 mil entra no radar; abaixo dos 48,5, 48 mil é o próximo",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo ganha nova leitura por volta das 03h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-20h31",
       "date": "2026-12-26",
       "time": "20h31",
