@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-03h31",
+      "date": "2026-12-27",
+      "time": "03h31",
+      "hook": "O viés positivo das 02h30 durou pouco: na leitura das 03h31 o Bitcoin segue a 49,2 mil dólares, parado no meio do corredor de 48,7 a 49,7 mil, sem convicção para nenhum lado.",
+      "caption": "Leitura 03h31 neutra, depois do viés positivo das 02h30 · preço no miolo do corredor · sentimento segue em medo extremo (16), zona historicamente de acúmulo\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-03h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-03h31",
+      "slides": [
+        {
+          "title": "A alta da madrugada não vingou",
+          "body": "Leitura 03h31 neutra, depois do viés positivo das 02h30 · preço no miolo do corredor · sentimento segue em medo extremo (16), zona historicamente de acúmulo"
+        },
+        {
+          "title": "US$ 49,2 mil",
+          "body": "Δ1h +0,08% · Δ24h +0,11% · vol 24h US$ 12,7bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no miolo do corredor e derivativos sem lado dominante · Smart Money: funding +0,008% e L/S 1,41, com 117,1 mil BTC em open interest",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Definição entre 48,5 e 49,5 mil",
+          "body": "Teto US$ 49,5 mil (+0,6%) · Piso US$ 48,5 mil (-1,5%) · acima do teto, 50 mil entra na conversa; abaixo do piso, 48 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 04h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-02h30",
       "date": "2026-12-27",
       "time": "02h30",
