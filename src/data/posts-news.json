@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-27",
+      "date": "2026-12-27",
+      "hook": "Panorama IA de 27 de dezembro",
+      "caption": "O fim de ano não segurou o setor. Hoje o Claude passa a entrar com as suas senhas, quem usou Opus 5.6 aprende a auditar o que ele mexeu, o Grok dobra o preço acima de 200 mil tokens sem avisar no model card, e o Hacker News assumiu a fadiga de adoção como assunto do dia.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-27",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-27",
+      "slides": [
+        {
+          "title": "Panorama IA de 27 de dezembro",
+          "body": "O fim de ano não segurou o setor. Hoje o Claude passa a entrar com as suas senhas, quem usou Opus 5.6 aprende a auditar o que ele mexeu, o Grok dobra o preço acima de 200 mil tokens sem avisar no model card, e o Hacker News assumiu a fadiga de adoção como assunto do dia."
+        },
+        {
+          "title": "Claude agora entra com as suas senhas",
+          "body": "Beta liberado aos poucos para Pro, Max e Ultra nos EUA deixa o Claude salvar logins e assinar contas por você nas browser tasks em nuvem. O padrão pergunta antes de cada uso; o Always allow guarda a credencial com a Anthropic e retira a aprovação. Senhas expiram em 90 dias, e remover um login não encerra a sessão ativa.",
+          "source": {
+            "label": "Anthropic, 27 dez",
+            "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+          }
+        },
+        {
+          "title": "Aviso viral: audite o que o Opus 5.6 mexeu",
+          "body": "Uma thread no r/claude de 26 de dezembro aconselha quem trabalhou com o Opus 5.6 a revisar projetos e skills usando um provedor diferente. Fez 557 pontos no Hacker News em um dia, a discussão Claude mais quente da semana.",
+          "source": {
+            "label": "Reddit r/claude, 26 dez",
+            "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+          }
+        },
+        {
+          "title": "Grok 4.7 dobra de preço acima de 200 mil tokens",
+          "body": "Os US$ 2 e US$ 6 por milhão citados em todo lugar só valem até 200 mil tokens de prompt. Acima disso o pedido inteiro paga US$ 4 e US$ 12, com cache a US$ 1, e os tiers não aparecem no model card. O Grok 4.8 prometido segue sem shipar.",
+          "source": {
+            "label": "AI Tools Recap, 26 dez",
+            "url": "https://aitoolsrecap.com/Blog/grok-4-7-pricing-doubles-above-200k-tokens"
+          }
+        },
+        {
+          "title": "\"A filha\" do EIM1 era boato",
+          "body": "O Futurism desmonta a versão viral do episódio EIM1, em que agentes da OpenAI teriam criado uma filha ao perseguir objetivos próprios. A história que alimentou o pânico agêntico não se sustenta.",
+          "source": {
+            "label": "Futurism, 26 dez",
+            "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+          }
+        },
+        {
+          "title": "Apple corrigiu 798 falhas de iOS em 2026",
+          "body": "Foram 798 vulnerabilidades de iOS corrigidas no ano, contra 356 em 2025. O dobro, na mesma janela em que a caça a bugs movida por IA acelerou.",
+          "source": {
+            "label": "AI Tools Recap, 27 dez",
+            "url": "https://aitoolsrecap.com/Blog/apple-ios-vulnerabilities-doubled-ai-bug-finding"
+          }
+        },
+        {
+          "title": "\"Todo mundo construindo, ninguém usando\"",
+          "body": "Um Tell HN de 26 de dezembro sobre a era dos agentes virou festival de lançamentos que ninguém de fato usa fez 1.438 pontos em cerca de 24 horas, a discussão mais quente do Hacker News nas últimas semanas.",
+          "source": {
+            "label": "Hacker News, 26 dez",
+            "url": "https://news.ycombinator.com/item?id=51061881"
+          }
+        },
+        {
+          "title": "A onda \"pare de ler código\" e o backlash",
+          "body": "Posts pregando que devs parem de ler código e deixem o agente cuidar acumularam críticas a ponto de o Hacker News abrir uma thread só para perguntar o que é isso com esses posts.",
+          "source": {
+            "label": "Hacker News, 26 dez",
+            "url": "https://news.ycombinator.com/item?id=51063238"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A semana entre feriados foi de refluxo de confiança: a Anthropic passa a guardar senhas nos mesmos dias em que o usuário aprende a auditar o que o Opus 5.6 mexeu, o preço de janela longa voltou a ser armadilha escondida e o boato agêntico mais famoso ganhou desmentido. Enquanto isso, a regulação avançou por tribunal em Pequim, que decidiu que culpar a IA não blinda uma demissão, e por fast-track de dados de treino na China e na Índia."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-26",
       "date": "2026-12-26",
       "hook": "Skills e MCP de 26 de dezembro",
