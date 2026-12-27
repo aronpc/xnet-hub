@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-18h31",
+      "date": "2026-12-27",
+      "time": "18h31",
+      "hook": "O meio-dia rondava os 50 mil. A última hora mudou o clima: recuo de quase 1%, de volta aos 49,7 mil, preço parado no meio da faixa. Depois da leitura positiva das 12h34, a das 18h31 aponta sobe-e-desce sem direção. O dia ainda está positivo em 24h (+0,85%).",
+      "caption": "Leitura 18h31 lateral, depois da alta das 12h34 · recuo de quase 1% na última hora devolve o preço ao meio da faixa · em 24h o saldo segue positivo (+0,85%)\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-18h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-18h31",
+      "slides": [
+        {
+          "title": "A tarde cedeu",
+          "body": "Leitura 18h31 lateral, depois da alta das 12h34 · recuo de quase 1% na última hora devolve o preço ao meio da faixa · em 24h o saldo segue positivo (+0,85%)"
+        },
+        {
+          "title": "US$ 49,7 mil",
+          "body": "Δ1h -0,98% · Δ24h +0,85% · vol 24h US$ 16,1bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no meio da faixa do dia (49,0 a 50,4 mil) · funding +0,005% e L/S 1,27: nada de exagero entre comprados e vendidos · open interest 117,9 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Para sair do vaivém: 50,5 ou 48,5 mil",
+          "body": "Acima de US$ 50,5 mil (+1,6%), a referência passa a ser 51,0 mil · abaixo de US$ 48,5 mil (-2,4%), o caminho aponta 48,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 19h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-12h34",
       "date": "2026-12-27",
       "time": "12h34",
