@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-27",
+      "date": "2026-12-27",
+      "hook": "Projetos IA de 27 de dezembro",
+      "caption": "A pauta de projetos saiu do feriado com tudo: um modelo de 560 bilhões solto em peso aberto sem anúncio nenhum, um editor de vídeo que pilota a assinatura que você já paga, frontier rodando completo em dois Macs, e um agente brasileiro fuçando cartório e igreja pra montar árvore genealógica.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-27",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-27",
+      "slides": [
+        {
+          "title": "Projetos IA de 27 de dezembro",
+          "body": "A pauta de projetos saiu do feriado com tudo: um modelo de 560 bilhões solto em peso aberto sem anúncio nenhum, um editor de vídeo que pilota a assinatura que você já paga, frontier rodando completo em dois Macs, e um agente brasileiro fuçando cartório e igreja pra montar árvore genealógica."
+        },
+        {
+          "title": "Ling-3.3-flash: 560B em MIT, sem festa",
+          "body": "A inclusionAI, lab aberto do Ant Group, colocou na Hugging Face e no ModelScope, em 25 de dezembro e sem announcement, o Ling-3.3-flash: MoE multimodal nativo de 560B com 25B ativos por token, contexto de 1 milhão e pesos FP8 de uns 567 GB, tudo sob MIT.",
+          "source": {
+            "label": "Hugging Face, 25 dez",
+            "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+          }
+        },
+        {
+          "title": "chop: edição de vídeo no CLI que você já paga",
+          "body": "Solte os clipes, diga o que quer, receba um corte ainda editável. O chop pilota o CLI de Claude Code ou Codex que já está na sua máquina, com o plano mensal que você já tem. 111 estrelas em até dois dias.",
+          "source": {
+            "label": "GitHub, 26 dez",
+            "url": "https://github.com/ReedG20/chop"
+          }
+        },
+        {
+          "title": "Rogue edita pesos girando os neurônios que recusam",
+          "body": "Ferramenta open-source para editar modelos de peso aberto sem tocar no refusal vector: em vez de ablar o vetor de recusa, rotaciona os neurônios responsáveis pelas recusas.",
+          "source": {
+            "label": "GitHub, 25 dez",
+            "url": "https://github.com/italianconcerto/roguelm"
+          }
+        },
+        {
+          "title": "genealogia-brasil: o agente monta a sua árvore",
+          "body": "Mande um link e o agente ajuda a montar a árvore genealógica brasileira, buscando em registro de igreja, cartório e inventário. 52 estrelas em até dois dias.",
+          "source": {
+            "label": "GitHub, 26 dez",
+            "url": "https://github.com/jotage0410/genealogia-brasil"
+          }
+        },
+        {
+          "title": "DeepSeek v4.1 Flash completo em 2 Macs M5 Ultra",
+          "body": "Setup open-source documenta como servir os pesos completos do DeepSeek v4.1 Flash com tensor paralelo em dois Macs M5 Ultra de 256 GB.",
+          "source": {
+            "label": "GitHub, 25 dez",
+            "url": "https://github.com/cr0sh/leo-public"
+          }
+        },
+        {
+          "title": "WholeChip: treino FP8 nativo no Apple Silicon",
+          "body": "Stack em Swift e Metal 4.1 para treinar em FP8 direto no Apple Silicon, com benchmarks 2,1 a 2,4 vezes acima do MLX e probes prontos para o M6.",
+          "source": {
+            "label": "GitHub, 26 dez",
+            "url": "https://github.com/RavenscarAI/WholeChip"
+          }
+        },
+        {
+          "title": "tahoeui: componentes React para pessoas e agentes",
+          "body": "26 componentes editáveis construídos com UI SDK e AI SDK que humanos e agentes conseguem operar igualmente. 21 estrelas no primeiro dia.",
+          "source": {
+            "label": "GitHub, 26 dez",
+            "url": "https://github.com/bravohenry/tahoeui"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O frontier aberto chinês saiu sem festa: 560B sob MIT com 1 milhão de contexto. O backend virou a assinatura com o chop pilotando o CLI já pago, e o peso completo de frontier chegou ao hardware de consumo com o DeepSeek em dois M5 Ultra. O compute pessoal deixou de ser só inferência, e o ano deve fechar com mais gente testando coisa grande em casa do que em nuvem."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-27",
       "date": "2026-12-27",
       "hook": "Panorama IA de 27 de dezembro",
