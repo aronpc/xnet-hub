@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-09h31",
+      "date": "2026-12-27",
+      "time": "09h31",
+      "hook": "O Bitcoin passou a madrugada subindo e passou a manhã segurando o ganho: 49,7 mil dólares pela segunda leitura seguida, sem devolver nada do que subiu. Depois do empate das 08h30, o relatório das 09h31 volta a apontar clima positivo, com o preço firme e ninguém empurrando para nenhum lado.",
+      "caption": "Leitura 09h31 positiva, depois do empate das 08h30 · segunda leitura seguida no mesmo preço · nada do que subiu foi devolvido\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-09h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-09h31",
+      "slides": [
+        {
+          "title": "O preço subiu e resolveu ficar",
+          "body": "Leitura 09h31 positiva, depois do empate das 08h30 · segunda leitura seguida no mesmo preço · nada do que subiu foi devolvido"
+        },
+        {
+          "title": "US$ 49,7 mil",
+          "body": "Δ1h -0,00% · Δ24h +0,59% · vol 24h US$ 13,2bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço no meio do intervalo de 24h (49,0 a 50,2 mil) · Smart Money: funding +0,000% e L/S 1,31, com 119,6 mil BTC em open interest",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "O dia decide entre 48,5 e 50,5 mil",
+          "body": "Acima de US$ 50,5 mil (+1,6%), 51,0 mil entra na conversa · Abaixo de US$ 48,5 mil (-2,4%), 48,0 mil vira o assunto",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 10h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-08h30",
       "date": "2026-12-27",
       "time": "08h30",
