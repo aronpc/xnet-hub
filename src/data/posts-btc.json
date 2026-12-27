@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-08h30",
+      "date": "2026-12-27",
+      "time": "08h30",
+      "hook": "O preço do Bitcoin passou a madrugada subindo degraus (48,9, 49,2, 49,5 mil) e chegou aos 49,7 mil, colado no teto das últimas 24 horas. Já são quatro toques no mesmo ponto sem um fechamento acima. A leitura volta ao neutro, com a faixa do dia cada vez mais estreita.",
+      "caption": "Leitura 08h30 neutra, depois da alta das 04h34 · o mínimo de cada hora vem ficando mais alto · clima de cautela segue\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-08h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-08h30",
+      "slides": [
+        {
+          "title": "Quatro toques no teto, o preço não passou",
+          "body": "Leitura 08h30 neutra, depois da alta das 04h34 · o mínimo de cada hora vem ficando mais alto · clima de cautela segue"
+        },
+        {
+          "title": "US$ 49,7 mil",
+          "body": "Δ1h -0,13% · Δ24h +1,0% · vol 24h US$ 12,8bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no terço alto do dia e dinheiro emprestado parado: funding 0,000% e L/S 1,30. Ninguém paga para carregar posição de lado nenhum",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Faixa apertou: de 49,2 a 49,9 mil",
+          "body": "Resistência US$ 49,95 mil (+0,5%) · Suporte US$ 49,2 mil (-1,0%)",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 09h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-04h34",
       "date": "2026-12-27",
       "time": "04h34",
