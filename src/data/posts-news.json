@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-27",
+      "date": "2026-12-27",
+      "hook": "Skills e MCP de 27 de dezembro",
+      "caption": "A última sexta do ano veio carregada: o Claude Code vira default no 5.6 com prazo marcado, MCP sem autenticação virou CVE de verdade, um editor de pixel art abriu o arquivo pro agente desenhar junto, e o ensaio bash-only atacou o harness em camadas que muita gente mantém.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-27",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-27",
+      "slides": [
+        {
+          "title": "Skills e MCP de 27 de dezembro",
+          "body": "A última sexta do ano veio carregada: o Claude Code vira default no 5.6 com prazo marcado, MCP sem autenticação virou CVE de verdade, um editor de pixel art abriu o arquivo pro agente desenhar junto, e o ensaio bash-only atacou o harness em camadas que muita gente mantém."
+        },
+        {
+          "title": "Opus e Sonnet 5.6 viram default, e o auto mode tem prazo",
+          "body": "A série de releases de 24 e 25 de dezembro promove Opus 5.6 e Sonnet 5.6 a modelos default do Claude Code. O /advisor é desligado em 5 de janeiro, e o auto mode exige atualização até 16 de janeiro.",
+          "source": {
+            "label": "vandeblaak, 25 dez",
+            "url": "https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-25/?lang=en"
+          }
+        },
+        {
+          "title": "CVE-2026-81735: MCP da ByteDance executa comando sem auth",
+          "body": "Advisory de 26 de dezembro detalha que os servidores MCP do UI-TARS-desktop da ByteDance expõem execução de comando não autenticada. Os pacotes npm corrigidos já estão como versão latest, mas o fix é manual.",
+          "source": {
+            "label": "RESCANA, 26 dez",
+            "url": "https://www.rescana.com/post/bytedance-ui-tars-desktop-cve-2026-81735-mcp-servers-unauthenticated-command-execution-restrict-access-now"
+          }
+        },
+        {
+          "title": "Microsprite: pixel art com o agente no mesmo arquivo",
+          "body": "Editor online gratuito de sprites com animação frame a frame, onion skin e export em GIF, vídeo e spritesheet, com MCP para o agente desenhar junto e export direto para Godot e Phaser.",
+          "source": {
+            "label": "Microsprite, 25 dez",
+            "url": "https://microsprite.com/"
+          }
+        },
+        {
+          "title": "\"Bash é a única ferramenta que um coding agent precisa\"",
+          "body": "Ensaio defendendo minimalismo radical de tooling para agentes, com tudo via shell e sem harness inchado, virou discussão quente no Hacker News.",
+          "source": {
+            "label": "ytimesy, 26 dez",
+            "url": "https://ytimesy.com/blog/bash-only"
+          }
+        },
+        {
+          "title": "metric-guard-agent: estatística fora do modelo",
+          "body": "Guarda-corpos determinísticos, com checagem 2 sigma por Robust MAD, LMDI-I e SQL Period Audit, entregues como Agent Skill e servidor MCP.",
+          "source": {
+            "label": "GitHub, 26 dez",
+            "url": "https://github.com/burgermato/metric-guard-agent"
+          }
+        },
+        {
+          "title": "/visualize: troca paredes de texto por visualizações",
+          "body": "Skill open-source para visualizar qualquer coisa transforma respostas e conteúdo em visualizações, com o lema lessons, not walls of text.",
+          "source": {
+            "label": "Visualize, 25 dez",
+            "url": "https://aaryan1524.github.io/Visualize/"
+          }
+        },
+        {
+          "title": "Pydantic: primitivos à prova de Bitter Lesson",
+          "body": "Artigo da Pydantic de 25 de dezembro propõe agentes montados com primitivos pequenos e verificáveis, em vez de monolitos que o próximo modelo torna obsoletos.",
+          "source": {
+            "label": "Pydantic, 25 dez",
+            "url": "https://pydantic.dev/articles/trustworthy-agent-primitives"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O destravador ganhou data de validade: /advisor some em 5 de janeiro e o auto mode exige update até 16 de janeiro. MCP sem autenticação virou CVE real, o campo passou a discutir se cada skill paga a camada que adiciona, e a Pydantic formalizou primitivos pequenos como arquitetura confiável. Quem mantém servidor MCP exposto tem um advisory pra ler hoje."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-27",
       "date": "2026-12-27",
       "hook": "Projetos IA de 27 de dezembro",
