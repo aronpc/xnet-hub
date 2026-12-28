@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-28",
+      "date": "2026-12-28",
+      "hook": "Skills e MCP de 28 de dezembro",
+      "caption": "A semana traz higiene de contexto como pauta: screen de tool output pra sessão longa, linter de config de agente contra supply-chain, e as skills que empacotam o que o mercado já tinha institucionalizado, de humanização de texto a filme com look de marca. O avatar fotogramétrico caiu pro preço de uns vídeos de celular.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-28",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-28",
+      "slides": [
+        {
+          "title": "Skills e MCP de 28 de dezembro",
+          "body": "A semana traz higiene de contexto como pauta: screen de tool output pra sessão longa, linter de config de agente contra supply-chain, e as skills que empacotam o que o mercado já tinha institucionalizado, de humanização de texto a filme com look de marca. O avatar fotogramétrico caiu pro preço de uns vídeos de celular."
+        },
+        {
+          "title": "context-shield: filtra o que tools escrevem na sua janela",
+          "body": "Screen do tool output e das respostas de subagentes no Codex CLI e no Claude Code, evitando que lixo de tool consuma a janela de contexto. 31 estrelas no primeiro dia.",
+          "source": "github.com/bojieli/context-shield"
+        },
+        {
+          "title": "and-then-but: enredo de verdade pro que a IA escreve",
+          "body": "Força histórias, vídeos e campanhas escritas por IA a terem plot, conectando beats com 'mas' e 'então' em vez de 'e aí'. 25 estrelas no primeiro dia.",
+          "source": "github.com/noahmorriz/and-then-but"
+        },
+        {
+          "title": "humanizer-all: a skill de tirar o cheiro de IA do texto",
+          "body": "Edita texto com cheiro de IA pra soar natural, empacotada pro Claude Code e Agent Skills. 24 estrelas no primeiro dia.",
+          "source": "github.com/index-pages/humanizer-all"
+        },
+        {
+          "title": "face-3d-skill: vídeos do celular viram cabeça 3D animável",
+          "body": "Pega alguns vídeos de celular do rosto do usuário e produz uma cabeça 3D realista e animável. 19 estrelas no primeiro dia.",
+          "source": "github.com/f/face-3d-skill"
+        },
+        {
+          "title": "cinematic-film: prompt entra, filme com look de marca sai",
+          "body": "Recebe um prompt e devolve um filme cinematográfico finalizado, com o visual desenhado pra marca em questão. 15 estrelas no primeiro dia.",
+          "source": "github.com/Fardeen26/cinematic-film"
+        },
+        {
+          "title": "game-agent-skills: 24 skills MIT e 46 ferramentas curadas",
+          "body": "Pacote com 24 agent skills MIT embutidas e 46 ferramentas open-source curadas pro desenvolvimento de jogos, em inglês e coreano. 8 estrelas no primeiro dia.",
+          "source": "github.com/johunsang/game-agent-skills"
+        },
+        {
+          "title": "AgentRules + MCP Guard: linter de config de agente",
+          "body": "Linter local-only que audita mcp.json, AGENTS.md, CLAUDE.md e .cursorrules, pegando caracteres unicode invisíveis e pacotes npx sem pin, com quick-fix. Lançado em Show HN no dia 27.",
+          "source": "github.com/yannabadie/agentrules-mcp-guard"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skills viraram supply-chain: depois das ondas de skills maliciosas, o empurrão é filtro e linter, do context-shield na janela ao MCP Guard nas configs. No conteúdo, o que era prompt caseiro virou skill instalável, de humanização a roteiro com causalidade, e o avatar de estúdio caiu pro preço de uns vídeos de celular."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-28",
       "date": "2026-12-28",
       "hook": "Projetos de 28 de dezembro",
