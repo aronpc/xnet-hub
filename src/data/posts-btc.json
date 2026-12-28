@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-08h32",
+      "date": "2026-12-28",
+      "time": "08h32",
+      "hook": "Depois de tocar o ponto mais baixo do dia, em 47,7 mil dólares, o preço subiu e às 08h32 está em 48,4 mil, colado na barreira de 48,5 mil. A queda de 24 horas encolheu de 3,5% para 2,8%, e a leitura do relatório, que ainda era de queda, passou a lateral. Falta saber se a barreira cede.",
+      "caption": "Leitura 08h32 · US$ 48,4 mil · queda de 24h em 2,8%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-08h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-08h32",
+      "slides": [
+        {
+          "title": "A manhã devolveu parte da queda",
+          "body": "Leitura 08h32 · US$ 48,4 mil · queda de 24h em 2,8%"
+        },
+        {
+          "title": "US$ 48,4 mil",
+          "body": "Δ1h +0,14% · Δ24h -2,80% · volume global 24h em US$ 22,2 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Queda do dia estancou e o preço subiu até a barreira; reversão sem confirmação · Smart money: funding 8h em -0,004%, quem vende paga para manter a posição, com L/S 1,65 e open interest de 118,7 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "A primeira marca é a de cima",
+          "body": "Acima de 48,5 mil (+0,4%), a referência passa a 49,0 mil · abaixo de 47,5 mil (-1,7%), a marca seguinte é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 09h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-07h32",
       "date": "2026-12-28",
       "time": "07h32",
