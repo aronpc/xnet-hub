@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-16h31",
+      "date": "2026-12-28",
+      "time": "16h31",
+      "hook": "O termômetro de medo e ganância segue cravado em 13, e o preço quase não se mexe: 48,5 mil na leitura das 16h31, na banda de baixo do dia, com o prejuízo de 24h aliviado para -2,47%. O relatório voltou à leitura de baixa e anota que, no histórico, medo extremo com preço nesse piso formou zona de acumulação.",
+      "caption": "Leitura 16h31 · US$ 48,5 mil · variação de 1h em -0,15%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-16h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-16h31",
+      "slides": [
+        {
+          "title": "48,5 mil: pânico no índice, calma no preço",
+          "body": "Leitura 16h31 · US$ 48,5 mil · variação de 1h em -0,15%"
+        },
+        {
+          "title": "US$ 48,5 mil",
+          "body": "Δ1h -0,15% · Δ24h -2,47% · volume global de 24h: US$ 54,7 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Rente ao limite inferior da faixa de 24h (47,7 a 50,3 mil) · funding 8h em +0,004% e L/S de 1,73, com open interest de 117,7 mil BTC: o posicionamento alavancado segue sem extremos",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Dois números seguram o dia: 47,5 e 49,0 mil",
+          "body": "Acima de 49,0 mil (+1,1%), a referência seguinte é 49,5 mil · abaixo de 47,5 mil (-2,0%), o olho vai a 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 17h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-14h30",
       "date": "2026-12-28",
       "time": "14h30",
