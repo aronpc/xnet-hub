@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-23h30",
+      "date": "2026-12-27",
+      "time": "23h30",
+      "hook": "Resolveu o que a leitura das 20h30 tinha deixado em aberto: o preço atravessou os 49,0 mil e foi parar nos 48,7 mil. O dia termina em -1,17%, e não sobra quase nada da faixa de 24h abaixo do preço.",
+      "caption": "Leitura 23h30 em baixa · US$ 48,7 mil, a 0,4% do 48,5 mil · dia de 27/12 fecha com queda de 1,17%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-23h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-23h30",
+      "slides": [
+        {
+          "title": "A noite definiu pra baixo",
+          "body": "Leitura 23h30 em baixa · US$ 48,7 mil, a 0,4% do 48,5 mil · dia de 27/12 fecha com queda de 1,17%"
+        },
+        {
+          "title": "US$ 48,7 mil",
+          "body": "Δ1h -0,60% · Δ24h -1,17% · vol 24h global US$ 42,5bi (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Queda nas três últimas leituras da hora deixou o preço no andar de baixo do intervalo de 24h · Smart money: funding 8h +0,000% e L/S 1,44, sem aposta concentrada de lado nenhum · open interest 117,1 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Colado nos 48,5 mil",
+          "body": "O 48,5 mil está a 0,4%; abaixo dele, a próxima marca é 48,0 mil · pra cima, retomar 50,0 mil (+2,7%) muda a leitura",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 00h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-20h30",
       "date": "2026-12-27",
       "time": "20h30",
