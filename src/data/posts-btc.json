@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-14h30",
+      "date": "2026-12-28",
+      "time": "14h30",
+      "hook": "A hora virou, o dia não: às 14h30 o Bitcoin opera a 48,6 mil, de volta ao meio do corredor de 24h, e o viés volta ao neutro. No acumulado de 24 horas, o recuo segue perto de -3%.",
+      "caption": "Leitura 14h30 · US$ 48,6 mil · variação de 1h em +0,68%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-14h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-14h30",
+      "slides": [
+        {
+          "title": "48,6 mil e o viés de volta ao neutro",
+          "body": "Leitura 14h30 · US$ 48,6 mil · variação de 1h em +0,68%"
+        },
+        {
+          "title": "US$ 48,6 mil",
+          "body": "Δ1h +0,68% · Δ24h -3,07% · volume global de 24h: US$ 54,5 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Operando no centro da faixa de 24h (47,7 a 50,3 mil) · funding 8h em +0,005% e L/S 1,76",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "As pontas do corredor: 47,5 e 49,0 mil",
+          "body": "Acima de 49,0 mil (+0,8%), a referência seguinte é 49,5 mil · abaixo de 47,5 mil (-2,2%), o foco volta aos 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 15h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-13h32",
       "date": "2026-12-28",
       "time": "13h32",
