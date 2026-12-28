@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-06h32",
+      "date": "2026-12-28",
+      "time": "06h32",
+      "hook": "A madrugada de venda levou o preço ao fundo da faixa do dia, nos 47,7 mil dólares. Ali a pressão perdeu força: a última hora rendeu +0,85%, e o BTC voltou aos 48,3 mil. Quem apostou na queda agora paga para mantê-la.",
+      "caption": "Leitura 06h32 · US$ 48,3 mil · +0,85% na última hora\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-06h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-06h32",
+      "slides": [
+        {
+          "title": "A queda do dia freou",
+          "body": "Leitura 06h32 · US$ 48,3 mil · +0,85% na última hora"
+        },
+        {
+          "title": "US$ 48,3 mil",
+          "body": "Δ1h +0,85% · Δ24h -2,82% · volume global 24h em US$ 22,3 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço na parte baixa da faixa de 24h, entre 47,7 e 50,4 mil · vendedores pagando juros: funding 8h em -0,001% e L/S 1,68 · open interest de 118,5 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "48,3 mil no meio do corredor",
+          "body": "Acima de 49,0 mil (+1,4%), a referência seguinte é 49,5 mil · abaixo de 47,5 mil (-1,7%), 47,0 mil é a próxima parada",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 07h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-04h31",
       "date": "2026-12-28",
       "time": "04h31",
