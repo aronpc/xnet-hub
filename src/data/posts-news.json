@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-28",
+      "date": "2026-12-28",
+      "hook": "Projetos de 28 de dezembro",
+      "caption": "A borda barata ganhou voz num Arduino com mais de 100 modelos, o LLM local ganhou telemetria de custo sem dependência nenhuma, e a linguagem Blood já mostra gateway, sandbox e 3D verificados por manifest. A semana ainda traz memória de documentos no SSD escrita em C e metasearch em Zig com ranking fundido pra humano e agente.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-28",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-28",
+      "slides": [
+        {
+          "title": "Projetos de 28 de dezembro",
+          "body": "A borda barata ganhou voz num Arduino com mais de 100 modelos, o LLM local ganhou telemetria de custo sem dependência nenhuma, e a linguagem Blood já mostra gateway, sandbox e 3D verificados por manifest. A semana ainda traz memória de documentos no SSD escrita em C e metasearch em Zig com ranking fundido pra humano e agente."
+        },
+        {
+          "title": "daacoo: voz IA em tempo real num Arduino ESP32",
+          "body": "Voz IA em tempo real no ESP32 com websockets seguros e edge functions, voltada a AI toys, companions e devices. O repo faturou 207 estrelas em cerca de um dia.",
+          "source": "github.com/deepopen-com/daacoo"
+        },
+        {
+          "title": "zLLM: memória de documentos no SSD, em C",
+          "body": "Primitivas de aceleração CPU, GPU e NVMe para LLMs locais em C, com document memory que usa o SSD como extensão da janela de contexto. O repo tem 40 estrelas e 30 pontos no Hacker News.",
+          "source": "github.com/MuhammadSadiyev/zllm"
+        },
+        {
+          "title": "Blood já tem stack: 34 projetos verificados",
+          "body": "A lista awesome-blood-agents passou a verificar por manifest, package.blood e workspace.blood, 31 dos 34 projetos de infra de agentes escritos em Blood, a linguagem da Anomaly que está em pre-alpha: gateway OpenAI-compat em binário único, sandbox que dá um computador ao agente e workshop 3D.",
+          "source": "github.com/yanstd888/awesome-blood-agents"
+        },
+        {
+          "title": "TokenView: telemetria local de tokens, cache e tok/s",
+          "body": "Mede uso de tokens, eficiência do prompt-cache, tok/s e fingerprint do modelo, tudo local e sem dependência nenhuma. 21 estrelas no primeiro dia.",
+          "source": "github.com/Fei2411/TokenView"
+        },
+        {
+          "title": "zigxng: metasearch em Zig com ranking único",
+          "body": "Comando de metasearch que funde vários buscadores num ranking único deduplicado, escrito em Zig e desenhado pra pessoas e agentes. 21 estrelas no primeiro dia.",
+          "source": "github.com/iiinno/zigxng"
+        },
+        {
+          "title": "Tammi3D: ilustração vira personagem 3D rigged",
+          "body": "Transforma uma ilustração em personagem 3D rigged e animável, com o coding agent do usuário dirigindo o pipeline inteiro. 14 estrelas no primeiro dia.",
+          "source": "github.com/tkdguscjsgk-alt/Tammi3D"
+        },
+        {
+          "title": "pitch-a-project: repo vira filme, slides e roteiro",
+          "body": "Transforma um repo git, produto ou ideia em filme explicativo, slides, script e material de pitch. 9 estrelas no primeiro dia.",
+          "source": "github.com/jeevapravin/pitch-a-project"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A memória de agente desceu pro storage: o zLLM trata NVMe como extensão da janela de contexto, em C puro. O custo de agente ganhou telemetria local com o TokenView, e o ecossistema Blood se organiza verificando manifest antes de instalar, a lição que o MCP não aprendeu a tempo."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-28",
       "date": "2026-12-28",
       "hook": "Panorama IA de 28 de dezembro",
