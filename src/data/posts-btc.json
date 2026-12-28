@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-07h32",
+      "date": "2026-12-28",
+      "time": "07h32",
+      "hook": "A calmaria das 06h32 durou uma hora. Às 07h32, o Bitcoin opera em US$ 48,2 mil, encostado no limite inferior da faixa de 24h, e a queda que começou ontem à tarde segue inteira. Nenhum nível cedeu, mas o alívio do começo da manhã já foi embora.",
+      "caption": "Leitura 07h32 · US$ 48,2 mil · queda de 3,48% nas últimas 24h\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-07h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-07h32",
+      "slides": [
+        {
+          "title": "De volta ao pé da faixa",
+          "body": "Leitura 07h32 · US$ 48,2 mil · queda de 3,48% nas últimas 24h"
+        },
+        {
+          "title": "US$ 48,2 mil",
+          "body": "Δ1h -0,19% · Δ24h -3,48% · volume global 24h em US$ 22,1 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço sem força para subir na faixa de 24h (47,7 a 50,4 mil) · Smart money: funding 8h em -0,004%, contra -0,001% na leitura anterior, e L/S 1,69 · open interest 118,7 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "1,5% para baixo, 1,6% para cima",
+          "body": "Acima de 49,0 mil (+1,6%), o caminho aponta 49,5 mil · abaixo de 47,5 mil (-1,5%), a próxima marca é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 08h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-06h32",
       "date": "2026-12-28",
       "time": "06h32",
