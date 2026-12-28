@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-04h31",
+      "date": "2026-12-28",
+      "time": "04h31",
+      "hook": "Às 01h30, a queda do dia estava em 1,8%. Passadas três horas, chegou a 3,5%, e o preço atravessou os 48,0 mil dólares, agora nos 47,9 mil. A pressão vendedora seguiu a madrugada inteira.",
+      "caption": "Leitura 04h31 · US$ 47,9 mil · queda de 3,46% nas últimas 24h\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-04h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-04h31",
+      "slides": [
+        {
+          "title": "A queda do dia dobrou de tamanho",
+          "body": "Leitura 04h31 · US$ 47,9 mil · queda de 3,46% nas últimas 24h"
+        },
+        {
+          "title": "US$ 47,9 mil",
+          "body": "Δ1h -1,04% · Δ24h -3,46% · vol 24h global US$ 21,7bi (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Queda que se arrasta desde o fim da tarde de ontem · Smart money: funding 8h +0,003% e L/S 1,64, posições equilibradas · open interest 118,3 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "A 0,8% dos 47,5 mil",
+          "body": "49,0 mil (+2,3%) é a primeira referência de recuperação, com 49,5 mil na sequência · 47,5 mil (-0,8%) é a última marca antes de 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 05h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-01h30",
       "date": "2026-12-28",
       "time": "01h30",
