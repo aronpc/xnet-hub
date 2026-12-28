@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-27-20h30",
+      "date": "2026-12-27",
+      "time": "20h30",
+      "hook": "A noite seguiu o roteiro que a tarde começou: o preço deixou os 49,7 mil, escorreu até os 49,1 mil e parou encostado na parte de baixo do intervalo de 24h (49,0 a 50,4 mil). O saldo do dia, que ainda era positivo às 18h31, virou levemente negativo (-0,28%).",
+      "caption": "Leitura 20h30 em baixa · US$ 49,1 mil, rente ao limite de baixo · o saldo em 24h passou de +0,85% para -0,28%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-27-20h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-27-20h30",
+      "slides": [
+        {
+          "title": "Encostou embaixo",
+          "body": "Leitura 20h30 em baixa · US$ 49,1 mil, rente ao limite de baixo · o saldo em 24h passou de +0,85% para -0,28%"
+        },
+        {
+          "title": "US$ 49,1 mil",
+          "body": "Δ1h -0,99% · Δ24h -0,28% · vol 24h US$ 16,9bi (global, CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Queda de quase 1% na última hora deixou o preço no canto de baixo das 24h · Smart money: funding 8h +0,002% e L/S 1,32, sem exagero de lado nenhum · open interest 118,2 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Decisão nos 49,0 mil",
+          "body": "A 0,3% está a linha de 49,0 mil: abaixo dela, o caminho citado é 48,5 mil · pra cima, cruzar 50,5 mil (+2,8%) troca a referência para 51,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 21h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-18h31",
       "date": "2026-12-27",
       "time": "18h31",
