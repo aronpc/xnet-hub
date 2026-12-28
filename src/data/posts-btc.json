@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-17h31",
+      "date": "2026-12-28",
+      "time": "17h31",
+      "hook": "O preço respondeu: +0,48% na última hora, de 48,5 para 48,7 mil, de volta ao meio da faixa de 24h (47,7 a 49,9 mil). Depois de um dia inteiro pendendo pra baixo, a leitura das 17h31 volta ao equilíbrio; 49,0 mil segue como referência por cima.",
+      "caption": "Leitura 17h31 · US$ 48,7 mil · variação de 1h em +0,48%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-17h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-17h31",
+      "slides": [
+        {
+          "title": "48,7 mil: saiu da parte de baixo",
+          "body": "Leitura 17h31 · US$ 48,7 mil · variação de 1h em +0,48%"
+        },
+        {
+          "title": "US$ 48,7 mil",
+          "body": "Δ1h +0,48% · Δ24h -2,03% · volume global de 24h: US$ 23,5 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no meio da faixa de 24h (47,7 a 49,9 mil) · funding 8h em +0,004% e L/S 1,73, com open interest de 117,6 mil BTC: posicionamento alavancado sem extremos",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "49,0 e 47,5 mil no radar",
+          "body": "Acima de 49,0 mil (+0,6%), a referência seguinte é 49,5 mil · abaixo de 47,5 mil (-2,5%), o próximo patamar é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 18h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-16h31",
       "date": "2026-12-28",
       "time": "16h31",
