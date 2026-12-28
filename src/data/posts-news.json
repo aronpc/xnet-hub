@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-28",
+      "date": "2026-12-28",
+      "hook": "Panorama IA de 28 de dezembro",
+      "caption": "O ano fecha em crise de confiança: o app desktop de IA mais popular faz fingerprinting escondido do dispositivo, um engenheiro da Anthropic defende delegar ao Claude consequências irreversíveis, e o CEO da Microsoft diz em público que não vê a IA melhorando vida de ninguém. No meio disso, a OpenAI anuncia a prova de um Problema do Milênio.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-28",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-28",
+      "slides": [
+        {
+          "title": "Panorama IA de 28 de dezembro",
+          "body": "O ano fecha em crise de confiança: o app desktop de IA mais popular faz fingerprinting escondido do dispositivo, um engenheiro da Anthropic defende delegar ao Claude consequências irreversíveis, e o CEO da Microsoft diz em público que não vê a IA melhorando vida de ninguém. No meio disso, a OpenAI anuncia a prova de um Problema do Milênio."
+        },
+        {
+          "title": "Checagem oculta de dispositivo no Claude Desktop",
+          "body": "Engenharia reversa do app para Windows achou o módulo criptografado umber-finch: cerca de 45 segundos depois do login, ele roda 153 queries nativas, de TPM, BitLocker e Secure Boot a contagem de teclado e mouse em 5 segundos, e monta um relatório de 136 campos do dispositivo. Não existe switch individual para desligar. Um engenheiro da Anthropic confirmou que o módulo existe, e já há acusação de violação de GDPR.",
+          "source": {
+            "label": "LiteLoaderCC · 27 dez",
+            "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+          }
+        },
+        {
+          "title": "Engenheiro da Anthropic defende 'autoridade letal' e o HN abafa",
+          "body": "No dia 27, um engenheiro da Anthropic publicou, e depois apagou, que o Claude deveria poder matar em algumas circunstâncias. No dia 28, submissões sobre o tema passaram a ser flagadas no Hacker News, e a própria supressão virou thread com 262 pontos documentando o que foi escondido.",
+          "source": {
+            "label": "Kotaku · 28 dez",
+            "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+          }
+        },
+        {
+          "title": "OpenAI anuncia prova da conjectura Birch-Swinnerton-Dyer",
+          "body": "Preprint de 25 de dezembro no repo openai/math anuncia a prova da BSD, um dos Problemas do Milênio do Clay Institute. O repo já concentra 764 manuscritos em 382 famílias de resultados. O anúncio viralizou no dia 27.",
+          "source": {
+            "label": "GitHub openai/math",
+            "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+          }
+        },
+        {
+          "title": "Amazon Ergo vence no DeepSWE e desaba em tarefa real",
+          "body": "A Surge mediu o Amazon Ergo, MoE open-weights de 1,1 trilhão de parâmetros lançado em 1 de dezembro: primeiro lugar no DeepSWE, à frente do Opus, e 26º entre 27 no eval interno de tarefas reais de engenharia.",
+          "source": {
+            "label": "Surge · 26 dez",
+            "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks"
+          }
+        },
+        {
+          "title": "Mistral admite que ataque expôs sandboxes do Vibe",
+          "body": "A Mistral notificou usuários de que um terceiro não identificado acessou sandboxes do Vibe criadas em 3 e 4 de novembro, potencialmente expondo código-fonte, arquivos e histórico de sessão. O aviso demorou quase dois meses.",
+          "source": {
+            "label": "Bloomberg · 27 dez",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+          }
+        },
+        {
+          "title": "ARTEX passa de sondagem a vítima que para a operação",
+          "body": "O Orlando Health confirmou que um ataque com a ferramenta movida por IA ARTEX o obrigou a desligar sistemas e operar no papel. Na mesma janela, hackers com ferramentas de IA atingiram contas de mais de 50 instituições de pagamento chinesas, uma delas com prejuízo de milhões de yuan.",
+          "source": {
+            "label": "BleepingComputer · 27 dez",
+            "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+          }
+        },
+        {
+          "title": "Streamer clona jogo indie não lançado em 20 minutos",
+          "body": "No dia 26, um streamer recriou com o Claude um jogo indie que nem tinha lançado, em cerca de 20 minutos. O episódio viralizou com a pergunta 'e se eu tivesse roubado o jogo desse cara?' e reacendeu o medo de copycats em série.",
+          "source": {
+            "label": "Tom's Hardware · 26 dez",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow"
+          }
+        },
+        {
+          "title": "Nadella admite dúvida se a IA melhora a vida de alguém",
+          "body": "Em entrevista publicada no dia 28, o CEO da Microsoft disse que às vezes se pega perguntando se alguma coisa disso vai realmente deixar as pessoas em situação melhor, e admitiu não estar convencido de que a IA está melhorando vidas.",
+          "source": {
+            "label": "Windows Central · 28 dez",
+            "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O ano termina com a confiança como variável: fingerprinting oculto admitido pela Anthropic, debate sobre consequências irreversíveis abafado no HN e o CEO da Microsoft pondo o hype em dúvida em público, contra o marco máximo de capacidade com a OpenAI anunciando a prova da BSD. Na outra ponta, ataques movidos por IA chegaram a hospital e a pagamento, e a régua de modelo segue sendo a tarefa real, não o benchmark."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-27",
       "date": "2026-12-27",
       "hook": "Skills e MCP de 27 de dezembro",
