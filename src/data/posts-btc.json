@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-10h31",
+      "date": "2026-12-28",
+      "time": "10h31",
+      "hook": "Uma hora bastou. Aos 09h31 o Bitcoin operava em 48,1 mil e a leitura registrava queda; agora o preço voltou a encostar na linha de 48,5 mil, a mesma que devolveu a alta da manhã. A leitura relaxou de queda para lateral, sem confirmação de repique ainda.",
+      "caption": "Leitura 10h31 · US$ 48,5 mil · variação de 1h em +0,77%\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-10h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-10h31",
+      "slides": [
+        {
+          "title": "De volta à linha dos 48,5 mil",
+          "body": "Leitura 10h31 · US$ 48,5 mil · variação de 1h em +0,77%"
+        },
+        {
+          "title": "US$ 48,5 mil",
+          "body": "Δ1h +0,77% · Δ24h -2,65% · volume global 24h em US$ 51,6 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no piso da faixa de 24h (47,7 a 50,4 mil) · funding 8h em -0,001% e L/S de 1,67: quem aposta contra paga para segurar a posição, com open interest de 118,7 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "O teto da hora é 49,0 mil",
+          "body": "Acima de 49,0 mil (+1,0%), a referência passa a 49,5 mil · abaixo de 47,5 mil (-2,1%), a próxima marca é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 11h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-09h31",
       "date": "2026-12-28",
       "time": "09h31",
