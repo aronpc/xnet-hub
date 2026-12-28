@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-01h30",
+      "date": "2026-12-28",
+      "time": "01h30",
+      "hook": "A linha de 48,5 mil, que ontem à noite estava a 0,4% do preço, ficou para trás na madrugada: o preço desceu aos 48,3 mil e agora está a 0,5% dos 48,0 mil. As últimas 24h acumulam queda de 1,83%.",
+      "caption": "Leitura 01h30 · US$ 48,3 mil · queda de 1,83% nas últimas 24h\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-01h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-01h30",
+      "slides": [
+        {
+          "title": "Uma linha antes dos 48,0 mil",
+          "body": "Leitura 01h30 · US$ 48,3 mil · queda de 1,83% nas últimas 24h"
+        },
+        {
+          "title": "US$ 48,3 mil",
+          "body": "Δ1h -0,52% · Δ24h -1,83% · vol 24h global US$ 20,0bi (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço na borda inferior da faixa de 24h (48,2 a 50,4 mil) · Smart money: funding 8h +0,003% e L/S 1,56, posicionamento equilibrado, sem pressão de lado nenhum · open interest 117,3 mil BTC · F&G em 13, medo extremo: clima de cautela",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "A 0,5% dos 48,0 mil",
+          "body": "Acima dos 49,5 mil (+2,6%), a referência volta a ser 50,0 mil · abaixo dos 48,0 mil (-0,5%), a leitura aponta 47,5 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · próxima leitura por volta das 02h35"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-23h30",
       "date": "2026-12-27",
       "time": "23h30",
