@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-28-20h31",
+      "date": "2026-12-28",
+      "time": "20h31",
+      "hook": "De tarde o preço caiu a 48,5 mil; à noite a queda foi absorvida e ele voltou a 48,8 mil na leitura das 20h31, com +0,56% na última hora. O viés retorna à alta dentro da faixa das últimas 24h, de 47,7 a 49,4 mil. Terceira virada de humor em quatro leituras, e nenhuma delas entregou direção firme.",
+      "caption": "Leitura 20h31 · US$ 48,8 mil · Δ1h +0,56% · viés de alta\n\nLeia: https://xbtc.aronpc.dev/#2026-12-28-20h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-28-20h31",
+      "slides": [
+        {
+          "title": "48,8 mil: a queda da noite não durou",
+          "body": "Leitura 20h31 · US$ 48,8 mil · Δ1h +0,56% · viés de alta"
+        },
+        {
+          "title": "US$ 48,8 mil",
+          "body": "Δ1h +0,56% · Δ24h -0,26% · volume global de 24h: US$ 23,0 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço entre o meio e o topo da faixa de 24h (47,7 a 49,4 mil) · funding 8h em +0,006%, L/S de 1,73 e open interest de 117,8 mil BTC: o dinheiro alavancado segue repartido, sem peso de um lado só",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "49,5 e 47,5 mil dividem os caminhos",
+          "body": "Acima de 49,5 mil (+1,4%), o próximo número redondo é 50,0 mil · abaixo de 47,5 mil (-2,7%), o seguinte é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 21h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-19h32",
       "date": "2026-12-28",
       "time": "19h32",
