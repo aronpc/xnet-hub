@@ -2,6 +2,37 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-29-12h31",
+      "date": "2026-12-29",
+      "time": "12h31",
+      "hook": "O dia inteiro foi de descida em degraus: 48,8 mil na madrugada, 48,3 mil de manhã, 48,1 mil agora, o ponto mais baixo da faixa de 24 horas. A leitura neutra das 11h31 não sobreviveu à hora do almoço e o viés voltou a apontar queda.",
+      "caption": "Leitura 12h31 · US$ 48,1 mil · Δ1h -0,49% · viés baixa\n\nLeia: https://xbtc.aronpc.dev/#2026-12-29-12h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-29-12h31",
+      "slides": [
+        {
+          "title": "48,1 mil: o dia desceu degrau por degrau",
+          "body": "Leitura 12h31 · US$ 48,1 mil · Δ1h -0,49% · viés baixa"
+        },
+        {
+          "title": "US$ 48,1 mil",
+          "body": "Δ1h -0,49% · Δ24h -0,87% · volume global de 24h: US$ 51 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço colado no limite inferior da faixa de 24h (48,1 a 49,3 mil) · funding 8h +0,006% · L/S de contas 1,80 · open interest 119,5 mil BTC · alavancagem equilibrada, sem extremos"
+        },
+        {
+          "title": "As referências da hora: 47,5 e 49,0 mil",
+          "body": "Abaixo de 47,5 mil (-1,2%) a próxima marca é 47,0 · acima de 49,0 mil (+1,9%) vem 49,5"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 13h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-11h31",
       "date": "2026-12-29",
       "time": "11h31",
