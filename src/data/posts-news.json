@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-29",
+      "date": "2026-12-29",
+      "hook": "Panorama IA de 29 de dezembro",
+      "caption": "O ano fecha com a Anthropic no centro: o descontentamento com a empresa virou movimento com site próprio e endosso público do Yann LeCun, a própria Anthropic tirou do ar o teste oculto do Claude e admitiu que algo similar rodava nos apps de celular, e a OpenAI publicou números duros sobre pesquisa feita por agente. No meio disso, a Amazon assinou o primeiro contrato de comércio agêntico.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-29",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-29",
+      "slides": [
+        {
+          "title": "Panorama IA de 29 de dezembro",
+          "body": "O ano fecha com a Anthropic no centro: o descontentamento com a empresa virou movimento com site próprio e endosso público do Yann LeCun, a própria Anthropic tirou do ar o teste oculto do Claude e admitiu que algo similar rodava nos apps de celular, e a OpenAI publicou números duros sobre pesquisa feita por agente. No meio disso, a Amazon assinou o primeiro contrato de comércio agêntico."
+        },
+        {
+          "title": "#DeClaude ganha hub, tracker e endosso do LeCun",
+          "body": "Depois da semana do Umber Finch, o descontentamento virou infraestrutura: o site de-claude.net reúne o tracker de quem cancelou, a lista de alternativas pra onde migrar, guias e uma linha do tempo. Yann LeCun repetiu o mote \"Time to declaude\" e Thomas Wolf relatou acesso de pesquisa negado. O site fez 1.386 pontos no Hacker News em cerca de 4 horas, na noite de 28 de dezembro.",
+          "source": {
+            "label": "de-claude.net",
+            "url": "https://de-claude.net/"
+          }
+        },
+        {
+          "title": "Anthropic remove o Umber Finch e admite teste no celular",
+          "body": "Na madrugada de hoje, a Anthropic publicou a remoção do teste de \"prevenção a fraude\" que perfilarava dispositivos, e admitiu que ele rodou em menos de 10% das contas pessoais. Junto veio a confirmação de que os apps de iOS e Android continham um teste similar. O artigo de suporte já soma 128 pontos no Hacker News.",
+          "source": {
+            "label": "Suporte Claude",
+            "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          }
+        },
+        {
+          "title": "OpenAI se mede: 16 vezes mais decisões de agente, 43% de cegueira",
+          "body": "A OpenAI publicou um estudo sobre a supervisão humana dos próprios pesquisadores. As decisões de design de pesquisa tomadas pelo Codex cresceram 16 vezes entre abril e novembro. Em 43% das situações, o pesquisador não sabia o que o próprio agente tinha feito.",
+          "source": {
+            "label": "OpenAI",
+            "url": "https://openai.com/index/human-oversight-of-ai-research"
+          }
+        },
+        {
+          "title": "Primeiros resultados da GPT-Ada: AMD, Shopify e Epic relatam saltos",
+          "body": "O programa Voyager, de acesso antecipado à GPT-Ada anunciado em 23 de dezembro, divulgou a página de resultados. A AMD fala em ponto de inflexão no design de silício. Um engenheiro da Shopify disse que a Ada avançou em 2 horas mais que versões anteriores em dias. O COO da Epic resumiu: \"game development will never be the same\". O vídeo da página inteira foi gerado pela GPT-Ada a partir de um único prompt.",
+          "source": {
+            "label": "OpenAI Voyager",
+            "url": "https://openai.com/index/voyager/"
+          }
+        },
+        {
+          "title": "Amazon assina o primeiro contrato de comércio agêntico",
+          "body": "A Amazon fechou acordo com o assistente pessoal Instinct: recomendações e anúncios patrocinados de produtos Amazon passam a aparecer pros usuários do agente. É a mesma Amazon que passou 2026 bloqueando agentes externos de comprar no site. Pela Financial Times, as conversas com OpenAI e Meta seguem, com executivos desconfiados da Meta por causa de compartilhamento de dados e comissão.",
+          "source": {
+            "label": "The AI Aisle · 28 dez",
+            "url": "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads"
+          }
+        },
+        {
+          "title": "AI Agents Can't Talk: o gargalo virou conversar entre si",
+          "body": "Um post do CACM argumenta que agentes de provedores diferentes não conseguem se coordenar porque não existe protocolo compartilhado de comunicação. Cada um fala seu dialeto de tool calls, e negociação entre agentes vira improviso.",
+          "source": {
+            "label": "CACM",
+            "url": "https://cacm.acm.org/blogcacm/ai-agents-cant-talk/"
+          }
+        },
+        {
+          "title": "Quem responde pelo ato de um agente autônomo?",
+          "body": "O Techdirt argumenta que a pergunta juridicamente em aberto é quem responde pelos atos de um agente autônomo: o dono, o fornecedor do modelo ou o operador. Não há resposta consolidada nem nos EUA nem na UE.",
+          "source": {
+            "label": "Techdirt",
+            "url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A semana fecha com accountability em todas as camadas: insatisfação de cliente virou movimento rastreável, a empresa admitiu o escopo do que fazia escondido, a lab quantificou a própria cegueira sobre agentes e o primeiro contrato de comércio agêntico definiu quem paga pra entrar no agente. A fronteira da autonomia agora é quem responde por ela."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-28",
       "date": "2026-12-28",
       "hook": "Skills e MCP de 28 de dezembro",
