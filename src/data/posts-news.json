@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-29",
+      "date": "2026-12-29",
+      "hook": "Projetos de 29 de dezembro",
+      "caption": "O piso do modelo local caiu pra GPU de entrada: um MoE de 95 bilhões de parâmetros rodando a 42 tokens por segundo numa placa de 12 GB. A onda do assembly produziu um navegador inteiro em menos de 1 MB, a transcrição de voz virou commodity de um centavo por hora, e o review de código feito por agente ganhou produto multimodal.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-29",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-29",
+      "slides": [
+        {
+          "title": "Projetos de 29 de dezembro",
+          "body": "O piso do modelo local caiu pra GPU de entrada: um MoE de 95 bilhões de parâmetros rodando a 42 tokens por segundo numa placa de 12 GB. A onda do assembly produziu um navegador inteiro em menos de 1 MB, a transcrição de voz virou commodity de um centavo por hora, e o review de código feito por agente ganhou produto multimodal."
+        },
+        {
+          "title": "atomic-engine: Mistral 5 Nano de 95B a 42 tok/s em 12 GB",
+          "body": "O motor atomic-engine roda o MoE de 95 bilhões do Mistral 5 Nano numa RTX 3060 de 12 GB a 42 tokens por segundo. Na quarta-feira, o Inferrax precisava de 23 GiB pro mesmo modelo, e o chonk.cpp só cravava 107,9 tok/s numa RTX 3090 de 24 GB.",
+          "source": "github.com/AtomicBot-ai/atomic-engine"
+        },
+        {
+          "title": "assemblium: navegador e agente em menos de 1 MB de assembly",
+          "body": "Navegador moderno com PQ TLS escrito em NASM x86-64 puro, sem libc nem dependências externas, em menos de 1 MB, projetado também pra uso por agentes de IA. O blood-browser de 26 MB era o recorde de enxugação da onda; aqui são 26 vezes menos bytes, direto em assembly.",
+          "source": "github.com/abedelez/assemblium"
+        },
+        {
+          "title": "bloodbox: microVMs Firecracker self-hosted pra agentes",
+          "body": "MicroVMs Firecracker com API, site e CLI pra isolar a execução de agentes de código, escritas em Rust e na linguagem Blood. É a peça de isolamento que faltava na stack da onda, agora self-hosted e open-source.",
+          "source": "github.com/tonychang04/bloodbox"
+        },
+        {
+          "title": "MachSTT: transcrição a US$ 0,01 por hora",
+          "body": "API de speech-to-text cobrando um centavo de dólar por hora de áudio, com 0,52 segundo de latência em GPU, implementada em Rust.",
+          "source": "machstt.com"
+        },
+        {
+          "title": "Chorus Review: code review multimodal",
+          "body": "Produto de revisão que junta código, telas e contexto no mesmo fluxo de review. A aposta ataca um gargalo real: agentes escrevem mais código do que humano consegue ler.",
+          "source": "buildwithchorus.com/review"
+        },
+        {
+          "title": "ai-science-studio: mini-drama de ciência com roteiro citado",
+          "body": "Estúdio open-source que recebe um tema e devolve roteiro com fontes, storyboard, prompts de vídeo, legendas e lista de cortes, com prévia em texto offline e refilmagens parciais. O exemplo de uso é a peça \"A Roda\".",
+          "source": "github.com/ESRHENG/ai-science-studio"
+        },
+        {
+          "title": "nodehq: Tailscale e servidores de IA num dashboard só",
+          "body": "Dashboard pra monitorar e controlar dispositivos Tailscale, servidores de IA locais, terminais e arquivos a partir de uma única interface.",
+          "source": "github.com/tylerscott-scott/nodehq"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A GPU de entrada agora basta pra modelo frontier-class local. A stack de autonomia ganhou as peças que faltavam: isolamento self-hosted no lugar do sandbox do provedor e observabilidade sem SaaS. Com transcrição a um centavo por hora, o custo deixou de ser desculpa, e o gargalo se mudou pro review do código que agente produz."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-29",
       "date": "2026-12-29",
       "hook": "Panorama IA de 29 de dezembro",
