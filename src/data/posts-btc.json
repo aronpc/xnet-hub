@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-29-17h34",
+      "date": "2026-12-29",
+      "time": "17h34",
+      "hook": "O dia cavou um ponto baixo novo, 47,7 mil, e mesmo assim a aposta em subida cresceu: quase duas de cada três contas seguem nesse time. A leitura das 17h34 mostra o Bitcoin em 47,9 mil, na parte de baixo da faixa das últimas 24 horas, entre 47,7 e 49,3 mil.",
+      "caption": "Leitura 17h34 · US$ 47,9 mil · Δ1h +0,25% · viés baixa\n\nLeia: https://xbtc.aronpc.dev/#2026-12-29-17h34",
+      "link": "https://xbtc.aronpc.dev/#2026-12-29-17h34",
+      "slides": [
+        {
+          "title": "47,9 mil: novo ponto baixo, mais gente na alta",
+          "body": "Leitura 17h34 · US$ 47,9 mil · Δ1h +0,25% · viés baixa"
+        },
+        {
+          "title": "US$ 47,9 mil",
+          "body": "Δ1h +0,25% · Δ24h -1,43% · volume global de 24h: US$ 52 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço rente ao fundo da faixa de 24h (47,7 a 49,3 mil) · funding 8h +0,010% · L/S de contas 1,93 · open interest 120,1 mil BTC · aposta de alta lotada num dia de queda",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "O teto desceu: a primeira marca é 48,5 mil",
+          "body": "Resistência em 48,5 mil (+1,3%), com 49,0 na sequência · suporte em 47,5 mil (-0,8%); abaixo dele, a próxima parada é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · leitura seguinte perto das 18h34"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-12h31",
       "date": "2026-12-29",
       "time": "12h31",
