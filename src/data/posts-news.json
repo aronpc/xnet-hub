@@ -2,6 +2,53 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-29",
+      "date": "2026-12-29",
+      "hook": "Skills e MCP de 29 de dezembro",
+      "caption": "A onda anti-slop viralizou em escala global: uma skill de humanização em três idiomas fez 637 estrelas em um dia sem precisar de modelo frontier. Enquanto isso, o MCP ganhou firewall de runtime entre agente e provedor, e a skill provou que carrega desde rito cultural, como a capa do red packet do WeChat, até simulação científica de 5 milhões de partículas.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-29",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-29",
+      "slides": [
+        {
+          "title": "Skills e MCP de 29 de dezembro",
+          "body": "A onda anti-slop viralizou em escala global: uma skill de humanização em três idiomas fez 637 estrelas em um dia sem precisar de modelo frontier. Enquanto isso, o MCP ganhou firewall de runtime entre agente e provedor, e a skill provou que carrega desde rito cultural, como a capa do red packet do WeChat, até simulação científica de 5 milhões de partículas."
+        },
+        {
+          "title": "not-just-x: humanização multilíngue faz 637 estrelas em 1 dia",
+          "body": "Skill anti-slop pra \"toda mídia\" em inglês, indonésio e mandarim, em beta: detecta hábito de escrita de máquina mantendo fatos e voz, e roda sem modelo frontier. É a quarta skill da onda, depois de humanizer-all, and-then-but e antiwebslop, e virou o maior repo de IA criado na janela de 48 horas.",
+          "source": "github.com/farrashaykar/not-just-x"
+        },
+        {
+          "title": "agy-bili: agente lê Bilibili pelo transcript, não pelo pixel",
+          "body": "Plugin e servidor MCP que lê vídeos do Bilibili em modo transcript-first pra Google Antigravity, Claude Code e Codex. O agente consome o vídeo pelo texto estruturado: mais barato, mais confiável e citável de volta.",
+          "source": "github.com/HFZL4444/agy-bili"
+        },
+        {
+          "title": "bloodwall: firewall entre o coding agent e o modelo",
+          "body": "Camada local que intercepta o tráfego entre agente e provedor: redação de segredos, guarda de credenciais, scan de MCP e cost guard num middleware só, escrito em Blood.",
+          "source": "github.com/yanstd888/bloodwall"
+        },
+        {
+          "title": "wechat-hongbao: skill desenha capa de red packet",
+          "body": "Codex Skill que desenha capas personalizadas de red packet do WeChat a partir de uma frase ou foto, com teste de layout local, validação de assets e 19 exemplos reproduzíveis inclusos no pacote.",
+          "source": "github.com/Return7-T/wechat-hongbao"
+        },
+        {
+          "title": "seo-quality-rater: página auditada pelas regras do Google",
+          "body": "Skill pra Claude Code e Codex que avalia uma página contra as Search Quality Rater Guidelines do Google, o documento interno que treina os avaliadores humanos da empresa, incluindo E-E-A-T e atendimento à intenção, e devolve o relatório.",
+          "source": "github.com/alexsorokoletov/seo-quality-rater"
+        },
+        {
+          "title": "espresso-pour-sim: café coado em 5 milhões de partículas",
+          "body": "Skill que roda simulação de café pour-over com 5 milhões de partículas em 19 minutos usando NVIDIA Warp e Blender. O problema entra como prompt e a física roda como carga de trabalho da skill.",
+          "source": "github.com/jackspiluttani/espresso-pour-sim"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A skill parou de ser só texto e código: agora carrega rito cultural com QA embutido, simulação de 5 milhões de partículas e o checklist de SEO do Google. O MCP, que já resolvia ferramenta, ganhou firewall de runtime com cost guard. E o anti-slop provou demanda global, multilíngue, rodando em modelo pequeno."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-29",
       "date": "2026-12-29",
       "hook": "Projetos de 29 de dezembro",
