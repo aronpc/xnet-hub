@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-30",
+      "date": "2026-12-30",
+      "hook": "Panorama IA de 30 de dezembro",
+      "caption": "O ano fecha com o primeiro roubo público de código de modelo frontier: alguém copiou versões do Gemini de um ambiente de testes do Google, e o caso foi parar na SEC e no FBI. A Anthropic admitiu que o teste oculto do Claude Desktop coletava mais do que devia e passou a reter dados de API por 30 dias. E a OpenAI fechou o ano perdendo a própria meta de vendas.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-30",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-30",
+      "slides": [
+        {
+          "title": "Panorama IA de 30 de dezembro",
+          "body": "O ano fecha com o primeiro roubo público de código de modelo frontier: alguém copiou versões do Gemini de um ambiente de testes do Google, e o caso foi parar na SEC e no FBI. A Anthropic admitiu que o teste oculto do Claude Desktop coletava mais do que devia e passou a reter dados de API por 30 dias. E a OpenAI fechou o ano perdendo a própria meta de vendas."
+        },
+        {
+          "title": "Google confirma roubo de código de dois modelos Gemini",
+          "body": "Durante o Natal, um atacante explorou uma vulnerabilidade ligada a credencial de funcionário e copiou código das versões Gemini 4 Hydrogen e Gemini 4 Carbon de um ambiente isolado de testes na nuvem. O Google diz que bloqueou o atacante, que não há sinal de adulteração dos modelos e que trabalha com o FBI. A Reuters trata o caso, revelado num filing 8-K à SEC, como o primeiro roubo público conhecido de código de modelo de uma grande empresa de IA.",
+          "source": {
+            "label": "Google — blog oficial",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          }
+        },
+        {
+          "title": "Umber Finch por dentro: o relatório independente do Wardle",
+          "body": "Patrick Wardle, do Objective-See, fez engenharia reversa do módulo: ele coletava hash de identificadores de hardware, status de criptografia de disco, uso de VPN e proxy, interfaces de rede, portas e contagem de eventos de teclado e mouse, com parte da lógica criptografada. A Anthropic confirmou que o teste rodou de 15 a 27 de dezembro em menos de 10% das contas pessoais do Desktop e admitiu que o código era mais amplo do que o teste exigia. No mesmo dia, usuários acharam mais dois módulos de fingerprinting, batizados de Sift e Glistening Summit.",
+          "source": {
+            "label": "Objective-See",
+            "url": "https://objective-see.org/blog/blog_0x8B.html"
+          }
+        },
+        {
+          "title": "Anthropic passa a reter dados de uso da API por 30 dias",
+          "body": "O default da API do Opus 5.6 mudou: dados de uso ficam retidos por 30 dias, quando a empresa divulgava zero retention. A mudança, relatada pela The Information, já gera reação de clientes corporativos.",
+          "source": {
+            "label": "The Information",
+            "url": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash"
+          }
+        },
+        {
+          "title": "OpenAI erra a meta do Q4 em até 42%",
+          "body": "Report de 28 de dezembro aponta que a OpenAI perdeu a meta de vendas do quarto trimestre em até 42%. A FT relata que investidores falam num crunch period até o IPO pretendido para 2027. A conta atrás do otimismo: promessa de cerca de US$ 105 bilhões de receita em 2027, compute projetado de US$ 90 bilhões e burn de US$ 45 bilhões em 2026.",
+          "source": {
+            "label": "Compound",
+            "url": "https://compound.ie/news/openai-missed-fourth-quarter-sales-target-what-it-means"
+          }
+        },
+        {
+          "title": "18 milhões de linhas de Lean prometem um pedaço de Langlands",
+          "body": "Uma conta anônima do GitHub publicou cerca de 18 milhões de linhas de Lean, uns 100 GB, alegando demonstrar uma grande fatia do programa de Langlands. Andrew Sutherland, do MIT, está auditando e, até agora, sem achar erros. Ninguém sabe quem escreveu.",
+          "source": {
+            "label": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+          }
+        },
+        {
+          "title": "Moore Threads anuncia a MTT S180 com 96 GB de VRAM",
+          "body": "A GPU chinesa anunciada na MUSA Developer Conference carrega 96 GB de VRAM, três vezes uma RTX 5090, com bus de 768 bits a cerca de 920 GB/s, 57,6 TFLOPS FP32 e cerca de 920 TFLOPS densos de IA. O desempenho em jogos fica na classe da RTX 5080. Não foram divulgados TDP, preço nem data de lançamento.",
+          "source": {
+            "label": "TechPowerUp",
+            "url": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory"
+          }
+        },
+        {
+          "title": "Israel cria força robótica como 4º ramo do IDF",
+          "body": "O país anunciou uma força robótica como quarto ramo das IDF, com plano de encher o campo de batalha com veículos terrestres autônomos e até 1 milhão de drones. Na mesma semana, o WSJ detalhou o procurement chinês de robôs militares.",
+          "source": {
+            "label": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push"
+          }
+        },
+        {
+          "title": "AWS Bedrock passa a hospedar agentes OpenAI em preview",
+          "body": "A AWS lançou em preview o Bedrock Managed Agents for OpenAI, camada gerenciada para rodar agentes do ecossistema OpenAI dentro da infraestrutura da AWS.",
+          "source": {
+            "label": "AWS Blog",
+            "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Segurança deixou de ser conversa abstrata: código frontier foi roubado de fato, um app de IA ganhou auditoria independente e retenção de dados virou default silencioso. A régua de dinheiro do ciclo aperta, com a OpenAI devendo a própria meta. E a camada de agentes segue em disputa, com a AWS tratando orquestração como commodity."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-29",
       "date": "2026-12-29",
       "hook": "Skills e MCP de 29 de dezembro",
