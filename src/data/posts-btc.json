@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-12h33",
+      "date": "2026-12-30",
+      "time": "12h33",
+      "hook": "O ganho de 24 horas do bitcoin chegou a +1,51%, o melhor número da série recente, mas o repique da manhã não ganhou embalo: a última hora fechou levemente negativa e a leitura das 12h33 mudou de alta para lateral. O preço opera a 48,9 mil dólares e segue no mesmo corredor das últimas 24 horas.",
+      "caption": "Leitura 12h33 · US$ 48,9 mil · Δ24h +1,51% · mercado lateral\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-12h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-12h33",
+      "slides": [
+        {
+          "title": "O dia melhora, a última hora não",
+          "body": "Leitura 12h33 · US$ 48,9 mil · Δ24h +1,51% · mercado lateral"
+        },
+        {
+          "title": "US$ 48,9 mil",
+          "body": "Δ1h -0,21% · Δ24h +1,51% · volume global de cripto em 24h: US$ 56,8 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no trecho mais alto da faixa de 24h (47,7 a 49,2 mil), sem fechamento fora dela · balança das posições inclinada para a alta: L/S 1,85 · funding 8h +0,010% · open interest 118,0 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "O próximo degrau está a +1,2%",
+          "body": "Fechamento acima dos 49,5 mil encaminha o preço ao patamar de 50,0 mil · abaixo dos 47,5 mil (-2,9%), o repique perde a base e a pressão segue até 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 13h33"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-11h33",
       "date": "2026-12-30",
       "time": "11h33",
