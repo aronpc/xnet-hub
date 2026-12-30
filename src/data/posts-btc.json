@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-19h31",
+      "date": "2026-12-30",
+      "time": "19h31",
+      "hook": "Depois de duas leituras seguidas nos 48 mil, o bitcoin andou de vez: +1,81% na última hora, o maior movimento de uma hora desde ontem. O preço chegou a 49,5 mil, a 1% do topo da faixa das últimas 24h.",
+      "caption": "A última hora rendeu +1,81%, e o dia acumula +2,94%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-19h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-19h31",
+      "slides": [
+        {
+          "title": "Bitcoin chega a 49,5 mil",
+          "body": "A última hora rendeu +1,81%, e o dia acumula +2,94%."
+        },
+        {
+          "title": "US$ 49,5 mil",
+          "body": "Δ1h +1,81% · Δ24h +2,94% · volume global de cripto em 24h: US$ 59,7 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Segunda leitura seguida de alta, com o preço na parte alta da faixa de 24h (47,7 a 50,0 mil) · funding +0,001% e L/S 1,79, apostas equilibradas, sem exagero em nenhuma ponta"
+        },
+        {
+          "title": "Os 50 mil estão a 1%",
+          "body": "Passar de 50,0 mil (+1,0%) coloca 50,5 mil como próxima referência · recuar a 47,5 mil (-4,0%) devolve o 47,0 mil ao debate",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 20h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-17h31",
       "date": "2026-12-30",
       "time": "17h31",
