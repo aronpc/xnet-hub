@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-11h33",
+      "date": "2026-12-30",
+      "time": "11h33",
+      "hook": "A hora anterior ao meio-dia foi de força para o bitcoin: a cotação chegou aos 49 mil dólares e cravou o maior fechamento por hora das últimas 24 horas. O balanço diário subiu para +1,14% e a leitura das 11h33 aponta alta. Mesmo com o preço subindo, o sentimento segue no medo extremo (F&G 10).",
+      "caption": "Leitura 11h33 · US$ 49,0 mil · Δ24h +1,14% · viés de alta\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-11h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-11h33",
+      "slides": [
+        {
+          "title": "Preço sobe, medo não sai",
+          "body": "Leitura 11h33 · US$ 49,0 mil · Δ24h +1,14% · viés de alta"
+        },
+        {
+          "title": "US$ 49,0 mil",
+          "body": "Δ1h +0,91% · Δ24h +1,14% · volume global de cripto em 24h: US$ 57,3 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Hora de alta com o preço no teto da faixa de 24h (47,7 a 49,1 mil) · posicionamento das contas puxado para a alta: L/S 1,91 · funding 8h +0,010% · open interest 118,5 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "A linha dos 49,5 mil está a 1%",
+          "body": "Um fechamento acima dela aponta a casa dos 50 mil · cedendo os 47,5 mil (-3,1%), a queda tende a acelerar até os 47 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 12h33"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-09h30",
       "date": "2026-12-30",
       "time": "09h30",
