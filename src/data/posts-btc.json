@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-09h30",
+      "date": "2026-12-30",
+      "time": "09h30",
+      "hook": "Pela manhã, o ganho de 24 horas chegou a +1,23%, o melhor número do dia, e o preço bateu na região dos 49 mil. Às 09h30, o quadro é outro: o bitcoin opera a 48,7 mil dólares, perdeu 0,40% na última hora e o avanço diário caiu pela metade, para +0,67%. A leitura voltou a apontar mercado sem direção, com o preço preso à mesma faixa desde a madrugada.",
+      "caption": "Leitura 09h30 · US$ 48,7 mil · Δ24h +0,67% · mercado sem direção\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-09h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-09h30",
+      "slides": [
+        {
+          "title": "O avanço da manhã caiu pela metade",
+          "body": "Leitura 09h30 · US$ 48,7 mil · Δ24h +0,67% · mercado sem direção"
+        },
+        {
+          "title": "US$ 48,7 mil",
+          "body": "Δ1h -0,40% · Δ24h +0,67% · movimentação de BTC em 24h na Binance: US$ 898 milhões",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A faixa de 1,3 mil dólares (47,7 a 49,0 mil) segura o preço há 24 horas, com a borda de cima a +0,7% · quase duas posições na alta para cada uma na baixa (L/S 1,89) · funding 8h +0,010% · open interest 118,5 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Sair por cima, 49,5 mil; por baixo, 47 mil",
+          "body": "Borda de cima em US$ 49,0 mil (+0,7%), com a casa dos 49,5 logo acima · borda de baixo em US$ 47,5 mil (-2,4%), com a casa dos 47 logo abaixo",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 10h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-08h32",
       "date": "2026-12-30",
       "time": "08h32",
