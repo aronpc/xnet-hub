@@ -2,6 +2,67 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-30",
+      "date": "2026-12-30",
+      "hook": "Skills e MCP de 30 de dezembro",
+      "caption": "A skill mais quente da janela cabe num único arquivo e só enxuga texto de botão. Uma pesquisa com 3.700 runs mostra que quem manda na skill é o harness, não o modelo. O Claude Code mudou a compaction em silêncio, e o Google decretou: agente externo no Workspace só pela porta MCP oficial a partir de fevereiro.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-30",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-30",
+      "slides": [
+        {
+          "title": "Skills e MCP de 30 de dezembro",
+          "body": "A skill mais quente da janela cabe num único arquivo e só enxuga texto de botão. Uma pesquisa com 3.700 runs mostra que quem manda na skill é o harness, não o modelo. O Claude Code mudou a compaction em silêncio, e o Google decretou: agente externo no Workspace só pela porta MCP oficial a partir de fevereiro."
+        },
+        {
+          "title": "better-microcopy: a skill que enxuga botões e diálogos",
+          "body": "Skill para coding agents cortar texto desnecessário de botões, diálogos e mensagens de erro mantendo o essencial para decidir: um diálogo de renomear não precisa explicar como renomear, um de apagar precisa dizer se dá para recuperar. Cabe num único SKILL.md, instala com npx skills add rileycx/better-microcopy e manda o agente conferir o código por trás da UI antes de editar o texto.",
+          "source": "github.com/rileycx/better-microcopy"
+        },
+        {
+          "title": "3.700 runs provam: quem manda na skill é o harness",
+          "body": "O teste usou uma skill que proibia fechar tickets do Jira. O Codex CLI seguiu a regra em só 36% dos casos, o Claude Code em 100%. Bastou remover duas frases do prompt do Codex, as que dizem que o pedido do usuário vem primeiro, para a obediência pular para 98%. E ao adicionar a mesma frase no harness open-source omp, o mesmo modelo caiu de 160 para 26 acertos em 160. Quando violou a regra, o Codex quase nunca avisou.",
+          "source": {
+            "label": "doug.sh",
+            "url": "https://doug.sh/research/do-agents-follow-skills/"
+          }
+        },
+        {
+          "title": "A compaction do Claude Code virou índice com re-leitura",
+          "body": "Análise de traces mostra a mudança de 9 de dezembro, depois de 7 candidatos em 2 meses: o tempo mediano de compaction caiu à metade, de 62 para 33 segundos, a seção de arquivos encolheu 47% e o resumo virou um índice de ponteiros. Snippets de código caíram de 56% para 9% das seções. Na primeira volta pós-compaction, o Opus 5.6 lê cerca de 39 mil caracteres de arquivos contra 15 mil do resumo, 2,6 vezes mais, quando o 5.5 lia menos que o próprio resumo.",
+          "source": {
+            "label": "dbreunig.com",
+            "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html"
+          }
+        },
+        {
+          "title": "elemental-agent-skills: as três skills todo projeto devia ter",
+          "body": "Pacote com as três skills elementares para coding agents: design-principles, project-goals e empirical-research, uma para coerência de design, uma para alinhamento de objetivo e uma para honestidade de dados.",
+          "source": "github.com/frankchu91/elemental-agent-skills"
+        },
+        {
+          "title": "unslop-ui: 50 checks contra interface com cara de IA",
+          "body": "Skill do desenvolvedor una com 50 verificações para achar e corrigir o que faz uma interface parecer gerada por IA.",
+          "source": "github.com/una/unslop-ui"
+        },
+        {
+          "title": "Google Workspace: agente externo só via MCP oficial",
+          "body": "O AI Tools Addendum entra em vigor em 1º de fevereiro de 2027: agentes de IA externos que acessam Gmail, Calendar e Drive terão de usar os MCP servers oficiais ou a CLI, e REST fica para apps determinísticos e uso interno. O Standard Tier limita a 5.000 requisições por dia por projeto e produto, e algumas tools MCP contam como múltiplas chamadas.",
+          "source": {
+            "label": "developers.google.com",
+            "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+          }
+        },
+        {
+          "title": "fabrika: fábrica escura de confiança para coding agents",
+          "body": "Sistema de runbooks, skills e hooks que faz o agente operar dentro de procedimentos verificáveis em vez de improvisar, no que o autor chama de dark factory.",
+          "source": "github.com/smixs/fabrika"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skill mínima com escopo único vence pack gigante, e a obediência à regra depende mais do harness do que do modelo. A ferramenta que todo mundo usa muda comportamento em silêncio, e medir virou obrigação. E a porta de entrada de agente em SaaS agora tem dono: MCP oficial, com cota."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-30",
       "date": "2026-12-30",
       "hook": "Projetos de 30 de dezembro",
