@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-15h31",
+      "date": "2026-12-30",
+      "time": "15h31",
+      "hook": "O bitcoin devolveu parte do avanço da manhã: depois de encostar nos 49 mil, recuou para 48,4 mil e a última hora fechou em queda de 0,50%. O dia segue positivo, com 1,22% em 24 horas. Nas apostas, o custo trocou de lado: quem aposta na queda passou a pagar para manter a posição.",
+      "caption": "Leitura 15h31 · US$ 48,4 mil · Δ24h +1,22% · mercado lateral\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-15h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-15h31",
+      "slides": [
+        {
+          "title": "Quem aposta na queda paga a conta",
+          "body": "Leitura 15h31 · US$ 48,4 mil · Δ24h +1,22% · mercado lateral"
+        },
+        {
+          "title": "US$ 48,4 mil",
+          "body": "Δ1h -0,50% · Δ24h +1,22% · volume global de cripto em 24h: US$ 55,6 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no meio da faixa de 24h (47,7 a 49,2 mil), depois de abrir mão do topo · funding 8h -0,001% · L/S 1,87 · open interest 117,2 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "A borda de baixo está a 1,9%",
+          "body": "Fechar abaixo de 47,5 mil (-1,9%) puxa o preço aos 47,0 mil · passar de 49,5 mil (+2,3%) abre o caminho aos 50,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 16h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-12h33",
       "date": "2026-12-30",
       "time": "12h33",
