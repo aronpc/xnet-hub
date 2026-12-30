@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-29-20h31",
+      "date": "2026-12-29",
+      "time": "20h31",
+      "hook": "A recuperação da tarde durou pouco. Uma hora depois do repique para 48,2 mil, o Bitcoin escorregou para 48,1 mil e a leitura das 20h31 devolveu o viés de baixa. O preço voltou a rondar o piso da faixa do dia, entre 47,7 e 49,3 mil.",
+      "caption": "Leitura 20h31 · US$ 48,1 mil · Δ1h -0,29% · viés baixa\n\nLeia: https://xbtc.aronpc.dev/#2026-12-29-20h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-29-20h31",
+      "slides": [
+        {
+          "title": "48,1 mil: o repique ficou pelo caminho",
+          "body": "Leitura 20h31 · US$ 48,1 mil · Δ1h -0,29% · viés baixa"
+        },
+        {
+          "title": "US$ 48,1 mil",
+          "body": "Δ1h -0,29% · Δ24h -1,64% · volume global 24h: US$ 21 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço de novo na parte de baixo da faixa de 24h (47,7 a 49,3 mil) · índice de medo e ganância em 12 (medo extremo) · smart money: funding 8h +0,007%, L/S de contas 1,99, open interest 119,7 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "48,5 mil para cima, 47,5 mil para baixo",
+          "body": "A leitura aponta 48,5 mil (+0,9%) como referência de recuperação; abaixo de 47,5 mil (-1,2%), vê caminho até 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura seguinte sai perto das 21h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-19h31",
       "date": "2026-12-29",
       "time": "19h31",
