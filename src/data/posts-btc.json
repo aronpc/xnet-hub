@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-03h31",
+      "date": "2026-12-30",
+      "time": "03h31",
+      "hook": "O Bitcoin completou a subida da madrugada até 48,7 mil dólares e parou ali, colado no limite superior do canal de 24 horas, com variação de só +0,12% na última hora. Enquanto o preço encosta no alto, o termômetro de sentimento segue em 10 pontos, a faixa mais pessimista da escala.",
+      "caption": "Leitura 03h31 · US$ 48,7 mil · viés de volta ao lateral\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-03h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-03h31",
+      "slides": [
+        {
+          "title": "48,7 mil no alto, sentimento lá embaixo",
+          "body": "Leitura 03h31 · US$ 48,7 mil · viés de volta ao lateral"
+        },
+        {
+          "title": "US$ 48,7 mil",
+          "body": "Δ1h +0,12% · Δ24h -0,44% · volume global 24h: US$ 54,7 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "O repique chegou ao alto do canal de 24h (47,7 a 49,0 mil) e ficou por lá: Δ1h de apenas +0,12% · smart money: funding 8h +0,010%, L/S de contas 2,04, open interest 119,1 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "49 mil decide o próximo passo",
+          "body": "Passando de 49,0 mil (+0,6%), a referência seguinte é 49,5 mil · cedendo 47,5 mil (-2,5%), o patamar debaixo é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza a cada hora · a próxima leitura sai perto das 04h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-02h32",
       "date": "2026-12-30",
       "time": "02h32",
