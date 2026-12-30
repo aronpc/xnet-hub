@@ -2,6 +2,64 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-30",
+      "date": "2026-12-30",
+      "hook": "Projetos de 30 de dezembro",
+      "caption": "O app que transforma sua conta do Google Flow num estúdio dirigível por agente lidera a janela com mais de 2 mil estrelas em um dia. Um modelo de vídeo de 482 bilhões de parâmetros saiu em peso aberto. E o dinheiro foi parar na robótica humanoide, num companion bloqueado pela Apple e em ferramentas para segurar agente descontrolado.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-30",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-30",
+      "slides": [
+        {
+          "title": "Projetos de 30 de dezembro",
+          "body": "O app que transforma sua conta do Google Flow num estúdio dirigível por agente lidera a janela com mais de 2 mil estrelas em um dia. Um modelo de vídeo de 482 bilhões de parâmetros saiu em peso aberto. E o dinheiro foi parar na robótica humanoide, num companion bloqueado pela Apple e em ferramentas para segurar agente descontrolado."
+        },
+        {
+          "title": "gflow4ai: sua conta do Google Flow vira estúdio de agente",
+          "body": "App Windows open-source, licença MIT, que transforma a própria conta Google Flow do usuário em estúdio criativo, com caixa de prompt, fila durável e biblioteca local. Ele expõe 14 ferramentas MCP ou REST para Claude, ChatGPT e Cursor criarem imagens e vídeos. O beta 0.5.15 saiu em 29 de dezembro com installer assinado e mais de 700 testes. O próprio repo admite o risco: o Google pode restringir contas que usam automação.",
+          "source": "github.com/andrew-babo/gflow4ai"
+        },
+        {
+          "title": "MAGI-2: vídeo open-weight de 482B com áudio estéreo",
+          "body": "A Sand AI liberou o MAGI-2, modelo open-weight de geração áudio-vídeo com text-to-video, image-to-video e reference-to-video, e áudio estéreo nativo. O repo oficial saiu em 28 de dezembro e a release foi anunciada no dia seguinte.",
+          "source": "github.com/SandAI-org/MAGI-2"
+        },
+        {
+          "title": "Tipsy Chat: companion barrado pela Apple dobra para US$ 1 bi",
+          "body": "O app chinês de companhia por IA, bloqueado da App Store, levantou US$ 30 milhões liderados pela 5Y Capital e dobrou a valuação para mais de US$ 1 bilhão.",
+          "source": {
+            "label": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value"
+          }
+        },
+        {
+          "title": "Robbyant: US$ 840 milhões em Série A para humanoides",
+          "body": "A startup chinesa de robótica humanoide, fundada pelo Ant Group em 2024, captou cerca de US$ 840 milhões em Série A, uma das maiores da robótica já registradas.",
+          "source": {
+            "label": "Reuters",
+            "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
+          }
+        },
+        {
+          "title": "TokenPulse: kill-switch de bandeja para agente estourando a conta",
+          "body": "Ícone de bandeja com kill-switch e telemetria de custo em tempo real para APIs de IA e agentes locais, pensado para parar um agente descontrolado antes que a conta estoure.",
+          "source": "github.com/elsyegvirre/TokenPulse"
+        },
+        {
+          "title": "agent-comms: uma issue do GitHub coordena agentes e humanos",
+          "body": "Ferramenta para coordenar muitos agentes de IA e pessoas através de uma única issue do GitHub, com o issue tracker fazendo o papel de barramento de orquestração.",
+          "source": "github.com/omaribrahim6/agent-comms"
+        },
+        {
+          "title": "ai-secret-guard: pre-commit que barra chave de LLM",
+          "body": "CLI e hook de pre-commit ultra-rápidos que impedem o commit de chaves de API de IA, tokens de LLM e segredos em geral.",
+          "source": "github.com/hilligy262/ai-secret-guard"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O app local virou ponte entre a assinatura que você já paga e o agente que trabalha pra você, com fila durável e tools MCP. Vídeo frontier com áudio saiu do monopólio de API fechada. E segurar agente virou categoria: kill-switch de custo, firewall local e pre-commit de chave."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-30",
       "date": "2026-12-30",
       "hook": "Panorama IA de 30 de dezembro",
