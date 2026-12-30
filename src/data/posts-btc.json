@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-02h32",
+      "date": "2026-12-30",
+      "time": "02h32",
+      "hook": "Depois de um dia inteiro na metade de baixo do canal, o Bitcoin usou a madrugada para subir: já são 48,7 mil dólares, com 1,45% de alta na última hora, e a leitura das 02h32 marca viés de alta pela primeira vez hoje.",
+      "caption": "Leitura 02h32 · US$ 48,7 mil · Δ1h +1,45% · viés alta\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-02h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-02h32",
+      "slides": [
+        {
+          "title": "48,7 mil: a noite mudou de lado",
+          "body": "Leitura 02h32 · US$ 48,7 mil · Δ1h +1,45% · viés alta"
+        },
+        {
+          "title": "US$ 48,7 mil",
+          "body": "Δ1h +1,45% · Δ24h -1,04% · volume global 24h: US$ 53,8 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço agora na parte mais alta do canal de 24h (47,7 a 49,1 mil) · smart money: funding 8h +0,009%, L/S de contas 2,01, open interest 119,3 mil BTC",
+          "source": "https://www.coinglass.com/LongShortRatio"
+        },
+        {
+          "title": "Tudo agora depende do teto",
+          "body": "Acima de 49,0 mil (+0,7%) abre caminho para 49,5 mil · se 47,5 mil (-2,4%) cair, o próximo patamar é 47,0 mil",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza a cada hora · a próxima leitura sai perto das 03h32"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-00h30",
       "date": "2026-12-30",
       "time": "00h30",
