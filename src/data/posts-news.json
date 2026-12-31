@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2026-12-31",
+      "date": "2026-12-31",
+      "hook": "Skills e MCP de 31 de dezembro",
+      "caption": "A onda de skills virais segue forte no fim do ano: game-mechanics-skill fez 439 estrelas em 48 horas traduzindo um post veterano de gamedev em skill. No mundo MCP, o ecossistema ganha firewall com scrubber de segredos e CLI de testes de contrato. E ainda rola uma crise de identidade no naming.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2026-12-31",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2026-12-31",
+      "slides": [
+        {
+          "title": "Skills e MCP de 31 de dezembro",
+          "body": "A onda de skills virais segue forte no fim do ano: game-mechanics-skill fez 439 estrelas em 48 horas traduzindo um post veterano de gamedev em skill. No mundo MCP, o ecossistema ganha firewall com scrubber de segredos e CLI de testes de contrato. E ainda rola uma crise de identidade no naming."
+        },
+        {
+          "title": "game-mechanics-skill: 20 mecânicas de game design, 439★ em 48h",
+          "body": "Skill de Claude Code com 20 mecânicas de game design, aquilo que torna jogos divertidos, transcritas de um post veterano de gamedev. Criada em 30 de dezembro, já soma 439 estrelas e 34 forks.",
+          "source": "github.com/luisMDev/game-mechanics-skill"
+        },
+        {
+          "title": "airlock: firewall MCP com scrubber de segredos",
+          "body": "Gateway local-first para tráfego MCP: firewall, remoção de segredos no canal e permissão human-in-the-loop antes de ações sensíveis.",
+          "source": "github.com/jayhanphoon/airlock"
+        },
+        {
+          "title": "mcp-check: testes de contrato e fuzzing seguro para MCP",
+          "body": "CLI Go zero-dependency para contract testing, validação de schema, auditoria de tokens e fuzzing seguro de servers MCP.",
+          "source": "github.com/ivaldesb/mcp-check"
+        },
+        {
+          "title": "Computer use do ChatGPT aberto para qualquer agente",
+          "body": "MCP server para Windows mais SDK JavaScript que expõe o computer use do ChatGPT a qualquer agente: Claude, Cursor, Codex e afins.",
+          "source": "github.com/vibheksoni/chatgpt-computer-use-mcp"
+        },
+        {
+          "title": "BleedingFrog: o Screaming Frog para agentes e CI",
+          "body": "Crawler single-binary com 58 regras de site intelligence: auditoria headless pensada para agentes de IA e pipelines de CI.",
+          "source": "github.com/DreamwareDevelopment/BleedingFrog"
+        },
+        {
+          "title": "design-principles: tipografia, cor e gráficos como skill portátil",
+          "body": "Skill de design visual, cobrindo layout, fontes, paletas, tabelas e charts, escrita para Claude Code, Codex, Cursor e Antigravity. Tem 12 estrelas.",
+          "source": "github.com/YukiagoTpf/design-principles"
+        },
+        {
+          "title": "Ninguém sabe mais como chamar um MCP",
+          "body": "Ensaio de 30 de dezembro em discussão no HN sobre a confusão de naming do mundo MCP: servers viraram connectors e ninguém sabe mais o nome certo do que constrói.",
+          "source": "usepowerplant.com"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A skill editorial curada se consolidou como o produto viral do ecossistema. O MCP cresce para dentro de segurança e CI, com firewall, scrubber de segredos e teste de contrato. E a própria definição do que é um MCP está em aberto: quando o nome oscila, a descoberta sofre."
+        }
+      ]
+    },
+    {
       "id": "projetos-2026-12-31",
       "date": "2026-12-31",
       "hook": "Projetos de 31 de dezembro",
