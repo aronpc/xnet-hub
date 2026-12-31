@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-31-06h31",
+      "date": "2026-12-31",
+      "time": "06h31",
+      "hook": "O bitcoin andou perto dos 51,5 mil na madrugada e amanheceu de volta aos US$ 50,7 mil. O recuo da última hora foi de 0,84%, e o dia ainda guarda alta de 4,15%.",
+      "caption": "Com o recuo, a linha dos 51,5 mil voltou a ficar 1,6% acima do preço.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-31-06h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-31-06h31",
+      "slides": [
+        {
+          "title": "O empurrão da madrugada não segurou",
+          "body": "Com o recuo, a linha dos 51,5 mil voltou a ficar 1,6% acima do preço."
+        },
+        {
+          "title": "US$ 50,7 mil",
+          "body": "Δ1h -0,84% · Δ24h +4,15% · volume global de cripto em 24h: US$ 71,9 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Leitura 06h31: preço na parte alta da faixa de 24h (48,2 a 51,7 mil) · funding +0,010%, L/S 1,22 e open interest de 122,7 mil BTC · posicionamento equilibrado, sem extremo"
+        },
+        {
+          "title": "51,5 mil segue sendo a linha do dia",
+          "body": "Acima de 51,5 mil (+1,6%), o caminho apontado é 52,0 mil · abaixo de 48,0 mil (-5,3%), a referência desce para 47,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 07h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-02h31",
       "date": "2026-12-31",
       "time": "02h31",
