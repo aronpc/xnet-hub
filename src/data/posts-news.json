@@ -2,6 +2,79 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2026-12-31",
+      "date": "2026-12-31",
+      "hook": "Panorama IA de 31 de dezembro",
+      "caption": "A última edição do ano traz o caso mais espinhoso de destilação até agora: a SpaceX treinou o Grok com o Claude por mais de um ano sem ninguém notar. A NSA finalmente nomeou os algoritmos que a IA põe em risco, com o P-256 na lista. E a Anthropic fecha o ano prometendo segurança como prioridade máxima de 2027.\n\nLeia: https://xnews.aronpc.dev/#ia-2026-12-31",
+      "link": "https://xnews.aronpc.dev/#ia-2026-12-31",
+      "slides": [
+        {
+          "title": "Panorama IA de 31 de dezembro",
+          "body": "A última edição do ano traz o caso mais espinhoso de destilação até agora: a SpaceX treinou o Grok com o Claude por mais de um ano sem ninguém notar. A NSA finalmente nomeou os algoritmos que a IA põe em risco, com o P-256 na lista. E a Anthropic fecha o ano prometendo segurança como prioridade máxima de 2027."
+        },
+        {
+          "title": "SpaceX treinou o Grok com o Claude por mais de um ano",
+          "body": "NYT e Forbes contaram ontem: engenheiros da SpaceX usaram modelos Claude em segredo para treinar o Grok por destilação. A Anthropic descobriu e cortou o acesso de Claude para SpaceX e, segundo relatos, Tesla. Musk minimizou: treinou com cerca de 130 trilhões de tokens, e os exemplos da Anthropic seriam um número microscópico. Afirmou ter resolvido a disputa, e o acesso voltou depois de dias.",
+          "source": {
+            "label": "NYT — 30 dez",
+            "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+          }
+        },
+        {
+          "title": "NSA lista os algoritmos que a IA põe em risco; P-256 entre eles",
+          "body": "Depois de semanas de especulação, a NSA e mais quatro agências dos EUA identificaram ontem os algoritmos criptográficos vulneráveis aos avanços de IA. O P-256 está na lista, numa família usada em apps de mensageria, browsers e bitcoin. O pedido é migração acelerada para cripto moderna, com prazo empurrado para 2027. A base é a descoberta de falhas por modelos ainda não lançados da OpenAI e da Anthropic, num statement conjunto de 3 de dezembro.",
+          "source": {
+            "label": "Reuters — 30 dez",
+            "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30"
+          }
+        },
+        {
+          "title": "Claude Desktop tinha mais dois checks de dispositivo escondidos",
+          "body": "Depois da retirada do Umber Finch, quem reverse-engineerou o Claude Desktop achou mais dois mecanismos de fingerprinting: o Sift, serviço antifraude de terceiros, e o Glistening Summit, com cerca de 185 capacidades identificadas nos dois. A Anthropic pediu desculpas pelo fingerprinting não divulgado e, comparando builds do Windows, removeu o Glistening Summit em silêncio numa versão posterior. O tema virou trend no X e thread quente no HN.",
+          "source": {
+            "label": "Hacker News — 31 dez",
+            "url": "https://news.ycombinator.com/item?id=51104907"
+          }
+        },
+        {
+          "title": "Oracle vai tomar US$ 16 bi emprestados para comprar chips da OpenAI",
+          "body": "A Oracle captaria até US$ 16 bilhões em dívida para comprar os chips Jalapeño, o acelerador próprio da OpenAI. A informação é do The Information, repassada pela Reuters ontem.",
+          "source": {
+            "label": "Reuters — 30 dez",
+            "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30"
+          }
+        },
+        {
+          "title": "Anthropic também foi sondada por hackers no período do breach do Google",
+          "body": "A Anthropic registrou tentativas de hacking mal-sucedidas no mesmo período do roubo de código dos modelos Gemini, reportado pelo Google ontem. A empresa diz que não houve impacto em código, dados de clientes ou modelos.",
+          "source": {
+            "label": "Reuters — 30 dez",
+            "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30"
+          }
+        },
+        {
+          "title": "Escritor premiado é acusado de uso massivo de IA generativa",
+          "body": "The Guardian, ontem: um autor australiano que ganhou múltiplos prêmios literários no próprio ano de estreia é acusado de uso wholesale de IA generativa na obra publicada.",
+          "source": {
+            "label": "The Guardian — 30 dez",
+            "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+          }
+        },
+        {
+          "title": "Amodei: segurança será a prioridade nº 1 da Anthropic no ano novo",
+          "body": "Em post de hoje, o CEO da Anthropic afirmou que a empresa fará da segurança a prioridade máxima de 2027.",
+          "source": {
+            "label": "X — Dario Amodei",
+            "url": "https://twitter.com/DarioAmodei/status/2138418069097906601"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O ano fecha com desconfiança em toda a linha: destilação às escuras entre labs, campanha coordenada de hackers, monitoramento oculto em app de desktop e criptografia clássica com data marcada para sair. A resposta da Anthropic foi um compromisso público com prazo. Em 2027, a cobrança começa por aí."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-30",
       "date": "2026-12-30",
       "hook": "Skills e MCP de 30 de dezembro",
