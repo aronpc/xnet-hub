@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-31-00h32",
+      "date": "2026-12-31",
+      "time": "00h32",
+      "hook": "Primeira leitura do último dia de 2026: o bitcoin, que flertou com os 51 mil na noite de ontem, parou para respirar. São US$ 50,8 mil na leitura das 00h32, e o ganho de 24 horas esfriou de 6,59% para 5,46%.",
+      "caption": "O avanço da noite não teve continuação nesta madrugada; o preço segue perto dos 51 mil.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-31-00h32",
+      "link": "https://xbtc.aronpc.dev/#2026-12-31-00h32",
+      "slides": [
+        {
+          "title": "Bitcoin abre o último dia do ano em pausa",
+          "body": "O avanço da noite não teve continuação nesta madrugada; o preço segue perto dos 51 mil."
+        },
+        {
+          "title": "US$ 50,8 mil",
+          "body": "Δ1h -0,29% · Δ24h +5,46% · volume global de cripto em 24h: US$ 73,4 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Leitura 00h32: preço no andar de cima da faixa de 24h (47,7 a 51,7 mil) · funding +0,010%, L/S 1,39 e open interest de 120,7 mil BTC · nenhuma ponta dos derivativos pressiona"
+        },
+        {
+          "title": "Os 52 mil seguem intocados",
+          "body": "Romper 52,0 mil (+2,3%) deixa 52,5 mil como próximo patamar · perder 47,5 mil (-6,6%) invalida o repique",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 01h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-22h32",
       "date": "2026-12-30",
       "time": "22h32",
