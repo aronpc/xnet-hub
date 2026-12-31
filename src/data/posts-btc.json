@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-30-21h30",
+      "date": "2026-12-30",
+      "time": "21h30",
+      "hook": "Duas horas depois de encostar em 49,5 mil, o bitcoin passou dos 50 mil: US$ 50,8 mil na leitura das 21h30, com 2,10% só na última hora. Enquanto o preço sobe, o medo segue extremo, com o índice de sentimento em 19 num dia que já acumula 5,69%.",
+      "caption": "A hora rendeu +2,10%, e o dia já soma +5,69%.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-30-21h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-30-21h30",
+      "slides": [
+        {
+          "title": "Bitcoin acima dos 50 mil",
+          "body": "A hora rendeu +2,10%, e o dia já soma +5,69%."
+        },
+        {
+          "title": "US$ 50,8 mil",
+          "body": "Δ1h +2,10% · Δ24h +5,69% · volume global de cripto em 24h: US$ 66,9 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Preço no teto das últimas 24h (47,7 a 50,9 mil) · funding +0,008% e L/S 1,46: comprados e vendidos quase empatados"
+        },
+        {
+          "title": "Faltam 0,4% para os 51 mil",
+          "body": "Acima de 51,0 mil, a próxima referência é 51,5 mil · recuar a 47,5 mil (-6,5%) abre caminho para os 47 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 22h30"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-19h31",
       "date": "2026-12-30",
       "time": "19h31",
