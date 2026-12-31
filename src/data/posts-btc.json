@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-31-12h30",
+      "date": "2026-12-31",
+      "time": "12h30",
+      "hook": "A manhã da véspera foi de recuo lento: quatro leituras seguidas em queda devolveram o bitcoin ao meio da faixa do dia, a US$ 50,5 mil. O saldo de 24h segue positivo em 3,3%, mas o índice de humor continua preso no medo extremo, em 19 pontos.",
+      "caption": "O topo de 51,4 mil, no meio da noite, ficou a quase 2% de distância.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-31-12h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-31-12h30",
+      "slides": [
+        {
+          "title": "O dia sobe e o medo continua no lugar",
+          "body": "O topo de 51,4 mil, no meio da noite, ficou a quase 2% de distância."
+        },
+        {
+          "title": "US$ 50,5 mil",
+          "body": "Δ1h -0,44% · Δ24h +3,30% · volume global de cripto em 24h: US$ 72,1 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Leitura 12h30: preço no meio da faixa de 24h (48,2 a 51,7 mil) · funding +0,010%, L/S 1,26 e open interest de 122,4 mil BTC · posicionamento equilibrado, sem extremo"
+        },
+        {
+          "title": "O dia ainda não escolheu caminho",
+          "body": "Acima de 51,5 mil (+2,0%), a referência seguinte é 52,0 mil · abaixo de 48,0 mil (-4,9%), a leitura desce para 47,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 13h30"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-06h31",
       "date": "2026-12-31",
       "time": "06h31",
