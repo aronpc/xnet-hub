@@ -2,6 +2,63 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2026-12-31",
+      "date": "2026-12-31",
+      "hook": "Projetos de 31 de dezembro",
+      "caption": "O último dia do ano no GitHub traz o lançamento de IA mais viral da janela: wet-pixels, pixel art com iluminação dinâmica que fez 2.383 estrelas em 48 horas. No meio técnico, refatoração com prova formal em Lean 4, benchmark de 172 modelos por compressão e até LLM rodando num VAX da DEC.\n\nLeia: https://xnews.aronpc.dev/#projetos-2026-12-31",
+      "link": "https://xnews.aronpc.dev/#projetos-2026-12-31",
+      "slides": [
+        {
+          "title": "Projetos de 31 de dezembro",
+          "body": "O último dia do ano no GitHub traz o lançamento de IA mais viral da janela: wet-pixels, pixel art com iluminação dinâmica que fez 2.383 estrelas em 48 horas. No meio técnico, refatoração com prova formal em Lean 4, benchmark de 172 modelos por compressão e até LLM rodando num VAX da DEC."
+        },
+        {
+          "title": "wet-pixels: pixel art com iluminação dinâmica, 2.383★ em 48h",
+          "body": "Skill de agente mais toolkit Python para pixel art com iluminação dinâmica, feita para funcionar em qualquer game engine. O repo foi criado em 30 de dezembro e já soma 2.383 estrelas e 199 forks, o lançamento open-source de IA mais viral da janela.",
+          "source": "github.com/DeadInternetStudios/wet-pixels"
+        },
+        {
+          "title": "HammingMark: watermarking de LLM robusto, código do ICLR 2027",
+          "body": "Implementação oficial do paper Beyond Semantic Narrowing: Robust and Efficient LLM Watermarking, aceito no ICLR 2027. Fez 18 estrelas no primeiro dia.",
+          "source": "github.com/SII-zwSun/HammingMark"
+        },
+        {
+          "title": "Openloss: 172 LLMs base open-weight medidos por compressão",
+          "body": "Show HN de ontem: benchmark que ranqueia 172 modelos base open-weight pela capacidade de compressão de texto, sem prompt e sem few-shot.",
+          "source": "openloss.com"
+        },
+        {
+          "title": "Refactory: refactor de TypeScript com prova de comportamento em Lean 4",
+          "body": "Show HN: refatorações de TypeScript verificadas formalmente. Cada mudança vem com prova Lean 4 de que o comportamento foi preservado.",
+          "source": "refactory.uriv.me"
+        },
+        {
+          "title": "Mx: coordenação de coding agents rodando em paralelo",
+          "body": "Show HN: orquestra múltiplos coding agents trabalhando em paralelo no mesmo código, com divisão de tarefas, isolamento e merge.",
+          "source": "github.com/robinsadeghpour/mx-agents"
+        },
+        {
+          "title": "inkpad: notepad de e-paper de bolso montado com ajuda do agente",
+          "body": "Firmware, case 3D-impressa e guias para o Waveshare ESP32-S3 ePaper de 3,97 polegadas: um notepad de bolso cujo projeto é executável por agente de IA. Tem 23 estrelas.",
+          "source": "github.com/werther41/inkpad"
+        },
+        {
+          "title": "warp-stt: reconhecimento de fala de 16 MB rodando no browser",
+          "body": "Show HN de hoje: STT completo em 16 MB de WebAssembly, rodando local no browser sem servidor nenhum.",
+          "source": "chuanqisun.github.io/warp-stt"
+        },
+        {
+          "title": "vaxllm: inferência de LLM num VAX",
+          "body": "Show HN: LLM rodando num VAX, o mainframe vintage da DEC. O repo documenta o que dá pra espremer de hardware de décadas atrás.",
+          "source": "github.com/dboreham/vaxllm"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "Skill como produto virou o formato que mais puxa audiência no GitHub: conhecimento curado e executável valendo mais que framework genérico. No fundo técnico, verificação formal entrando no refactor e benchmark por compressão escapando da contaminação. E a onda local avança, com STT de 16 MB no browser e LLM até em mainframe vintage."
+        }
+      ]
+    },
+    {
       "id": "ia-2026-12-31",
       "date": "2026-12-31",
       "hook": "Panorama IA de 31 de dezembro",
