@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-31-19h33",
+      "date": "2026-12-31",
+      "time": "19h33",
+      "hook": "O ano termina com o bitcoin subindo sem pressa: desde o fim da tarde, ganhou quase 1% em passos curtos e chegou a US$ 49,5 mil, ainda na metade de baixo da região de 24h. O saldo das últimas 24 horas virou levemente negativo, em -0,12%.",
+      "caption": "A alta existe, mas ainda é tímida demais para convencer.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-31-19h33",
+      "link": "https://xbtc.aronpc.dev/#2026-12-31-19h33",
+      "slides": [
+        {
+          "title": "Alta devagar, sem ninguém empurrando",
+          "body": "A alta existe, mas ainda é tímida demais para convencer."
+        },
+        {
+          "title": "US$ 49,5 mil",
+          "body": "Δ1h +0,26% · Δ24h -0,12% · BTC movimentou US$ 1,4 bi em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Leitura 19h33: preço na metade de baixo da região de 24h, de 48,9 a 51,7 mil · funding -0,003%, L/S 1,92 e open interest de 116,6 mil BTC · o lado da queda paga para continuar e ainda não colheu resultado"
+        },
+        {
+          "title": "Um por cento separa o preço dos 50 mil",
+          "body": "O teto imediato é 50,0 mil (+1,0%), com 50,5 mil na sequência · o chão é 48,5 mil (-2,1%) e, abaixo dele, o número seguinte é 48,0 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 20h33"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-16h31",
       "date": "2026-12-31",
       "time": "16h31",
