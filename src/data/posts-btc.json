@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-31-16h31",
+      "date": "2026-12-31",
+      "time": "16h31",
+      "hook": "Três horas depois do solavanco de 2,4% que derrubou o bitcoin aos 49 mil, a venda não encontrou seguidores: o preço segue a US$ 49,2 mil e a leitura das 16h31 voltou a apontar alta. O dia ainda está positivo em 2%.",
+      "caption": "O preço segue na parte de baixo da faixa de 24h, sem sinal de aceleração para qualquer lado.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-31-16h31",
+      "link": "https://xbtc.aronpc.dev/#2026-12-31-16h31",
+      "slides": [
+        {
+          "title": "A queda da tarde não vingou",
+          "body": "O preço segue na parte de baixo da faixa de 24h, sem sinal de aceleração para qualquer lado."
+        },
+        {
+          "title": "US$ 49,2 mil",
+          "body": "Δ1h +0,23% · Δ24h +2,00% · volume global de cripto em 24h: US$ 75,3 bilhões (CoinGecko)",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "ALTA",
+          "body": "Leitura 16h31: o repique da tarde segurou os 49 mil · funding +0,001%, L/S 1,79 e open interest de 117,1 mil BTC · equilíbrio no posicionamento, sem extremo"
+        },
+        {
+          "title": "50 mil é o próximo obstáculo",
+          "body": "Romper 50,0 mil (+1,7%) aponta 50,5 mil · abaixo de 48,0 mil (-2,4%), a próxima parada é 47,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 17h31"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-13h33",
       "date": "2026-12-31",
       "time": "13h33",
