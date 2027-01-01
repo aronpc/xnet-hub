@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-03h30",
+      "date": "2027-01-01",
+      "time": "03h30",
+      "hook": "A queda da madrugada esbarrou num mercado que não quis acompanhar: na leitura das 03h30 o bitcoin oscila em 49,3 mil dólares e o quadro retomou o terreno neutro. As apostas de alta voltaram a se amontoar nas contas de futuros, dessa vez sem pagar nada por isso, e o medo do mercado segue estacionado no extremo da régua.",
+      "caption": "Preço em 49,3 mil dólares, colado na linha de 49,5 mil, teto das últimas horas.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-03h30",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-03h30",
+      "slides": [
+        {
+          "title": "A queda ficou pela metade",
+          "body": "Preço em 49,3 mil dólares, colado na linha de 49,5 mil, teto das últimas horas."
+        },
+        {
+          "title": "US$ 49,3 mil",
+          "body": "Δ1h +0,28% · Δ24h -3,69% · US$ 1,1 bi negociados em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda ensaiada não teve sequência e o dia segue sem direção · Smart Money: funding +0,001% e L/S 1,89, apostas de alta acumuladas nas contas e o aluguel delas zerado"
+        },
+        {
+          "title": "O teto de 49,5 mil decide o turno",
+          "body": "Acima dele o próximo número é 50,0 mil · abaixo do suporte, 48,0 mil · Resistência em 49,5 mil (+0,5%) · Suporte em 48,5 mil (-1,5%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 04h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-01h31",
       "date": "2027-01-01",
       "time": "01h31",
