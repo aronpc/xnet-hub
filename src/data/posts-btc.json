@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-13h32",
+      "date": "2027-01-01",
+      "time": "13h32",
+      "hook": "O recuo da manhã perdeu a força: bitcoin a 49,1 mil dólares na leitura das 13h32, de volta ao centro da faixa do dia. O saldo de 24 horas encolheu a -0,32% e o volume só diminui.",
+      "caption": "49,1 mil dólares · dia em -0,32% · no meio do corredor de 24h.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-13h32",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-13h32",
+      "slides": [
+        {
+          "title": "A queda do feriado não passou da metade",
+          "body": "49,1 mil dólares · dia em -0,32% · no meio do corredor de 24h."
+        },
+        {
+          "title": "US$ 49,1 mil",
+          "body": "Δ1h +0,35% · Δ24h -0,32% · US$ 697 mi em 24h (Binance), volume em queda desde a manhã",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Preço no meio da faixa e dia quase plano · Smart Money: funding +0,002% e L/S 1,93, com 119,2 mil BTC em contratos abertos · quase o dobro de contas na alta para cada uma na baixa, inclinação que o relatório lê como risco de nova pressão",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "De um lado 48,5 mil, do outro 50,0 mil",
+          "body": "Piso 48,5 mil (-1,3%) · Teto 50,0 mil (+1,8%) · passar dos 50,0 mil aponta 50,5 mil · perder os 48,5 mil aponta 48,0 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 14h30 sai em breve."
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-12h31",
       "date": "2027-01-01",
       "time": "12h31",
