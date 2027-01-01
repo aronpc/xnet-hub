@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-04h31",
+      "date": "2027-01-01",
+      "time": "04h31",
+      "hook": "A leitura das 04h31 desfez o empate da madrugada: o relatório voltou a pender para baixo, com o bitcoin em 49,3 mil dólares, no fundo da faixa das últimas 24 horas. As apostas de alta seguem lotadas nas contas de futuros, no lado oposto ao da leitura, num preço que quase não se mexeu na última hora.",
+      "caption": "Preço em 49,3 mil dólares, perto do fundo da faixa de 48,9 a 51,3 mil das últimas 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-04h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-04h31",
+      "slides": [
+        {
+          "title": "Uma hora de equilíbrio, e o pêndulo desceu",
+          "body": "Preço em 49,3 mil dólares, perto do fundo da faixa de 48,9 a 51,3 mil das últimas 24 horas."
+        },
+        {
+          "title": "US$ 49,3 mil",
+          "body": "Δ1h +0,07% · Δ24h -3,51% · US$ 1,0 bi movimentados em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O repique não vingou e a hora devolveu o peso ao lado de baixo · Smart Money: funding +0,001% e L/S 1,91, apostas de alta de volta ao nível da virada do ano"
+        },
+        {
+          "title": "O teste da madrugada é a linha de 48,5 mil",
+          "body": "Abaixo dela, a conversa vai a 48,0 mil · acima do teto de 49,5 mil, 50,0 mil · Suporte 48,5 mil (-1,6%) · Resistência 49,5 mil (+0,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 05h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-03h30",
       "date": "2027-01-01",
       "time": "03h30",
