@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-17h30",
+      "date": "2027-01-01",
+      "time": "17h30",
+      "hook": "O repique do meio do dia não segurou: bitcoin a 48,9 mil dólares na leitura das 17h30, de volta à região onde o almoço terminou. A tarde foi um declive manso, e o índice de medo e ganância segue no extremo, em 19.",
+      "caption": "48,9 mil dólares · dia em -0,69% · a um passo de 48,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-17h30",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-17h30",
+      "slides": [
+        {
+          "title": "Segunda visita ao limite de baixo",
+          "body": "48,9 mil dólares · dia em -0,69% · a um passo de 48,5 mil."
+        },
+        {
+          "title": "US$ 48,9 mil",
+          "body": "Δ1h -0,29% · Δ24h -0,69% · US$ 626 mi em 24h (Binance), bem mais leve que a manhã.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O preço passou a tarde perdendo terreno, do 49,2 mil das 14h até o chão da faixa de 24h · Smart Money: funding +0,001% e L/S 1,94, com 119,1 mil BTC em contratos abertos · a fileira na subida é quase o dobro da de queda e cresceu desde o almoço: muita gente esperando alta num mercado que não subiu.",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "O teto desceu para 49,5 mil",
+          "body": "Borda inferior 48,5 mil (-0,9%) · borda superior 49,5 mil (+1,2%) · acima de 49,5 mil, 50,0 mil fica na frente · abaixo de 48,5 mil, a próxima parada é 48,0 mil.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 18h30 sai em breve."
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-13h32",
       "date": "2027-01-01",
       "time": "13h32",
