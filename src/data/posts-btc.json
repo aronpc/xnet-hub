@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-12h31",
+      "date": "2027-01-01",
+      "time": "12h31",
+      "hook": "O ano mal começou e o dia já acumula -3%: bitcoin a 48,9 mil dólares na leitura das 12h31, a menos de 1% do 48,5 mil, o número de baixo que o mercado vigia desde a manhã.",
+      "caption": "48,9 mil dólares · dia em -3,00% · a menos de 1% do 48,5 mil.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-12h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-12h31",
+      "slides": [
+        {
+          "title": "Primeiro dia do ano no vermelho",
+          "body": "48,9 mil dólares · dia em -3,00% · a menos de 1% do 48,5 mil."
+        },
+        {
+          "title": "US$ 48,9 mil",
+          "body": "Δ1h -0,58% · Δ24h -3,00% · US$ 779 mi em 24h (Binance), volume menor que o da manhã.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "A queda acelerou: -0,58% só na última hora · Smart Money: funding +0,002% e L/S 1,90, com 118,8 mil BTC em contratos abertos · para cada conta na baixa há quase duas na alta, concentração que o relatório lê como mais pressão pela frente.",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "O número do dia é 48,5 mil",
+          "body": "Borda inferior 48,5 mil (-0,9%) · borda superior 50,0 mil (+2,2%) · acima de 50,0 mil vem 50,5 mil · abaixo de 48,5 mil, 48,0 mil.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 13h30 sai em breve."
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-09h34",
       "date": "2027-01-01",
       "time": "09h34",
