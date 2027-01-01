@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-00h31",
+      "date": "2027-01-01",
+      "time": "00h31",
+      "hook": "A primeira leitura de 2027 pega o bitcoin em 49,3 mil dólares, com a queda do dia perdendo fôlego: o saldo de 24 horas aliviou para -3,02% e o quadro deixou de apontar queda. Quem apostou contra o preço segue pagando juros, à espera de um movimento que não chegou.",
+      "caption": "Preço em 49,3 mil dólares, no andar de baixo da região de 48,9 a 51,5 mil percorrida nas últimas 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-00h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-00h31",
+      "slides": [
+        {
+          "title": "O ano abre onde 2026 parou",
+          "body": "Preço em 49,3 mil dólares, no andar de baixo da região de 48,9 a 51,5 mil percorrida nas últimas 24 horas."
+        },
+        {
+          "title": "US$ 49,3 mil",
+          "body": "Δ1h +0,20% · Δ24h -3,02% · volume de US$ 1,1 bi em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda desacelerou e o preço não deixou a faixa do dia · Smart Money: funding -0,004% e L/S 1,91, seguir contra o preço custa juros e o repique segue só no papel"
+        },
+        {
+          "title": "Passar de 49,5 mil põe 50,0 mil na mesa",
+          "body": "Resistência em 49,5 mil (+0,4%) · Suporte em 48,5 mil (-1,6%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 01h31 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-22h32",
       "date": "2026-12-31",
       "time": "22h32",
