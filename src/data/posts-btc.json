@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2026-12-31-20h30",
+      "date": "2026-12-31",
+      "time": "20h30",
+      "hook": "A última noite do ano começa sem festa para o bitcoin: a recuperação tímida do fim da tarde se desfez, o preço voltou aos 49,2 mil dólares e a leitura das 20h30 marcou queda pela segunda vez no dia. Nas últimas 24 horas, o saldo piorou para -1,05%.",
+      "caption": "O mercado entra na virada do ano sem convicção, com o preço devolvido à parte baixa da faixa de 24h.\n\nLeia: https://xbtc.aronpc.dev/#2026-12-31-20h30",
+      "link": "https://xbtc.aronpc.dev/#2026-12-31-20h30",
+      "slides": [
+        {
+          "title": "A recuperação se desfez antes da virada",
+          "body": "O mercado entra na virada do ano sem convicção, com o preço devolvido à parte baixa da faixa de 24h."
+        },
+        {
+          "title": "US$ 49,2 mil",
+          "body": "Δ1h -0,57% · Δ24h -1,05% · BTC movimentou US$ 1,4 bi em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Leitura 20h30: preço no terço inferior da região de 24h, de 48,9 a 51,7 mil · Smart Money: funding -0,003% + L/S 1,95 e open interest de 116,4 mil BTC · quem aposta na queda segue pagando para ficar, sem resultado até agora"
+        },
+        {
+          "title": "O ano termina dentro da mesma faixa",
+          "body": "A região vai de 48,9 a 51,7 mil · passar de 50,0 mil (+1,6%) abre caminho para 50,5 mil · abaixo de 48,5 mil (-1,5%), a próxima referência é 48,0 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai perto das 21h30"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-19h33",
       "date": "2026-12-31",
       "time": "19h33",
