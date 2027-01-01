@@ -2,6 +2,68 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2027-01-01",
+      "date": "2027-01-01",
+      "hook": "Projetos e repos de IA de 1º de janeiro",
+      "caption": "A onda do dia é ferramenta que já nasce pronta para agente: um emulador de engenharia reversa dirigível por código, um auditor de site para crawlers de IA e um diff que confronta o que você pediu com o que o agente mudou. O DHH entra na lista com um CLI de casa inteligente, e o STT do Telegram roda até num microcontrolador de US$ 15.\n\nLeia: https://xnews.aronpc.dev/#projetos-2027-01-01",
+      "link": "https://xnews.aronpc.dev/#projetos-2027-01-01",
+      "slides": [
+        {
+          "title": "Projetos e repos de IA de 1º de janeiro",
+          "body": "A onda do dia é ferramenta que já nasce pronta para agente: um emulador de engenharia reversa dirigível por código, um auditor de site para crawlers de IA e um diff que confronta o que você pediu com o que o agente mudou. O DHH entra na lista com um CLI de casa inteligente, e o STT do Telegram roda até num microcontrolador de US$ 15."
+        },
+        {
+          "title": "voicedive: 2 MB em Swift controlam o Mac e os seus agentes",
+          "body": "O voicedive, um OpenAI SkyDive open-source escrito em Swift puro, tem uns 2 MB e controla o Mac por voz, dirigindo agentes de IA e apps como WeChat e Feishu sem runtime de nuvem.",
+          "source": "github.com/KinGao294/voicedive"
+        },
+        {
+          "title": "hctl: hub de casa inteligente num binário só, na Tailscale",
+          "body": "O DHH lançou o hctl, CLI Go single-binary que expõe o controle de casa inteligente via hub próprio rodando na rede Tailscale, feito para consumo por agentes de código.",
+          "source": "github.com/dhh/hctl"
+        },
+        {
+          "title": "Open Game Master: servidor de D&D com mestre de IA",
+          "body": "Servidor self-hosted de RPG de mesa com um dungeon master de IA. Fez 25 pontos e 17 comentários no HN nas primeiras horas.",
+          "source": "opengamemaster.com"
+        },
+        {
+          "title": "Telegram abre o TinyASR: 75 línguas em pacotes de 30 a 38 MiB",
+          "body": "O TinyASR do Telegram chegou open-source em Apache 2.0, com um pacote por idioma de 30 a 38 MiB e WER de 7,77% em inglês. Um Show HN independente já o rodou num ESP32 de US$ 15.",
+          "source": "github.com/Brisk4t/TinyASR-Mosaico"
+        },
+        {
+          "title": "pretend: emulador de engenharia reversa feito para agentes",
+          "body": "O pretend é um emulador desenhado explicitamente para agentes, com engenharia reversa de binários dirigível por agente de código.",
+          "source": "github.com/0x90sh/pretend"
+        },
+        {
+          "title": "SilentDiff audita o que o agente mudou contra o que você pediu",
+          "body": "Show HN do SilentDiff: mostra o diff entre o que foi pedido ao coding agent e o que ele de fato alterou no repositório.",
+          "source": "cozec.github.io/silentdiff"
+        },
+        {
+          "title": "Helios ADE: todos os coding agents num único chat",
+          "body": "O Helios ADE reúne Claude, Codex, Gemini e afins numa conversa só, com sessões que acompanham você entre máquinas.",
+          "source": "github.com/viditvidit/helios-ade"
+        },
+        {
+          "title": "Cookbook de controle fino de vídeo pelo seu agente",
+          "body": "Receitas training-free para controle explícito de geração de vídeo: desenhar trajetórias e câmeras que o vídeo obedece.",
+          "source": "github.com/haoz19/agentic-video-control-cookbook"
+        },
+        {
+          "title": "agent-web-ranker: seu site está pronto para crawler de IA?",
+          "body": "CLI zero-dependency que audita se um site está pronto para crawlers de IA, descoberta via MCP e GEO, a generative engine optimization.",
+          "source": "github.com/fritzpaz/agent-web-ranker"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A ferramenta nova já nasce pronta para o agente que vai usá-la, do emulador ao auditor de site. O binário local voltou com nome próprio: hctl, TinyASR e voicedive dispensam a nuvem. E a auditoria do que o agente fez contra o que você pediu virou produto em vez de tarefa manual."
+        }
+      ]
+    },
+    {
       "id": "ia-2027-01-01",
       "date": "2027-01-01",
       "hook": "Panorama IA de 1º de janeiro",
