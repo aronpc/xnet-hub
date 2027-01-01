@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-01h31",
+      "date": "2027-01-01",
+      "time": "01h31",
+      "hook": "A estabilidade apontada na virada do ano durou pouco: a leitura das 01h31 voltou à queda, com o bitcoin em 49,2 mil dólares e o saldo de 24 horas em -3,68%. As apostas contra perderam um pouco da força na última hora, de 1,91 para 1,88, e isso ainda não apareceu no preço.",
+      "caption": "Preço em 49,2 mil dólares, no limite de baixo da faixa de 48,9 a 51,5 mil percorrida nas últimas 24 horas.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-01h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-01h31",
+      "slides": [
+        {
+          "title": "A trégua durou uma hora",
+          "body": "Preço em 49,2 mil dólares, no limite de baixo da faixa de 48,9 a 51,5 mil percorrida nas últimas 24 horas."
+        },
+        {
+          "title": "US$ 49,2 mil",
+          "body": "Δ1h -0,19% · Δ24h -3,68% · volume de US$ 1,1 bi em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O preço continua no limite de baixo da faixa, com o saldo do dia em queda · Smart Money: funding -0,003% e L/S 1,88, proporção de apostas contra em leve recuo"
+        },
+        {
+          "title": "Entre 49,5 e 48,5 mil",
+          "body": "Resistência em 49,5 mil (+0,6%) · Suporte em 48,5 mil (-1,4%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 02h31 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-00h31",
       "date": "2027-01-01",
       "time": "00h31",
