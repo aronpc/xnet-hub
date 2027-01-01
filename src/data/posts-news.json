@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2027-01-01",
+      "date": "2027-01-01",
+      "hook": "Skills e MCP de 1º de janeiro",
+      "caption": "A skill economy começa o ano no acabamento: o terceiro hit anti-slop em uma semana, a onda chegando ao japonês e o criador do GitLens distribuindo ferramenta como skill portátil. No lado dos MCP, a escuta de áudio local roda em laptop de seis anos com 6 GB de RAM.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2027-01-01",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2027-01-01",
+      "slides": [
+        {
+          "title": "Skills e MCP de 1º de janeiro",
+          "body": "A skill economy começa o ano no acabamento: o terceiro hit anti-slop em uma semana, a onda chegando ao japonês e o criador do GitLens distribuindo ferramenta como skill portátil. No lado dos MCP, a escuta de áudio local roda em laptop de seis anos com 6 GB de RAM."
+        },
+        {
+          "title": "unslop-dashboard: skill que tira a cara de IA do dashboard",
+          "body": "Skill do Claude que retrabalha um dashboard vibecoded até ficar com aparência de design profissional. Fez 354 estrelas em cerca de dois dias.",
+          "source": "github.com/yasirnoori/unslop-dashboard"
+        },
+        {
+          "title": "A onda anti-slop chega ao japonês",
+          "body": "Skill independente que reescreve o que chamam de japonês com cheiro de IA em texto natural e legível.",
+          "source": "github.com/ds-consultants/anti-ai-writing-ja"
+        },
+        {
+          "title": "dream-annual-report: o seu ano com a IA vira relatório anual",
+          "body": "Skill que usa o histórico real de conversas com a IA para gerar um annual report ilustrado e paginável do seu ano.",
+          "source": "github.com/Saekisui/dream-annual-report"
+        },
+        {
+          "title": "Criador do GitLens publica code review como skill portátil",
+          "body": "O eamodio, autor do GitLens, lançou uma skill de code review multiângulo, com plugin Antigravity modelado no Claude Code.",
+          "source": "github.com/eamodio/code-review-skill"
+        },
+        {
+          "title": "MCP Bridge: agentes usam o seu Chrome, só onde você permitir",
+          "body": "Extensão Chrome que dá a agentes de IA acesso ao navegador real, com allowlist explícita de sites.",
+          "source": {
+            "label": "Chrome Web Store — 31 dez",
+            "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain"
+          }
+        },
+        {
+          "title": "oreille-mcp: Claude ganha ouvidos num laptop de 6 anos",
+          "body": "Show HN do oreille-mcp, servidor MCP de escuta de áudio local rodando em hardware antigo e fraco, um laptop de seis anos com 6 GB de RAM.",
+          "source": "github.com/ryman-dev/oreille-mcp"
+        },
+        {
+          "title": "Microkernel MCP neuro-simbólico reivindica 100% de compliance",
+          "body": "Show HN de microkernel MCP neuro-simbólico que reporta 100% de aderência a regras usando um modelo local de 14B. O número é claim do autor e ainda precisa de confirmação.",
+          "source": "github.com/1timnightingale/neuroSymbolic"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O acabamento virou produto: anti-slop por idioma e por ofício, agora como checklist instalável. O MCP desceu para o hardware que já existe em casa, do laptop velho ao microcontrolador. E autor de ferramenta consagrada passou a distribuir trabalho como skill portátil. A skill economy está cuidando do que o modelo ainda deixa feio."
+        }
+      ]
+    },
+    {
       "id": "projetos-2027-01-01",
       "date": "2027-01-01",
       "hook": "Projetos e repos de IA de 1º de janeiro",
