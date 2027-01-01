@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-09h34",
+      "date": "2027-01-01",
+      "time": "09h34",
+      "hook": "A leitura das 09h34 trocou o neutro por viés de queda: bitcoin a 49,4 mil dólares, no ponto mais baixo da faixa das últimas 24 horas, com o dia perto de -3%. O detalhe é quem está dentro: quase duas contas na alta para cada uma na baixa, um posicionamento que não custa nada para manter.",
+      "caption": "49,4 mil dólares, no ponto mais baixo da faixa de 24h, com o dia em -2,96%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-09h34",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-09h34",
+      "slides": [
+        {
+          "title": "Queda com a casa cheia",
+          "body": "49,4 mil dólares, no ponto mais baixo da faixa de 24h, com o dia em -2,96%."
+        },
+        {
+          "title": "US$ 49,4 mil",
+          "body": "Δ1h -0,26% · Δ24h -2,96% · US$ 904 mi em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Dia em -2,96%, com a última hora devendo -0,26% · Smart Money: funding +0,000% e L/S 1,92, com 116,7 mil BTC em contratos abertos · o relatório lê essa concentração na alta como combustível para mais pressão",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "O teto de referência agora é 50,0 mil",
+          "body": "Acima de 50,0 mil, o número seguinte é 50,5 mil · abaixo de 48,5 mil, o próximo é 48,0 mil · Suporte 48,5 mil (-1,8%) · Resistência 50,0 mil (+1,2%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 10h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-05h31",
       "date": "2027-01-01",
       "time": "05h31",
