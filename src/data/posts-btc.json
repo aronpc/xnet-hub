@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-05h31",
+      "date": "2027-01-01",
+      "time": "05h31",
+      "hook": "A manhã chega e o bitcoin segue sem escolher lado: na leitura das 05h31 o preço está em 49,4 mil dólares, outra vez na porta da linha de 49,5 mil, e o relatório voltou a marcar LATERAL. O movimento de baixa da hora anterior evaporou sem alcançar número novo.",
+      "caption": "Preço em 49,4 mil dólares, com o saldo de 24 horas em -3,4%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-05h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-05h31",
+      "slides": [
+        {
+          "title": "Em cima do muro desde a virada",
+          "body": "Preço em 49,4 mil dólares, com o saldo de 24 horas em -3,4%."
+        },
+        {
+          "title": "US$ 49,4 mil",
+          "body": "Δ1h +0,18% · Δ24h -3,40% · US$ 1,0 bi em 24h (Binance)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A hora de pressão vendedora não deixou sequela e a faixa segue de pé · Smart Money: funding +0,000% e L/S 1,90, com 115,7 mil BTC em contratos abertos · as contas continuam inclinadas para a alta, por um custo quase zero"
+        },
+        {
+          "title": "O primeiro número do dia é 49,5 mil",
+          "body": "Do lado de cima, o número seguinte é 50,0 mil · do lado de baixo, 48,0 mil · Suporte 48,5 mil (-1,8%) · Resistência 49,5 mil (+0,3%)",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 06h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-04h31",
       "date": "2027-01-01",
       "time": "04h31",
