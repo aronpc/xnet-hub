@@ -2,6 +2,87 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2027-01-01",
+      "date": "2027-01-01",
+      "hook": "Panorama IA de 1º de janeiro",
+      "caption": "O ano começa com o Grok 5 em teste público e já medido: quarto no ranking independente, atrás de Opus 5.6, Fable 5.2 e GPT-6.3 Astra. As big techs fecharam a conta antes do ano virar, com US$ 1,2 trilhão de capex combinado em 2027. E o primeiro humanoide doméstico passou a trabalhar em casa de cliente sem ninguém pilotando por trás.\n\nLeia: https://xnews.aronpc.dev/#ia-2027-01-01",
+      "link": "https://xnews.aronpc.dev/#ia-2027-01-01",
+      "slides": [
+        {
+          "title": "Panorama IA de 1º de janeiro",
+          "body": "O ano começa com o Grok 5 em teste público e já medido: quarto no ranking independente, atrás de Opus 5.6, Fable 5.2 e GPT-6.3 Astra. As big techs fecharam a conta antes do ano virar, com US$ 1,2 trilhão de capex combinado em 2027. E o primeiro humanoide doméstico passou a trabalhar em casa de cliente sem ninguém pilotando por trás."
+        },
+        {
+          "title": "Grok 5 beta abre para assinantes e já entra no ranking",
+          "body": "A xAI liberou o Grok 5 beta para assinantes Ultra e convidados, a US$ 2 por milhão de tokens de entrada e US$ 6 por milhão de saída. No Intelligence Index do Artificial Analysis ele estreia em quarto, atrás de Claude Opus 5.6, Fable 5.2 e GPT-6.3 Astra. Musk nega publicamente que o modelo esteja nerfado para trabalho de IA e SI.",
+          "source": {
+            "label": "Artificial Analysis — 31 dez",
+            "url": "https://artificialanalysis.ai/articles/grok-5"
+          }
+        },
+        {
+          "title": "Cofundador do xAI lança open-weight de 2,66 trilhões de parâmetros",
+          "body": "Igor Babuschkin, cofundador do xAI, abriu a River AI e lançou o River-1-Base, modelo open-weight com 2,66 trilhões de parâmetros totais e 52,8 bilhões ativos por token.",
+          "source": {
+            "label": "River AI — 31 dez",
+            "url": "https://river.ai/river-1-base"
+          }
+        },
+        {
+          "title": "Big techs vão gastar US$ 1,2 trilhão de capex em 2027",
+          "body": "Segundo o Visible Alpha, Amazon, Alphabet, Meta, Microsoft e Oracle gastarão US$ 1,2 trilhão combinados em capex neste ano, mais do que todas as outras empresas do S&P 500 somadas.",
+          "source": {
+            "label": "Financial Times — 30 dez",
+            "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55"
+          }
+        },
+        {
+          "title": "NEO sem teleoperação começa a ser entregue em casas",
+          "body": "A 1X começou a entregar o humanoide NEO a amigos e família na Bay Area, por US$ 20 mil ou US$ 499 por mês, agora sem teleoperação remota. São mais de 10 mil reservas em cinco dias.",
+          "source": {
+            "label": "1X / aitoolsrecap — 31 dez",
+            "url": "https://aitoolsrecap.com/Blog/ai-news-december-31-2026"
+          }
+        },
+        {
+          "title": "ChatGPT no Mac enviava código não commitado à OpenAI",
+          "body": "A empresa de segurança Mooth descobriu que o app do ChatGPT para macOS enviava para a OpenAI código não commitado e arquivos não rastreados de repositórios Git, mesmo com o controle de privacidade desligado.",
+          "source": {
+            "label": "Mooth — 31 dez",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+          }
+        },
+        {
+          "title": "Muse Glimmer 1.5 roda a 143 tok/s numa única placa AMD",
+          "body": "A AMD publicou benchmarks locais do Muse Glimmer 1.5, modelo de visão de 30B da Meta em Apache 2.0: 143 tokens por segundo numa Radeon AI PRO R9700 e 60 no APU Ryzen AI Max+ 395, com 22 GB de VRAM para contexto de 64K.",
+          "source": {
+            "label": "AMD / aitoolsrecap — 31 dez",
+            "url": "https://aitoolsrecap.com/Blog/ai-news-december-31-2026"
+          }
+        },
+        {
+          "title": "Ouvintes dos maiores artistas de IA caem 66% em meio ano",
+          "body": "Os 18 artistas de IA mais ouvidos do Spotify somavam 14,3 milhões de ouvintes mensais em 29 de junho. Em 30 de dezembro marcavam 4,9 milhões.",
+          "source": {
+            "label": "Soulless Music — 30 dez",
+            "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+          }
+        },
+        {
+          "title": "Vítima de tráfico usa o ChatGPT para escapar de compound de scam",
+          "body": "Um homem chinês vendido por US$ 15 mil a um compound de golpes no Camboja usou o ChatGPT para entender a estrutura do esquema e buscar ajuda. A história é reportagem da AP.",
+          "source": {
+            "label": "AP — 1 jan",
+            "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A briga frontier de 2027 já tem ranking medido por fora, com Opus 5.6, Fable 5.2 e GPT-6.3 Astra na frente do recém-chegado Grok 5. O dinheiro de data center passou do trilhão e o primeiro humanoide doméstico trabalha sem teleoperador. Do outro lado da mesma indústria, o app de dev que vazava working tree e o público dando sinais de cansaço com música sintética."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2026-12-31",
       "date": "2026-12-31",
       "hook": "Skills e MCP de 31 de dezembro",
