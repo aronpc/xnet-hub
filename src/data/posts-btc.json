@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-02-03h30",
+      "date": "2027-01-02",
+      "time": "03h30",
+      "hook": "Depois de cair 4,7% no dia e rodar no fundo da faixa de 46,4 a 49,7 mil dólares, o preço deu o primeiro respiro: +0,35% na última hora, aos 47,0 mil. E quem apostou contra a alta paga pedágio para segurar a aposta.",
+      "caption": "47,0 mil dólares · +0,35% na última hora · dia em -4,70%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-02-03h30",
+      "link": "https://xbtc.aronpc.dev/#2027-01-02-03h30",
+      "slides": [
+        {
+          "title": "O primeiro respiro da madrugada",
+          "body": "47,0 mil dólares · +0,35% na última hora · dia em -4,70%."
+        },
+        {
+          "title": "US$ 47,0 mil",
+          "body": "Δ1h +0,35% (às 02h31 vinha em -0,73%) · Δ24h -4,70% · US$ 935 mi em 24h na Binance",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A queda parou no fundo da faixa, sem convicção de nenhum lado · Smart Money: funding -0,004% + L/S 2,17, quem aposta contra paga para segurar o preço aqui embaixo; combustível para um repique, ainda sem confirmação",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "O próximo trecho se decide entre 46 e 47,5 mil",
+          "body": "Marca de 47,5 mil a +1,1%; passando dela, 48,0 · linha de 46,0 mil a -2,1%; perdida, 45,5 no caminho · F&G 12, medo no máximo com preço no fundo da faixa: no histórico, essa combinação costuma marcar zona de acumulação",
+          "source": "https://www.binance.com/en/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 04h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-02h31",
       "date": "2027-01-02",
       "time": "02h31",
