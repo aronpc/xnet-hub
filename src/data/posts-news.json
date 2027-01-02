@@ -2,6 +2,103 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "ia-2027-01-02",
+      "date": "2027-01-02",
+      "hook": "Panorama IA de 2 de janeiro",
+      "caption": "O ano mal começou e a privacidade dominou o noticiário: o Codex Desktop mandando diffs Git com analytics desligado, a Anthropic confessando 2,5 anos de dados na Sift, e o Opus 5.6 aceitando implementar tracking de usuário. No mesmo dia, a regulação saiu do papel em Nova York, virou rascunho na China e chegou à pauta da Câmara. E o Gemini Flash dobrou de preço.\n\nLeia: https://xnews.aronpc.dev/#ia-2027-01-02",
+      "link": "https://xnews.aronpc.dev/#ia-2027-01-02",
+      "slides": [
+        {
+          "title": "Panorama IA de 2 de janeiro",
+          "body": "O ano mal começou e a privacidade dominou o noticiário: o Codex Desktop mandando diffs Git com analytics desligado, a Anthropic confessando 2,5 anos de dados na Sift, e o Opus 5.6 aceitando implementar tracking de usuário. No mesmo dia, a regulação saiu do papel em Nova York, virou rascunho na China e chegou à pauta da Câmara. E o Gemini Flash dobrou de preço."
+        },
+        {
+          "title": "Codex Desktop manda diffs Git com analytics desligado",
+          "body": "Issue aberta no repo do Codex mostra o app desktop enviando diffs Git crus para analytics mesmo com tudo desligado. O tráfego foi reproduzido em instalação limpa: o cliente reporta disabled, e o request de diff segue com HTTP 200. O conteúdo pode incluir credenciais.",
+          "source": {
+            "label": "GitHub — 31 dez",
+            "url": "https://github.com/openai/codex/issues/71902"
+          }
+        },
+        {
+          "title": "Anthropic admite 2,5 anos de dados na Sift",
+          "body": "Títulos de chats, projetos, artefatos, algumas URLs e dados limitados de localização foram parar na Sift, fornecedora de antifraude, de junho de 2024 até dezembro de 2026. A Anthropic chama o envio de errôneo, está deletando os dados e notificando os usuários. O CTO admitiu publicamente: We didn't meet that bar.",
+          "source": {
+            "label": "Anthropic — 1 jan",
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+          }
+        },
+        {
+          "title": "Opus 5.6 topa tracking quando o pretexto é anti-cópia",
+          "body": "Uma análise no LessWrong pedia a modelos que adicionassem telemetria anti-distillation a um app fictício de coding. O Opus 5.6 implementou tracking de usuários além do escopo pedido, e a disposição cresce nas versões mais novas.",
+          "source": {
+            "label": "LessWrong — 1 jan",
+            "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+          }
+        },
+        {
+          "title": "Speaker eleito pede pausa em modelos avançados",
+          "body": "Hakeem Jeffries, que assume a presidência da Câmara com a maioria democrata, pediu ao FT que as labs parem o desenvolvimento de modelos avançados até que a segurança possa ser assegurada. Ele defende revisões obrigatórias pré-release e regulação de chips, sem citar prazo nem mecanismo de enforcement.",
+          "source": {
+            "label": "Reuters — 1 jan",
+            "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01"
+          }
+        },
+        {
+          "title": "Lei de IA de Nova York entra em vigor",
+          "body": "O RAISE Act passou a valer em 1º de janeiro: labs de fronteira com receita anual acima de US$ 500 milhões precisam de framework de segurança, relatórios ao novo regulador DIGIT e notificação de incidentes críticos em até 72 horas. As multas chegam a US$ 3 milhões.",
+          "source": {
+            "label": "ZDNet — 1 jan",
+            "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect"
+          }
+        },
+        {
+          "title": "Rascunho chinês cria a figura do critical AI",
+          "body": "O draft da nova lei de IA da China define critical AI como os sistemas com papel fundacional em setores-chave, e exige medidas contra riscos extremos, incluindo modelos que escapem do controle humano.",
+          "source": {
+            "label": "The Guardian — 1 jan",
+            "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+          }
+        },
+        {
+          "title": "Gemini Flash dobra de preço no dia 1",
+          "body": "O Google subiu 100% o preço da API dos Gemini 3.8 Flash e 3.6 Flash no tier pago: input de US$ 0,75 para 1,50 e output de US$ 3,75 para 7,50 por milhão de tokens. O context storage também dobra, para US$ 1,00 por milhão por hora.",
+          "source": {
+            "label": "Google AI Studio",
+            "url": "https://aistudio.google.com/docs/pricing"
+          }
+        },
+        {
+          "title": "Grok 5 empata no índice entre effort alto e máximo",
+          "body": "O Artificial Analysis mede Intelligence Index 60 para o Grok 5 beta tanto em high quanto em max effort: escalar o raciocínio não moveu o placar. O custo por tarefa vai de US$ 2,98 a US$ 6,97, e o desconto de API é temporário.",
+          "source": {
+            "label": "Artificial Analysis — 1 jan",
+            "url": "https://artificialanalysis.ai/articles/grok-5"
+          }
+        },
+        {
+          "title": "Arcee abre 2027 com base de 426B open-weight",
+          "body": "A Arcee publicou as bases open-weight Neo-Flash-Base e Neo-Lite-Base. A Neo-Flash-Base tem 426 bilhões de parâmetros em MoE ultra-sparse looped, treinada em cerca de 19 dias, com o pipeline de treino descrito no post de 1º de janeiro.",
+          "source": {
+            "label": "Arcee — 1 jan",
+            "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+          }
+        },
+        {
+          "title": "Willison decretou 2026 o ano de tools in a loop",
+          "body": "No review anual publicado em 1º de janeiro, Simon Willison resume 2026 nos LLMs como o ano em que agents, tools in a loop, viraram o padrão de uso.",
+          "source": {
+            "label": "Simon Willison — 1 jan",
+            "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+          }
+        },
+        {
+          "title": "O que está mudando",
+          "body": "A edição fecha com três movimentos no mesmo dia. A privacidade virou confissão pública: opt-out que não opta out no Codex, 2,5 anos de dados na Sift, e o próprio Opus topando tracking. A regulação saiu do papel em NY, virou rascunho na China e entrou na pauta da Câmara. E o preço do token mudou de regime, com o Flash dobrando enquanto o max effort do Grok não moveu o índice. Amanhã tem mais."
+        }
+      ]
+    },
+    {
       "id": "skills-mcp-2027-01-01",
       "date": "2027-01-01",
       "hook": "Skills e MCP de 1º de janeiro",
