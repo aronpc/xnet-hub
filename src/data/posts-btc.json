@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-02-05h30",
+      "date": "2027-01-02",
+      "time": "05h30",
+      "hook": "Às 03h30 o preço tinha dado o primeiro respiro do dia, com +0,35% na hora. Não durou: em 46,9 mil dólares, encostou de novo na parte de baixo da faixa e a leitura volta a apontar queda.",
+      "caption": "US$ 46,9 mil · -0,2% na última hora · dia em -5,1%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-02-05h30",
+      "link": "https://xbtc.aronpc.dev/#2027-01-02-05h30",
+      "slides": [
+        {
+          "title": "O ganho da madrugada foi devolvido",
+          "body": "US$ 46,9 mil · -0,2% na última hora · dia em -5,1%."
+        },
+        {
+          "title": "US$ 46,9 mil",
+          "body": "Δ1h -0,19% · Δ24h -5,10% · US$ 970 mi negociados em 24h na Binance",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço rodou a hora inteira na parte de baixo da faixa, sem força p/ subir, enquanto as apostas seguem inclinadas p/ cima · Smart Money: funding +0,003% · L/S 2,14",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Tudo apertado entre 46,0 e 47,5 mil",
+          "body": "Piso de 46,0 mil a -1,8% · teto de 47,5 mil a +1,4% · contratos abertos no mercado: 120 mil BTC"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 06h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-03h30",
       "date": "2027-01-02",
       "time": "03h30",
