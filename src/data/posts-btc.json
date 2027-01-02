@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-02-12h34",
+      "date": "2027-01-02",
+      "time": "12h34",
+      "hook": "A linha de 46,7 mil, que segurava a queda desde o começo da manhã, cedeu ao meio-dia. O preço passou por 46,2 mil, o ponto mais baixo das últimas 24 horas, e tenta se recuperar. Depois de um dia em queda de 5,4%, o medo entre investidores chegou ao extremo: o índice de medo e ganância marcou 12 hoje.",
+      "caption": "US$ 46,8 mil no momento · +0,04% na hora · dia em -5,4%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-02-12h34",
+      "link": "https://xbtc.aronpc.dev/#2027-01-02-12h34",
+      "slides": [
+        {
+          "title": "O dia tem um novo ponto baixo",
+          "body": "US$ 46,8 mil no momento · +0,04% na hora · dia em -5,4%."
+        },
+        {
+          "title": "US$ 46,8 mil",
+          "body": "Δ1h +0,04% · Δ24h -5,4% · US$ 1,00 bi negociados em 24h na Binance",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "BAIXA",
+          "body": "O meio-dia derrubou a linha de 46,7 mil e a recuperação ainda não a alcançou · 68,2% das contas seguem na compra · Smart Money: funding 0,0012% · L/S 2,15",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Entre o fundo de 46,2 mil e a linha de 46,7",
+          "body": "Na Binance o preço roda em ~46,4 mil: o fundo fica a -0,5% e a linha perdida, a +0,6% · contratos abertos: 120,9 mil BTC"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 13h33 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-11h33",
       "date": "2027-01-02",
       "time": "11h33",
