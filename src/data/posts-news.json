@@ -2,6 +2,61 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "skills-mcp-2027-01-02",
+      "date": "2027-01-02",
+      "hook": "Skills e MCP de 2 de janeiro",
+      "caption": "O ano novo do ecossistema começou com patch de segurança nos servers MCP oficiais e com a skill virando produto editorial: páginas com cara de livro, diagrama de paper sem cara de IA e story 3D narrado só com ferramenta gratuita. Sete estreias entraram na lista de hoje.\n\nLeia: https://xnews.aronpc.dev/#skills-mcp-2027-01-02",
+      "link": "https://xnews.aronpc.dev/#skills-mcp-2027-01-02",
+      "slides": [
+        {
+          "title": "Skills e MCP de 2 de janeiro",
+          "body": "O ano novo do ecossistema começou com patch de segurança nos servers MCP oficiais e com a skill virando produto editorial: páginas com cara de livro, diagrama de paper sem cara de IA e story 3D narrado só com ferramenta gratuita. Sete estreias entraram na lista de hoje."
+        },
+        {
+          "title": "Servers MCP oficiais corrigem falhas em git e fetch",
+          "body": "A release v2.11.0 do repo oficial modelcontextprotocol/servers, publicada em 1º de janeiro, corrige uma vulnerabilidade no mcp-server-git e outra no mcp-server-fetch, que sobem para 2027.1.1, e publica o server-filesystem 3.0.0.",
+          "source": {
+            "label": "GitHub — 1 jan",
+            "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0"
+          }
+        },
+        {
+          "title": "PestoPost entrega MCP e skills de marketing na mesma noite",
+          "body": "Dois repositórios na virada de 1 para 2 de janeiro: um MCP server para rascunhar, agendar e revisar posts por qualquer assistente, e o claude-marketing-skills, com skills gratuitas de audit, report, humanizer, hooks e repurposing de conteúdo.",
+          "source": "github.com/PestoPost/mcp"
+        },
+        {
+          "title": "Skill transforma artigo em páginas com cara de livro",
+          "body": "Agent Skill para Claude Code e Codex que transforma um artigo em multi-página com 16 layouts de livro, pronta para postar direto em X e Xiaohongshu.",
+          "source": "github.com/dososo/blcaptain-book-pages"
+        },
+        {
+          "title": "ai2root-mcp: CVEs do stack de IA via MCP",
+          "body": "MCP server de vulnerabilidades para componentes de AI-stack: cruza a lista KEV da CISA, o score EPSS, estado de patch e mapeamento de componentes.",
+          "source": "github.com/AI2ROOT/ai2root-mcp"
+        },
+        {
+          "title": "pixel-engine: agente desenha pixel art e vê o resultado",
+          "body": "Engine em que o coding agent escreve scripts curtos, vê o render e itera. Pixel art de verdade por código, não geração de imagem.",
+          "source": "github.com/2080online/pixel-engine"
+        },
+        {
+          "title": "Skill de diagramas vetoriais sem cara de IA",
+          "body": "Agent Skill para diagramas de arquitetura em SVG puro, com zero-AI-look e escala exata de impressão.",
+          "source": "github.com/Tai-Jing/topconf-paper-figure"
+        },
+        {
+          "title": "Story videos 3D narrados só com ferramentas free",
+          "body": "Skill para agentes gerarem story videos 3D narrados de qualquer duração usando apenas ferramentas gratuitas.",
+          "source": "github.com/sanskarprajapati/free-zack-d-animation"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O template oficial patchou a falha de ano novo enquanto a skill virava produto editorial: página com cara de livro, diagrama sem cara de IA, story 3D narrado com ferramenta gratuita. O dia reforça um movimento simples: antes de instalar mais, curar o que já existe. Amanhã tem mais."
+        }
+      ]
+    },
+    {
       "id": "projetos-2027-01-02",
       "date": "2027-01-02",
       "hook": "Projetos de 2 de janeiro",
