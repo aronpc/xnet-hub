@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-02-13h36",
+      "date": "2027-01-02",
+      "time": "13h36",
+      "hook": "O nível de 46,7 mil que cedeu ao meio-dia voltou às mãos dos compradores pouco mais de uma hora depois. À tarde o BTC roda em torno de 46,8 mil, a queda da manhã não teve sequência e o dia segue em -4,7%, sem ponto baixo novo desde o meio-dia. Sobrou uma faixa curta, e ninguém de tamanho apareceu para esticá-la.",
+      "caption": "US$ 46,8 mil no momento · +0,12% na hora · dia em -4,7%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-02-13h36",
+      "link": "https://xbtc.aronpc.dev/#2027-01-02-13h36",
+      "slides": [
+        {
+          "title": "O nível perdido voltou em uma hora",
+          "body": "US$ 46,8 mil no momento · +0,12% na hora · dia em -4,7%."
+        },
+        {
+          "title": "US$ 46,8 mil",
+          "body": "Δ1h +0,12% · Δ24h -4,7% · US$ 1,06 bi negociados em 24h na Binance",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "A retomada do nível de 46,7 mil tirou a força da queda da manhã, mas ninguém de tamanho entrou do outro lado · 69,7% das contas seguem na compra · Smart Money: funding 0,0017% · L/S 2,30",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "A faixa de 46,7 a 47,2 mil no comando",
+          "body": "Degrau de 46,7 mil a -0,3% · oferta de 47,2 mil a +0,8% · contratos abertos: 119,7 mil BTC"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a próxima leitura sai por volta das 14h30"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-12h34",
       "date": "2027-01-02",
       "time": "12h34",
