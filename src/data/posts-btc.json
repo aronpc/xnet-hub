@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-21h31",
+      "date": "2027-01-01",
+      "time": "21h31",
+      "hook": "Depois de um dia inteiro marcando 19, o índice de medo e ganância afundou para 12 na leitura das 21h31. Bitcoin a 46,7 mil dólares, a menor cotação do dia, encostado no fundo da faixa de 24 horas.",
+      "caption": "46,7 mil dólares · -0,96% na última hora · dia em -5,46%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-21h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-21h31",
+      "slides": [
+        {
+          "title": "O medo desceu junto com o preço",
+          "body": "46,7 mil dólares · -0,96% na última hora · dia em -5,46%."
+        },
+        {
+          "title": "US$ 46,7 mil",
+          "body": "Δ1h -0,96% · Δ24h -5,46%, o pior saldo do dia · US$ 875 mi em 24h (Binance), o maior volume do dia, subindo a cada leitura desde o fim da tarde.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Do 48,9 mil das 17h30 até o fundo da faixa de 24 horas, sem uma reação que segurasse no caminho · Smart Money: funding -0,007%, o mais negativo do dia (quem apostou na queda paga para manter a posição) e L/S 2,17, mais de duas contas na alta para cada uma na baixa · 119,1 mil BTC em contratos abertos.",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "As bordas recuaram para 46,0 e 49,0 mil",
+          "body": "Borda de baixo 46,0 mil (-1,5%) · borda de cima 49,0 mil (+4,9%) · recuperar os 49,0 mil coloca 49,5 mil na frente · passar dos 46,0 mil deixa 45,5 mil como próxima referência.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 22h30 sai em breve."
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-20h31",
       "date": "2027-01-01",
       "time": "20h31",
