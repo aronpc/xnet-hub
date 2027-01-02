@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-02-02h31",
+      "date": "2027-01-02",
+      "time": "02h31",
+      "hook": "Em uma hora o preço foi de 47,2 para 46,8 mil dólares (-0,73%), bem mais rápido que na leitura anterior, e agora roda colado na parte de baixo da faixa do dia, que vai de 46,4 a 49,7 mil. Faltam 1,7% até a marca de 46 mil.",
+      "caption": "46,8 mil dólares · -0,73% na última hora · dia em -4,67%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-02-02h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-02-02h31",
+      "slides": [
+        {
+          "title": "O preço encostou na beirada",
+          "body": "46,8 mil dólares · -0,73% na última hora · dia em -4,67%."
+        },
+        {
+          "title": "US$ 46,8 mil",
+          "body": "Δ1h -0,73% (era -0,27% há uma hora) · Δ24h -4,67% · US$ 919 mi em 24h na Binance, um pouco acima dos 886 mi da leitura anterior",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "Preço junto ao ponto mais baixo das últimas 24h · Smart Money: funding -0,008% + L/S 2,15, quem está na queda paga para ficar; movimento lotado de um lado costuma render respiro, e este ainda não deu sinal · 120,4 mil BTC em contratos abertos",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "A hora dos 46 mil",
+          "body": "A 1,7% do degrau de 46,0 mil e a 1,5% do teto de 47,5 mil · acima de 47,5 mil, o próximo patamar é 48,0 mil · abaixo de 46,0 mil, o caminho aponta 45,5 mil",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 03h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-01h30",
       "date": "2027-01-02",
       "time": "01h30",
