@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-20h31",
+      "date": "2027-01-01",
+      "time": "20h31",
+      "hook": "O 48,5 mil caiu na virada da tarde e o 47,5 mil não passou da noite: bitcoin a 47,2 mil dólares na leitura das 20h31, a menor cotação do dia, encostando nos 47 mil.",
+      "caption": "47,2 mil dólares · -1,47% na última hora · dia em -4,14%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-20h31",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-20h31",
+      "slides": [
+        {
+          "title": "Duas linhas a menos em duas horas",
+          "body": "47,2 mil dólares · -1,47% na última hora · dia em -4,14%."
+        },
+        {
+          "title": "US$ 47,2 mil",
+          "body": "Δ1h -1,47% · Δ24h -4,14% · US$ 811 mi em 24h (Binance), o maior volume do dia até aqui.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "BAIXA",
+          "body": "24 horas em -4,14%, o pior saldo do dia · Smart Money: funding -0,005%, antes zerado, e L/S 2,12 contra 1,94 há duas horas · contratos abertos em 119,2 mil BTC."
+        },
+        {
+          "title": "0,3% separam o preço do 47 mil",
+          "body": "Linha de baixo 47,0 mil (-0,3%) · linha de cima 49,5 mil (+5,0%) · acima de 49,5 mil, o próximo número é 50,0 mil · abaixo de 47,0 mil, o próximo é 46,5 mil.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 21h30 sai em breve."
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-18h31",
       "date": "2027-01-01",
       "time": "18h31",
