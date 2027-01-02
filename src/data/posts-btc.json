@@ -2,6 +2,38 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-02-07h34",
+      "date": "2027-01-02",
+      "time": "07h34",
+      "hook": "Depois de um dia de queda de 4,7%, o preço passou as últimas seis horas entre 46,7 e 47,5 mil dólares, sem fazer fundo novo, e subiu a 47,2 mil. Só que o volume foi minguando vela a vela. O repique existe, mas anda sem fôlego.",
+      "caption": "US$ 47,2 mil · +0,5% na hora · dia em -4,7%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-02-07h34",
+      "link": "https://xbtc.aronpc.dev/#2027-01-02-07h34",
+      "slides": [
+        {
+          "title": "Seis horas sem fundo novo",
+          "body": "US$ 47,2 mil · +0,5% na hora · dia em -4,7%."
+        },
+        {
+          "title": "US$ 47,2 mil",
+          "body": "Δ1h +0,49% · Δ24h -4,7% · US$ 0,98 bi negociados em 24h na Binance",
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "title": "LATERAL",
+          "body": "Há 6 velas o preço defende 46,7 mil e a subida segue travada abaixo de 47,3 mil, com o volume encolhendo a cada hora · Smart Money: funding 0,001% · L/S 2,18",
+          "source": "https://www.coinglass.com/FundingRate"
+        },
+        {
+          "title": "Ninguém testou o teto de 47,5 mil ainda",
+          "body": "Chão de 46,5 mil a -1,5% · teto de 47,5 mil a +0,6% · contratos abertos no mercado: 120,6 mil BTC"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 08h30 sai em breve"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-05h30",
       "date": "2027-01-02",
       "time": "05h30",
