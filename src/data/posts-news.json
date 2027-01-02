@@ -2,6 +2,58 @@
   "perfil": "news",
   "posts": [
     {
+      "id": "projetos-2027-01-02",
+      "date": "2027-01-02",
+      "hook": "Projetos de 2 de janeiro",
+      "caption": "A lista de hoje tem um tema escondido: o agente que não desliga. O paddock põe agentes always-on com sandbox, memória e git próprios em 188 estrelas em 24 horas. O llama.cpp 1.3.0 pagina experts de MoE em disco, e a frota de agentes que virou problema de observabilidade ganha dashboard próprio no Pulse.\n\nLeia: https://xnews.aronpc.dev/#projetos-2027-01-02",
+      "link": "https://xnews.aronpc.dev/#projetos-2027-01-02",
+      "slides": [
+        {
+          "title": "Projetos de 2 de janeiro",
+          "body": "A lista de hoje tem um tema escondido: o agente que não desliga. O paddock põe agentes always-on com sandbox, memória e git próprios em 188 estrelas em 24 horas. O llama.cpp 1.3.0 pagina experts de MoE em disco, e a frota de agentes que virou problema de observabilidade ganha dashboard próprio no Pulse."
+        },
+        {
+          "title": "paddock: agentes always-on com git próprio",
+          "body": "Plataforma open-source que roda Claude Code, Codex ou Pi como agentes long-lived, cada um com sandbox, memória e histórico git próprios. Eles acordam por evento, trabalham por dias e reescrevem o próprio playbook.",
+          "source": "github.com/wenfengwang/paddock"
+        },
+        {
+          "title": "llama.cpp 1.3.0 pagina experts de MoE em disco",
+          "body": "A versão 1.3.0 fechou em 31 de dezembro e consolida o cache de experts de MoE em disco, o llama_moe_cache, caches de prompt persistentes e service mode. Saiu na mesma semana em que o River-1-Base pôs 5,32 TB de pesos open-weight no ar.",
+          "source": "github.com/ggml-org/llama.cpp/pull/36418"
+        },
+        {
+          "title": "token-meter estima tokens e custo offline",
+          "body": "CLI sem dependências que estima contagem de tokens e custo de API entre GPT, Claude e outros modelos, funcionando offline.",
+          "source": "github.com/RodolfoNavarro4251/token-meter"
+        },
+        {
+          "title": "DINO.mp4: modelo de visão que roda dentro de um H.264",
+          "body": "Modelo tiny construído em instruções de vídeo H.264: o FFmpeg puro executa a rede neural ao decodificar o arquivo. O mesmo backbone congela faz segmentação, depth relativo e tracking, e seguiu um lobo por 159 frames com 32 pesos de classificador guardados em reference pictures.",
+          "source": "github.com/dimentary/dino-mp4"
+        },
+        {
+          "title": "3.992 APIs de IA gratuitas, auditadas",
+          "body": "Lista curada de 3.992 APIs gratuitas de IA, cobrindo LLM, imagem e vídeo, parsing, SERP, coworkers e sandboxes, com auditoria de disponibilidade chamada truth-audited.",
+          "source": "github.com/7shdcd77cb-ship-it/awesome-free-ai-apis"
+        },
+        {
+          "title": "unmotor: gamedev para a era engineless",
+          "body": "The game dev stack for the engineless era: ferramentas abertas e guias escritos para coding agents, sem engine tradicional.",
+          "source": "github.com/azakhary/unmotor"
+        },
+        {
+          "title": "Pulse: sua frota de agentes numa lista viva",
+          "body": "Frontend custom para o T3 Code que põe todos os agentes rodando numa única lista ao vivo, com uma cara para cada um.",
+          "source": "github.com/TheDudeCommits/Pulse"
+        },
+        {
+          "title": "O que está mudando",
+          "body": "O agente sempre ligado com repo próprio virou boilerplate instalável no paddock, na mesma semana em que o MoE trilionário ficou pensável em hardware comum com o llama.cpp paginando experts em disco. O custo respondeu na mesma direção: token-meter para medir antes de rotear e um catálogo de 3.992 APIs grátis. E a frota de agentes virou problema de observabilidade, com o Pulse nomeando a dor. Amanhã tem mais."
+        }
+      ]
+    },
+    {
       "id": "ia-2027-01-02",
       "date": "2027-01-02",
       "hook": "Panorama IA de 2 de janeiro",
