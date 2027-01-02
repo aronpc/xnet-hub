@@ -2,6 +2,39 @@
   "perfil": "btc",
   "posts": [
     {
+      "id": "2027-01-01-22h32",
+      "date": "2027-01-01",
+      "time": "22h32",
+      "hook": "Bitcoin passou o começo do ano caindo e chegou aos 46,4 mil dólares no fim da noite. Na leitura das 22h32, a hora virou: +0,77%, preço de volta aos 47,1 mil. O relatório agora lê o momento como lateral, mas a reação ainda não tem confirmação.",
+      "caption": "47,1 mil dólares · +0,77% na última hora · dia em -4,18%.\n\nLeia: https://xbtc.aronpc.dev/#2027-01-01-22h32",
+      "link": "https://xbtc.aronpc.dev/#2027-01-01-22h32",
+      "slides": [
+        {
+          "title": "A queda parou para respirar",
+          "body": "47,1 mil dólares · +0,77% na última hora · dia em -4,18%."
+        },
+        {
+          "title": "US$ 47,1 mil",
+          "body": "Δ1h +0,77% · Δ24h -4,18% · US$ 883 mi em 24h (Binance), o maior número do dia, na sequência de alta que vem desde o fim da tarde.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "LATERAL",
+          "body": "De baixa para lateral: o relatório trocou a leitura depois do repique, que segue sem confirmação · Smart Money: funding -0,009%, o mais negativo do dia (sustentar apostas na queda está custando caro) e L/S 2,19, o máximo do dia · 119,4 mil BTC em contratos abertos.",
+          "source": "https://www.coinglass.com"
+        },
+        {
+          "title": "O teto da leitura caiu para 48,0 mil",
+          "body": "Borda de baixo 46,0 mil (-2,3%) · borda de cima 48,0 mil (+2,0%), que na leitura das 21h31 ainda era 49,0 · fechar acima dos 48,0 mil põe 48,5 mil na frente · perder os 46,0 mil deixa 45,5 mil como próxima referência.",
+          "source": "https://www.binance.com/pt-BR/trade/BTC_USDT"
+        },
+        {
+          "title": "Acompanhe o mercado",
+          "body": "O relatório vivo atualiza de hora em hora · a leitura das 23h30 sai em breve."
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-21h31",
       "date": "2027-01-01",
       "time": "21h31",
